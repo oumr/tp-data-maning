@@ -1,0 +1,2051 @@
+﻿client_id;email;genre;date_naissance;date_inscription;ville;code_postal;canal_acquisition;optin_newsletter;taux_ouverture_emails;nb_visites_90j
+C10757;adam.lefebvre387@free.fr;H;1985-11-02;2023-01-19;Paris;75011;Google Ads;Oui;18.3;8
+C10582;emma.robert991@free.fr;H;2009-02-25;2023-09-07;MARSEILLE;13008;TikTok;Oui;34.8;14
+C11200;jade.lefebvre15@hotmail.fr;F;1993-06-15;2024-09-10;Paris;75011;Instagram;Oui;36.2;11
+C10401;camille.robert816@hotmail.fr;F;1997-03-14;2021-01-06;Nice;06000;Affiliation;Non;;12
+C11105;manon.bernard57@outlook.fr;F;1979-10-26;2022-10-20;Lyon;69003;Affiliation;Oui;27.8;3
+C10825;thomas.dubois404@yahoo.fr;F;1998-06-25;2022-08-08;Paris;75011;Affiliation;Non;;12
+C10181;sarah.moreau26@gmail.com;F;2008-01-03;2024-09-24;Marseille;13008;Instagram;Non;;3
+C11435;louis.simon871@yahoo.fr;F;;2025-04-13;Lille;59000;Newsletter;Oui;47.1;8
+C10155;ines.leroy658@free.fr;F;2003-03-14;2025-10-29;Paris;75011;Instagram;1;10.5;3
+C10265;sarah.thomas980@yahoo.fr;;1980-11-16;2023-03-17;Paris;75011;Google Ads;Oui;39.6;19
+C11599;lea.bernard251@outlook.fr;F;1992-07-06;2023-01-15;Paris;75011;Affiliation;Non;;1
+C11385;julie.michel445@yahoo.fr;F;1982-05-08;2023-08-06;Strasbourg;67000;Newsletter;Oui;43.1;3
+C11578;sofia.simon618@outlook.fr;F;1986-05-08;2025-08-30;Rennes;35000;Bouche-à-oreille;Oui;26.5;8
+C10960;nathan.benali389@free.fr;F;;2025-07-17;Strasbourg;67000;Instagram;Oui;19.9;7
+C11960;jade.nguyen566@gmail.com;F;1994-08-28;2024-12-29;Lille;59000;Instagram;Non;;9
+C10760;lea.nguyen330@yahoo.fr;F;1975-11-20;2022-02-06;Lille;59000;Google Ads;Non;;0
+C10291;manon.petit83@orange.fr;F;2006-05-22;2021-08-16;Nantes;44000;TikTok;Oui;13.5;4
+C10320;julie.petit978@hotmail.fr;F;1989-04-23;2023-06-13;Strasbourg;67000;TikTok;Non;;9
+C10634;sofia.garcia379@yahoo.fr;F;2010-12-19;2021-12-15;Marseille;13008;Instagram;Oui;34.3;18
+C10195;theo.petit391@free.fr;F;1983-03-07;2021-07-31;Paris;75011;Google Ads;Oui;20.0;9
+C10917;manon.lefebvre211@orange.fr;F;2001-01-11;2023-03-11;Nantes;44000;Affiliation;Non;;1
+C11853;sarah.martin116@gmail.com;;2006-01-23;2025-03-07;Bordeaux;33000;Affiliation;Non;;6
+C10104;emma.benali202@outlook.fr;H;1996-08-28;2023-12-29;Lille;59000;Instagram;Oui;15.0;1
+C11337;lucas.garcia234@outlook.fr;F;1982-03-06;2025-03-26;Toulouse;31000;Bouche-à-oreille;Oui;10.9;4
+C10465;nathan.durand703@hotmail.fr;F;1996-12-27;2023-05-03;Paris;75011;TikTok;Non;;2
+C11127;lucas.dubois977@orange.fr;H;2000-08-27;2021-11-25;Marseille;13008;Instagram;Non;;4
+C11436;camille.thomas398@gmail.com;H;1988-03-16;2024-02-28;Lille;59000;Affiliation;no;;4
+C10204;sofia.garcia218@free.fr;H;2000-03-01;2022-01-01;Paris;75011;Google Ads;Oui;22.6;6
+C10113;lea.leroy635@free.fr;F;1983-06-03;2024-05-09;Lyon;69003;Newsletter;Oui;42.9;5
+C11294;lucas.mercier250@hotmail.fr;H;2000-10-25;2023-11-05;Paris;75011;TikTok;0;;8
+C10893;theo.nguyen952@free.fr;F;1980-04-27;2025-07-10;Lyon;69003;google ads;Oui;24.3;8
+C11847;jade.lefebvre290@orange.fr;F;2000-04-09;2023-06-21;Paris;75011;Google Ads;Non;;8
+C10852;yanis.durand894@orange.fr;F;1992-03-11;2025-04-25;Paris;75011;TikTok;Non;;2
+C11039;jade.petit762@yahoo.fr;F;1997-08-21;2024-12-10;Paris;75011;Affiliation;Oui;25.5;4
+C11291;adam.leroy438@yahoo.fr;H;1988-11-25;2022-09-24;Strasbourg;67000;Bouche-à-oreille;Oui;19.6;7
+C10690;amira.nguyen176@yahoo.fr;F;2002-04-12;2024-05-27;Paris;75011;Tiktok;Oui;16.0;1
+C11831;emma.faure361@free.fr;F;;2024-08-01;Strasbourg;67000;insta;Oui;28.0;9
+C10211;ines.moreau740@outlook.fr;F;1996-01-15;2021-05-16;Nantes;44000;Instagram;1;20.7;14
+C11466;hugo.durand256@orange.fr;F;2006-06-11;2023-06-30;Paris;75011;insta;Oui;10.3;7
+C10856;manon.nguyen268@orange.fr;F;2000-10-01;2022-08-16;Montpellier;34000;Instagram;Oui;27.6;14
+C10351;lea.bernard929@hotmail.fr;F;1985-04-28;2022-10-19;Nantes;44000;Bouche-à-oreille;Oui;27.1;16
+C10289;louis.bernard379@orange.fr;H;1989-05-21;2023-09-10;lille ;59000;Google Ads;Oui;28.7;11
+C10411;amira.simon503@yahoo.fr;F;1997-11-04;2022-04-02;Montpellier;34000;TikTok;Non;;9
+C10783;chloe.laurent626@orange.fr;F;1986-12-18;2023-11-01;Paris;75011;Google Ads;Oui;25.2;4
+C10004; EMMA.MOREAU621@GMAIL.COM;F;1988-05-21;2023-05-24;Bordeaux;33000;Instagram;Non;;4
+C10082;nathan.leroy462@outlook.fr;F;2008-08-01;2023-03-19;Paris;75011;TikTok;Oui;22.3;2
+C10611;julie.thomas776@free.fr;F;1995-10-10;2021-03-07;Paris;75011;Bouche-à-oreille;Non;;14
+C10489;sofia.benali63@outlook.fr;;2010-03-17;2021-11-30;Nantes;44000;TikTok;Non;;7
+C11822;camille.thomas10@orange.fr;H;1998-09-22;2024-01-31;Lyon;69003;Google Ads;Oui;28.6;2
+C11719;nathan.faure914@orange.fr;H;1996-12-14;2025-04-26;Montpellier;34000;Instagram;Oui;41.5;17
+C11205;louise.moreau579@hotmail.fr;F;2002-09-10;2022-08-26;Nantes;44000;Instagram;Non;;12
+C11990;lucas.thomas189@yahoo.fr;H;1987-11-28;2023-05-26;Lille;59000;Bouche-à-oreille;Oui;28.4;8
+C11232;louis.martin91@orange.fr;F;2001-09-11;2021-12-23;Grenoble;38000;Instagram;Oui;21.5;2
+C10169;emma.moreau636@outlook.fr;H;1995-03-11;2021-10-28;Marseille;13008;Google Ads;Oui;10.3;2
+C10821;sofia.laurent253@outlook.fr;H;1981-07-13;2022-07-08;Lille;59000;Google Ads;Non;;13
+C11599;lea.bernard251@outlook.fr;F;1992-07-06;2023-01-15;Paris;75011;Affiliation;Non;;1
+C11548;lucas.laurent946@hotmail.fr;F;1991-09-21;2023-12-27;Marseille;13008;Affiliation;Oui;38.3;19
+C11734;sarah.thomas129@gmail.com;F;1985-03-13;2023-09-11;Paris;75011;Google Ads;Non;;11
+C11209;emma.michel677@outlook.fr;H;1900-01-01;2023-07-24;Paris;75011;Bouche-à-oreille;Oui;25.5;7
+C11161;adam.robert430@gmail.com;H;1970-05-16;2023-08-05;Paris;75011;Newsletter;Oui;38.7;3
+C10298;adam.robert386@orange.fr;F;1991-02-01;2021-12-23;PARIS;75011;Google Ads;Non;;1
+C11564;lea.durand495@outlook.fr;F;2001-05-25;2023-05-26;Paris;75011;insta;Oui;21.9;7
+C10957;camille.faure666@gmail.com;F;1900-01-01;2022-12-01;Paris;75011;Newsletter;Oui;48.4;15
+C10084;louise.leroy88@yahoo.fr;H;1983-11-16;2024-02-02;Paris;75011;insta;Oui;7.1;6
+C10171;jade.leroy51@free.fr;F;1985-03-23;2023-08-19;Paris;75011;Google Ads;Oui;38.2;17
+C11642;jade.dubois342@free.fr;H;1986-06-20;2024-11-04;Paris;75011;Instagram;1;18.5;7
+C10086;julie.moreau159@orange.fr;F;2006-08-03;2025-08-21;;75011;Instagram;Oui;0.194;4
+C10832;louis.lefebvre462@yahoo.fr;H;2000-12-22;2025-02-16;MARSEILLE;13008;;Non;;3
+C11307;camille.faure757@free.fr;H;;2024-09-20;Toulouse;31000;Instagram;Oui;29.4;5
+C11283;chloe.garcia335@hotmail.fr;F;1993-08-25;2024-09-24;Lyon;69003;;yes;17.6;5
+C11820;amira.laurent585@outlook.fr;H;1992-03-16;2021-07-07;PARIS;75011;Instagram;Oui;21.2;3
+C10972;lucas.robert111@gmail.com;F;1994-08-19;2021-08-21;Paris;75011;Instagram;Non;;4
+C11926;sofia.lefebvre809@outlook.fr;H;1986-02-24;2021-11-29;BORDEAUX;33000;Newsletter;Non;;9
+C11241;lea.moreau519@free.fr;H;2008-03-22;2024-10-17;Grenoble;38000;TikTok;Oui;5.3;2
+C11825;hugo.garcia633@outlook.fr;F;1991-02-21;2025-02-20;toulouse ;31000;Google Ads;Non;;1
+C10753;adam.garcia118@outlook.fr;F;;2021-10-06;Paris;75011;TikTok;Oui;30.5;7
+C10704;yanis.petit548@gmail.com;F;1990-08-13;2021-06-12;grenoble ;38000;Google Ads;Non;;17
+C19007;Lucas.nguyen825@yahoo.fr;H;1983-03-13;2025-09-01;Nice;06000;Google Ads;1;12.8;4
+C10812;chloe.leroy353@yahoo.fr;F;1992-03-07;2023-01-07;toulouse ;31000;Google Ads;0;;10
+C10567;ines.leroy399@orange.fr;F;1972-08-17;2021-08-26;Marseille;13008;Newsletter;Oui;30.5;2
+C11444;yanis.petit582@yahoo.fr;H;1986-09-14;2025-06-13;;13008;Newsletter;Oui;51.8;19
+C11053;emma.garcia153@hotmail.fr;F;1988-04-08;2021-03-06;Rennes;35000;insta;Non;;5
+C10285;thomas.dubois432@free.fr;F;1989-06-03;2022-02-28;BORDEAUX;33000;google ads;Oui;25.4;10
+C11584;chloe.simon969@gmail.com;F;;2021-10-22;Lille;59000;Affiliation;Non;;3
+C11680;chloe.nguyen903@gmail.com;H;2009-11-20;2023-11-07;Toulouse;31000;TikTok;1;7.8;2
+C10938;yanis.michel25@orange.fr;H;1992-04-15;2025-04-15;Nantes;44000;TikTok;Non;;6
+C10032;lucas.benali911@orange.fr;F;2010-12-08;2022-09-15;Nantes;44000;Google Ads;Oui;30.4;7
+C10966;sarah.michel833@yahoo.fr;;1988-01-20;2024-06-14;Paris;75011;Google Ads;Oui;18.0;6
+C11054;theo.dubois222@free.fr;F;1993-01-03;2021-09-22;Nantes;44000;Google Ads;Non;;3
+C11441;sofia.moreau56@hotmail.fr;H;2006-09-20;2022-07-08;Toulouse;31000;TikTok;Non;;2
+C10305;lea.garcia414@free.fr;F;;2023-07-27;Paris;75011;Bouche-à-oreille;Non;;11
+C11855;lea.moreau8@outlook.fr;H;1988-10-05;2024-04-27;Lyon;69003;Affiliation;Non;;5
+C11985;ines.martin375@gmail.com;H;1999-09-05;2023-10-20;PARIS;75011;Affiliation;Oui;31.4;14
+C10294;chloe.garcia377@outlook.fr;H;1985-12-21;2023-09-28;Paris;75011;Google Ads;Oui;24.9;6
+C10356;adam.garcia341@free.fr;H;2010-06-18;2023-10-20;Paris;75011;TikTok;Oui;0.0;1
+C11221;adam.simon943@free.fr;F;2003-11-07;2023-07-17;BORDEAUX;33000;Tiktok;Oui;25.1;5
+C11986;yanis.nguyen769@gmail.com;F;1998-10-28;2023-03-06;Nantes;44000;Instagram;Non;;4
+C10070;lucas.petit460@orange.fr;H;2005-12-28;2022-01-27;Marseille;13008;Instagram;Oui;13.2;4
+C10212;sofia.faure407@outlook.fr;H;2000-12-23;2022-04-06;Lyon;69003;TikTok;Oui;10.4;8
+C11573;amira.robert55@free.fr;H;1990-06-26;2024-01-21;Toulouse;31000;Google Ads;Oui;19.3;4
+C10493;sofia.faure297@orange.fr;F;1982-01-26;2022-04-08;strasbourg ;67000;Google Ads;Non;;20
+C11526;yanis.moreau869@yahoo.fr;F;1994-01-06;2023-11-07;MARSEILLE;13008;Instagram;Non;;4
+C11766;thomas.petit479@hotmail.fr;F;1997-09-17;2023-06-16;Marseille;13008;Instagram;Non;;12
+C10864;louis.mercier592@yahoo.fr;H;1990-10-06;2025-10-10;Bordeaux;33000;Bouche-à-oreille;Non;;10
+C11890;chloe.martin174@yahoo.fr;F;2007-01-19;2023-12-19;Nice;06000;TikTok;Oui;19.1;7
+C10062;jade.simon835@free.fr;;1980-05-03;2021-06-17;TOULOUSE;31000;google ads;Non;;16
+C10394;lucas.garcia792@yahoo.fr;F;1993-07-15;2023-05-15;Paris;75011;google ads;Oui;29.2;7
+C11169;sarah.thomas953@orange.fr;H;;2025-03-19;Rennes;35000;TikTok;yes;30.9;10
+C11812;sofia.garcia512@gmail.com;F;2010-09-21;2022-08-21;Rennes;35000;Instagram;Non;;7
+C10501;lucas.bernard691@yahoo.fr;F;1987-01-05;2021-12-15;lyon ;69003;Google Ads;Non;;13
+C11072;camille.laurent51@yahoo.fr;H;1993-08-27;2023-11-07;Paris;75011;Bouche-à-oreille;Oui;15.9;8
+C11304;nathan.dubois755@free.fr;H;1993-06-20;2023-03-24;Lyon;69003;Google Ads;Oui;23.4;7
+C10141;hugo.thomas67@orange.fr;H;2000-06-14;2023-08-30;PARIS;75011;TikTok;Oui;24.3;16
+C10499;theo.michel271@outlook.fr;F;2004-04-15;2025-06-26;LILLE;59000;Instagram;Oui;32.7;20
+C10900;yanis.laurent766@hotmail.fr;H;2010-08-22;2021-10-22;Rennes;35000;TikTok;Non;;10
+C10444;julie.moreau31@free.fr;H;1991-11-14;2025-04-30;Marseille;13008;Instagram;Non;;9
+C11175;louise.benali900@gmail.com;;;2023-04-10;Nantes;44000;Affiliation;Oui;38.8;8
+C11550;chloe.laurent67@yahoo.fr;H;2002-06-04;2023-10-28;Lyon;69003;Google Ads;Non;;8
+C10607;nathan.benali308@hotmail.fr;F;;2021-09-13;paris ;75011;Instagram;Oui;19.2;7
+C11374;manon.dubois756@gmail.com;H;1980-08-01;2024-04-11;Nice;06000;Bouche-à-oreille;Oui;29.3;8
+C11581;sofia.simon14@orange.fr;F;1987-08-13;2024-03-10;Rennes;35000;Newsletter;Oui;35.4;4
+C10911;thomas.garcia475@outlook.fr;H;1998-03-15;2024-05-05;Paris;75011;Instagram;Oui;22.5;10
+C10059;manon.faure684@gmail.com;H;1976-06-01;2024-03-09;Paris;75011;Bouche-à-oreille;Non;;9
+C10374;yanis.benali603@yahoo.fr;F;2009-05-17;2021-09-02;marseille ;13008;insta;Non;;12
+C11528;louise.michel111@yahoo.fr;H;2002-09-14;2023-12-21;Toulouse;31000;Google Ads;Oui;17.0;1
+C10028;amira.benali928@gmail.com;F;2006-07-25;2021-08-24;Lille;59000;Affiliation;Non;;2
+C11302;manon.dubois921@outlook.fr;H;1994-03-01;2023-06-17;Nice;06000;Instagram;yes;9.3;4
+C19012;Yanis.moreau527@free.fr;H;1989-03-17;2025-09-01;Strasbourg;67000;Bouche-à-oreille;Oui;32.3;7
+C11842;lucas.dubois740@yahoo.fr;F;1982-04-08;2024-02-02;Strasbourg;67000;Affiliation;Oui;27.1;8
+C11433;lucas.durand884@outlook.fr;F;1991-04-19;2023-05-26;Marseille;13008;Bouche-à-oreille;Oui;16.1;2
+C11440;sarah.michel620@orange.fr;;2001-01-10;2022-11-30;STRASBOURG;67000;Instagram;Oui;0.193;5
+C10621;lea.mercier867@gmail.com;H;1997-01-28;2022-10-10;Strasbourg;67000;TikTok;Non;;11
+C10644;ines.simon162@yahoo.fr;;1993-01-24;2021-08-04;Lille;59000;Affiliation;Oui;25.4;18
+C11603;louis.michel225@outlook.fr;H;1991-06-06;2023-10-15;Nantes;44000;Instagram;Oui;14.2;4
+C10719;sarah.michel435@yahoo.fr;H;1994-10-03;2023-02-16;Lille;59000;;Oui;20.3;6
+C10983;louise.petit983@yahoo.fr;F;1993-04-28;2022-09-09;Lille;59000;Google Ads;Oui;14.0;5
+C11092;sarah.faure273@gmail.com;F;1995-02-18;2022-03-26;Toulouse;31000;Bouche-à-oreille;Non;;5
+C11371;julie.benali8@outlook.fr;H;1987-03-21;2024-09-28;Lyon;69003;Instagram;Oui;23.5;2
+C10148;manon.benali980@gmail.com;H;1989-06-07;2021-06-06;Lille;59000;Affiliation;Oui;21.0;6
+C11539; HUGO.LEROY259@YAHOO.FR;F;1991-08-03;2023-05-15;Bordeaux;33000;Google Ads;0;;4
+C11934;louise.benali455@hotmail.fr;F;1998-01-17;2023-06-19;Paris;75011;insta;Non;;10
+C10687;lucas.nguyen169@gmail.com;F;1999-10-05;2023-11-26;Toulouse;31000;Google Ads;Oui;25.4;5
+C10858;ines.moreau57@free.fr;H;1992-04-14;2021-04-26;Nice;06000;Bouche-à-oreille;Non;;7
+C11036;louis.michel580@gmail.com;F;1977-08-06;2024-04-03;Lyon;69003;Newsletter;1;53.1;11
+C11980;adam.bernard329@free.fr;F;1994-11-25;2022-08-30;NICE;06000;TikTok;Oui;5.1;7
+C10657;hugo.dubois235@orange.fr;F;2007-12-06;2022-08-23;Toulouse;31000;TikTok;Non;;4
+C11041;louis.robert933@hotmail.fr;F;;2022-11-20;Nice;06000;Newsletter;yes;41.0;2
+C11222;chloe.michel627@outlook.fr;F;1990-09-27;2022-06-05;Bordeaux;33000;Google Ads;1;29.5;12
+C11044;thomas.petit957@outlook.fr;F;1992-04-20;2022-02-12;Lille;59000;Affiliation;Non;;6
+C11683;louis.moreau769@free.fr;H;2005-06-04;2024-11-07;Marseille;13008;Instagram;yes;8.9;3
+C11375;sarah.faure127@free.fr;H;2010-08-22;2024-06-08;Lyon;69003;TikTok;yes;10.4;10
+C10071;louis.petit939@free.fr;F;1987-11-10;2023-10-23;Paris;75011;Affiliation;Oui;28.7;8
+C10129;emma.garcia69@orange.fr;H;1994-06-28;2025-08-15;Paris;75011;Instagram;0;;2
+C10441;sofia.simon157@hotmail.fr;F;1996-07-07;2024-12-10;Toulouse;31000;Google Ads;Oui;20.8;2
+C10843;hugo.bernard321@free.fr;H;2001-12-27;2021-12-02;Paris;75011;TikTok;Non;;1
+C10205;yanis.faure68@yahoo.fr;F;1978-11-21;2022-08-17;TOULOUSE;31000;Bouche-à-oreille;Oui;26.5;7
+C11988;emma.benali720@gmail.com;F;1978-08-27;2023-12-14;Paris;75011;Newsletter;Oui;54.0;12
+C11896;manon.robert696@hotmail.fr;F;;2022-11-01;Paris;75011;Newsletter;Oui;40.0;4
+C10751;nathan.laurent275@gmail.com;F;;2025-06-27;RENNES;35000;Affiliation;Oui;20.8;1
+C11624;emma.leroy351@yahoo.fr;H;1987-01-28;2023-07-16;marseille ;13008;;Oui;34.6;6
+C10066;louise.mercier683@gmail.com;H;1992-01-16;2021-12-29;Toulouse;31000;Newsletter;Oui;45.6;11
+C10731;julie.faure143@free.fr;H;1985-05-08;2021-08-09;Paris;75011;Newsletter;Oui;37.7;1
+C10670;yanis.martin997@orange.fr;H;2010-08-21;2023-12-30;Marseille;13008;Affiliation;Non;;7
+C10574; NATHAN.DUBOIS224@GMAIL.COM;H;1989-04-16;2022-02-06;Paris;75011;Instagram;Oui;17.7;6
+C10264;louis.bernard599@outlook.fr;H;1990-12-14;2024-01-31;STRASBOURG;67000;TikTok;yes;23.4;10
+C10878;amira.moreau971@free.fr;F;2009-05-16;2021-04-24;TOULOUSE;31000;TikTok;Oui;17.9;4
+C11753;yanis.mercier516@hotmail.fr;F;2006-09-11;2022-08-19;Nice;06000;TikTok;Non;;5
+C11286;manon.garcia990@gmail.com;F;1986-03-10;2024-09-08;PARIS;75011;Instagram;Oui;22.1;15
+C11249;sarah.durand267@outlook.fr;F;;2021-05-19;Marseille;13008;;Non;;4
+C11766;thomas.petit479@hotmail.fr;F;1997-09-17;2023-06-16;Marseille;13008;Instagram;Non;;12
+C10905;lea.michel371@orange.fr;F;2000-08-13;2025-09-25;Lille;59000;TikTok;Non;;0
+C11154;louis.michel205@orange.fr;F;1987-08-27;2024-09-07;Paris;75011;Newsletter;1;50.8;8
+C10797;julie.garcia292@hotmail.fr;H;2010-07-08;2025-05-31;;75011;Instagram;Non;;2
+C11342;julie.durand403@orange.fr;F;;2022-11-28;Marseille;13008;Instagram;Oui;13.4;2
+C10505;camille.laurent822@orange.fr;F;1986-02-05;2024-03-27;Paris;75011;Instagram;Oui;13.9;5
+C11818;amira.robert214@orange.fr;H;2005-01-08;2023-04-07;Marseille;13008;Instagram;Oui;8.8;8
+C11863;adam.moreau351@outlook.fr;F;1980-01-15;2024-05-22;Marseille;13008;Newsletter;Oui;43.3;7
+C10323;louis.durand875@outlook.fr;H;2006-02-18;2024-02-01;Paris;75011;Bouche-à-oreille;Oui;20.2;2
+C10931;theo.michel296@orange.fr;H;1994-05-27;2024-03-16;Strasbourg;67000;Affiliation;Oui;31.0;6
+C10668;manon.mercier953@orange.fr;H;1991-07-11;2025-05-09;Nice;06000;Instagram;Oui;10.7;5
+C10788;lucas.benali659@hotmail.fr;F;1987-05-01;2025-01-18;Paris;75011;Bouche-à-oreille;Oui;35.0;9
+C19005;Adam.michel448@orange.fr;H;2006-05-16;2025-09-01;Nantes;44000;TikTok;Oui;13.8;11
+C11319;adam.bernard606@hotmail.fr;H;1996-02-23;2023-10-03;LILLE;59000;Instagram;Oui;8.0;4
+C11155;sofia.lefebvre852@yahoo.fr;F;1994-02-07;2023-03-16;Lille;59000;Google Ads;Oui;10.7;1
+C11657;louise.petit617@outlook.fr;F;1992-06-08;2022-11-27;TOULOUSE;31000;Newsletter;Oui;42.1;4
+C10167;emma.petit220@free.fr;F;;2023-06-12;Lyon;69003;Affiliation;Oui;37.2;15
+C10534;nathan.nguyen380@yahoo.fr;F;1988-04-21;2021-10-14;Lille;59000;Google Ads;Non;;13
+C10932;lea.michel914@hotmail.fr;F;1997-06-11;2021-12-21;Paris;75011;Instagram;yes;23.3;12
+C11547;nathan.bernard247@free.fr;F;1995-06-11;2023-07-30;;67000;insta;Oui;27.8;6
+C11617;julie.nguyen988@yahoo.fr;H;2001-03-16;2025-03-11;;38000;Instagram;Non;;6
+C10029;amira.benali153@outlook.fr;H;2006-11-08;2023-05-30;Lyon;69003;TikTok;Non;;2
+C11312;adam.michel806@orange.fr;F;1978-03-20;2023-05-07;Lille;59000;Newsletter;1;28.8;2
+C11070;camille.bernard54@free.fr;F;2010-10-18;2024-09-03;Paris;75011;TikTok;Non;;13
+C11577;amira.michel75@hotmail.fr;H;2007-04-03;2025-05-10;Paris;75011;Affiliation;Non;;15
+C10147;manon.dubois227@free.fr;H;1995-12-17;2021-09-15;Lille;59000;insta;Oui;22.7;10
+C10017;lea.martin58@free.fr;H;1984-10-21;2021-07-08;Bordeaux;33000;Google Ads;Non;;2
+C10494;camille.dubois27@outlook.fr;F;1983-12-17;2025-03-14;Paris;75011;Google Ads;Oui;23.8;3
+C10457;manon.garcia334@yahoo.fr;H;1976-10-16;2023-06-01;paris ;75011;Newsletter;Oui;45.8;6
+C11493;ines.durand754@orange.fr;F;1994-06-28;2022-12-22;Marseille;13008;Affiliation;Oui;23.6;3
+C11678;lucas.bernard310@yahoo.fr;F;2008-05-10;2024-05-07;Bordeaux;33000;TikTok;Non;;9
+C10230;sarah.laurent298@orange.fr;F;;2024-07-06;PARIS;75011;Newsletter;Oui;42.7;3
+C10558;lea.simon625@free.fr;H;1988-08-13;2023-11-05;Strasbourg;67000;Bouche-à-oreille;Oui;19.5;1
+C11372;julie.lefebvre639@free.fr;F;;2022-01-02;Paris;75011;Newsletter;Oui;48.7;4
+C10060;louis.lefebvre988@outlook.fr;F;1995-09-19;2023-12-03;paris ;75011;Bouche-à-oreille;Oui;23.9;4
+C11511;ines.durand961@yahoo.fr;F;1985-11-13;2022-04-16;Paris;75011;Google Ads;1;21.4;5
+C11545;julie.garcia279@outlook.fr;F;1998-12-18;2023-07-12;Lille;59000;Affiliation;Oui;0.209;3
+C10817;emma.simon285@free.fr;F;1992-08-21;2022-05-19;Paris;75011;TikTok;Non;;9
+C11464;chloe.moreau998@yahoo.fr;;1995-04-21;2022-08-09;Lyon;69003;Instagram;Oui;15.5;8
+C10479;sofia.bernard849@orange.fr;H;1981-01-04;2022-09-18;;44000;Bouche-à-oreille;Non;;6
+C11648;julie.martin295@orange.fr;F;1994-09-22;2025-04-23;Rennes;35000;Google Ads;Oui;27.8;5
+C11028;amira.garcia94@free.fr;F;1983-11-25;2023-07-30;Strasbourg;67000;Affiliation;Non;;1
+C10472;nathan.leroy704@orange.fr;F;2006-02-03;2022-09-09;Lyon;69003;TikTok;Non;;14
+C10132;jade.laurent919@orange.fr;H;2009-12-03;2022-08-29;Paris;75011;TikTok;Oui;0.184;11
+C11857;sarah.bernard344@yahoo.fr;F;1990-01-08;2024-01-05;Marseille;13008;Affiliation;Non;;13
+C11889;manon.moreau938@orange.fr;H;;2024-08-18;Paris;75011;Google Ads;1;22.7;5
+C11377;nathan.robert180@outlook.fr;H;1992-06-15;2023-04-08;Nantes;44000;Google Ads;Oui;25.9;4
+C10122;ines.nguyen941@hotmail.fr;F;;2021-11-08;Bordeaux;33000;Instagram;1;0.131;1
+C10792;julie.mercier563@free.fr;H;1992-04-22;2021-06-18;Toulouse;31000;Affiliation;Oui;21.3;4
+C10240;louis.dubois212@free.fr;H;;2022-11-07;Paris;75011;Google Ads;Non;;1
+C10382;adam.robert217@hotmail.fr;H;1995-05-28;2021-04-27;Paris;75011;;Non;;1
+C11306;nathan.dubois122@free.fr;F;1990-01-07;2024-01-26;Nantes;44000;Instagram;yes;24.7;7
+C10884;sofia.petit617@orange.fr;F;2009-01-05;2023-03-17;Paris;75011;TikTok;Oui;20.1;12
+C10604;camille.michel200@outlook.fr;H;1995-05-19;2021-08-04;PARIS;75011;TikTok;Non;;11
+C11914;manon.garcia810@free.fr;;2000-10-27;2023-01-04;Strasbourg;67000;Instagram;yes;33.3;10
+C11321;sofia.robert35@free.fr;F;;2024-03-14;BORDEAUX;33000;Google Ads;0;;5
+C11543;hugo.dubois487@orange.fr;;1981-07-20;2022-10-18;Toulouse;31000;Newsletter;Oui;56.1;6
+C10473;louise.benali680@orange.fr;;1998-01-24;2021-02-18;Lille;59000;Instagram;1;26.3;6
+C10980;jade.mercier551@yahoo.fr;F;2007-08-15;2022-05-10;Toulouse;31000;insta;Non;;8
+C11346;yanis.dubois52@free.fr;F;2000-10-07;2021-01-17;Paris;75011;Instagram;yes;10.4;3
+C11922;theo.dubois162@free.fr;H;2007-07-05;2023-06-12;Rennes;35000;TikTok;Oui;20.8;8
+C11575;camille.nguyen466@yahoo.fr;;1999-12-21;2023-04-22;Strasbourg;67000;Instagram;Oui;31.2;7
+C10819;yanis.lefebvre866@hotmail.fr;F;1999-08-12;2023-08-20;Montpellier;34000;Instagram;Oui;15.4;4
+C10752;ines.lefebvre963@hotmail.fr;H;;2024-04-08;Bordeaux;33000;Google Ads;Oui;44.4;17
+C11777;amira.durand107@gmail.com;;1983-01-06;2022-05-16;Grenoble;38000;Google Ads;Oui;21.4;10
+C10026;ines.mercier232@orange.fr;F;2006-04-02;2025-07-03;PARIS;75011;Instagram;Oui;21.7;5
+C10417;lucas.michel672@hotmail.fr;H;2000-02-10;2021-01-08;Rennes;35000;TikTok;Non;;7
+C11660;julie.durand806@hotmail.fr;H;1994-02-02;2024-03-11;Bordeaux;33000;Google Ads;Oui;27.2;11
+C10363;ines.laurent784@orange.fr;F;1988-11-24;2025-04-18;Marseille;13008;TikTok;Oui;0.0;6
+C10679;jade.nguyen269@outlook.fr;F;1989-08-05;2025-02-22;;34000;Newsletter;Oui;49.8;17
+C11226;julie.thomas313@yahoo.fr;F;2010-04-16;2021-01-14;Paris;75011;TikTok;Non;;3
+C10990;chloe.thomas455@outlook.fr;F;1971-02-14;2022-09-19;Bordeaux;33000;Newsletter;Oui;41.0;6
+C11799;yanis.michel174@orange.fr;F;2001-08-08;2024-01-15;Montpellier;34000;Instagram;Oui;13.3;11
+C10199;julie.simon130@gmail.com;H;1999-03-25;2021-05-12;Paris;75011;Instagram;Oui;27.6;3
+C11765;manon.leroy99@free.fr;F;2010-10-16;2025-07-01;Lyon;69003;Instagram;no;;7
+C11129;thomas.petit569@free.fr;F;1989-03-17;2022-05-28;Lille;59000;Bouche-à-oreille;Non;;11
+C10616;sofia.petit904@free.fr;H;;2023-08-16;Toulouse;31000;TikTok;Non;;9
+C11580;louis.mercier440@hotmail.fr;F;1992-07-23;2021-05-26;MARSEILLE;13008;Google Ads;Oui;0.299;9
+C11117;hugo.thomas485@outlook.fr;F;1996-11-25;2021-03-04;Paris;75011;Google Ads;Oui;17.6;3
+C10333;louise.nguyen936@yahoo.fr;F;2010-05-23;2025-08-01;Strasbourg;67000;TikTok;Oui;160.0;5
+C10005;julie.bernard256@yahoo.fr;H;1985-09-09;2022-11-02;Grenoble;38000;Bouche-à-oreille;1;31.0;12
+C11936;emma.leroy770@outlook.fr;F;1994-02-16;2022-02-04;PARIS;75011;Google Ads;1;27.4;3
+C11864;adam.mercier163@outlook.fr;H;1988-03-14;2023-11-04;Marseille;13008;Bouche-à-oreille;Non;;2
+C10846;theo.bernard561@hotmail.fr;H;1971-10-14;2022-10-03;Strasbourg;67000;Bouche-à-oreille;Oui;22.9;1
+C11815;hugo.martin124@gmail.com;F;1989-11-25;2025-09-27;Montpellier;34000;Bouche-à-oreille;Non;;8
+C11148;amira.lefebvre758@gmail.com;F;;2021-06-27;Montpellier;34000;Newsletter;Oui;31.7;0
+C10523;amira.lefebvre591@yahoo.fr;F;1991-11-04;2024-09-29;Paris;75011;Google Ads;Oui;29.2;15
+C10102;sarah.mercier799@gmail.com;H;1993-10-06;2025-06-02;PARIS;75011;TikTok;Non;;3
+C10680;jade.michel210@outlook.fr;F;1998-11-12;2021-09-24;PARIS;75011;Google Ads;Non;;2
+C11252;theo.dubois28@outlook.fr;F;1999-10-20;2021-08-12;Paris;75011;Google Ads;Non;;4
+C10871;yanis.bernard343@free.fr;F;;2025-03-03;Paris;75011;insta;Oui;19.4;4
+C11712;ines.laurent842@free.fr;H;1985-04-08;2021-09-07;Strasbourg;67000;google ads;Oui;12.8;6
+C10288;camille.laurent25@yahoo.fr;H;1990-11-19;2024-07-21;Lyon;69003;Google Ads;Oui;24.6;7
+C10223;manon.benali883@hotmail.fr;H;1986-11-17;2025-06-08;Paris;75011;Google Ads;Non;;2
+C11763;camille.lefebvre194@outlook.fr;F;2004-05-01;2021-06-15;Marseille;13008;Affiliation;Oui;28.2;9
+C11363;sarah.leroy427@gmail.com;H;1982-03-17;2021-06-05;Paris;75011;;Oui;31.8;14
+C10974;jade.benali344@hotmail.fr;F;1996-02-01;2024-06-21;Toulouse;31000;Affiliation;Non;;7
+C10410;hugo.robert282@free.fr;F;2002-01-28;2024-07-15;Montpellier;34000;TikTok;0;;2
+C11217;julie.thomas257@free.fr;F;1997-10-09;2024-01-05;NANTES;44000;TikTok;0;;2
+C10145;louise.lefebvre653@hotmail.fr;H;1999-10-11;2021-08-11;Paris;75011;Google Ads;Oui;22.0;7
+C10087;manon.moreau433@outlook.fr;F;1987-06-24;2025-07-29;Lille;59000;Bouche-à-oreille;Oui;23.1;5
+C10074;theo.martin134@yahoo.fr;H;1997-05-16;2024-06-10;paris ;75011;TikTok;1;24.2;8
+C10455;camille.simon19@orange.fr;;2005-02-07;2024-01-18;Toulouse;31000;Instagram;Oui;13.0;5
+C10744;amira.dubois464@hotmail.fr;F;1995-05-27;2021-01-24;Rennes;35000;google ads;Non;;9
+C10270;manon.moreau306@yahoo.fr;F;1989-01-14;2024-09-25;Marseille;13008;Google Ads;Oui;20.6;0
+C10579;jade.dubois508@gmail.com;F;1998-10-12;2021-01-05;Grenoble;38000;TikTok;Non;;3
+C10412;lea.robert467@free.fr;H;2002-03-24;2023-07-10;Paris;75011;Newsletter;Oui;44.7;5
+C11356;chloe.leroy472@outlook.fr;F;2003-09-10;2021-04-02;Montpellier;34000;TikTok;0;;7
+C10979;sofia.bernard14@yahoo.fr;F;;2024-02-15;Nice;06000;Bouche-à-oreille;Oui;19.5;5
+C11930; AMIRA.BERNARD783@OUTLOOK.FR;F;1979-11-27;2023-09-24;NICE;06000;Google Ads;Oui;41.4;14
+C11761;lucas.mercier475@orange.fr;H;2003-04-02;2025-08-13;Paris;75011;Instagram;Oui;19.3;3
+C11782;amira.benali310@gmail.com;H;2002-12-27;2023-10-10;Paris;75011;Tiktok;no;;2
+C11328;nathan.simon710@free.fr;F;1993-01-07;2023-02-07;Paris;75011;insta;Non;;5
+C11656;emma.laurent380@orange.fr;H;1990-06-12;2023-05-07;Grenoble;38000;Affiliation;Oui;23.8;9
+C11933;jade.martin413@outlook.fr;F;2009-09-08;2022-05-13;PARIS;75011;Instagram;Oui;13.9;2
+C11776;manon.leroy775@orange.fr;H;1990-03-17;2023-12-07;BORDEAUX;33000;insta;Non;;4
+C11699;camille.dubois866@orange.fr;F;1987-02-01;2024-08-17;Rennes;35000;Google Ads;Oui;21.9;5
+C10806;thomas.faure98@gmail.com;F;1993-09-19;2021-03-12;Paris;75011;Affiliation;1;35.6;5
+C10924;sofia.mercier77@hotmail.fr;F;1992-10-06;2024-01-29;Lyon;69003;Affiliation;Oui;25.9;5
+C10266; CAMILLE.DUBOIS913@OUTLOOK.FR;F;2008-07-02;2022-10-01;Toulouse;31000;TikTok;Non;;1
+C10194;louis.moreau901@outlook.fr;F;1997-06-07;2022-04-11;Grenoble;38000;Instagram;Oui;13.3;2
+C10313;lucas.leroy588@yahoo.fr;H;;2021-08-09;Bordeaux;33000;google ads;Oui;29.3;18
+C10981;louis.lefebvre898@free.fr;F;1993-03-17;2024-05-15;PARIS;75011;Instagram;Oui;11.7;6
+C11221;adam.simon943@free.fr;F;2003-11-07;2023-07-17;BORDEAUX;33000;Tiktok;Oui;25.1;5
+C10632; LOUISE.SIMON910@HOTMAIL.FR;H;1994-03-21;2022-02-07;RENNES;35000;TikTok;Non;;9
+C11921;amira.robert83@gmail.com;F;;2023-01-09;Paris;75011;Newsletter;Oui;42.3;5
+C10222;nathan.thomas486@outlook.fr;H;;2022-10-03;Marseille;13008;Bouche-à-oreille;Non;;7
+C10375;sofia.moreau392@gmail.com;H;2001-03-04;2021-02-05;Paris;75011;TikTok;Oui;18.0;2
+C10200;julie.laurent412@free.fr;H;1984-10-22;2021-12-23;Montpellier;34000;Google Ads;Non;;13
+C11113;ines.nguyen85@outlook.fr;F;1982-10-21;2022-02-26;Marseille;13008;Newsletter;Oui;46.7;17
+C10720;emma.moreau467@free.fr;F;2006-05-05;2021-10-08;Paris;75011;Google Ads;Oui;25.8;3
+C10915;nathan.petit93@yahoo.fr;F;2006-11-15;2021-03-09;Montpellier;34000;Tiktok;Non;;3
+C11604;thomas.petit721@orange.fr;F;;2022-02-28;Paris;75011;TikTok;Non;;1
+C11338;sarah.laurent963@free.fr;F;1991-12-18;2022-07-15;Bordeaux;33000;Google Ads;Oui;25.3;5
+C11775;julie.faure627@orange.fr;;2002-09-25;2023-12-06;Toulouse;31000;Instagram;Oui;0.068;3
+C11021;louis.robert939@hotmail.fr;F;1997-03-08;2021-06-03;Montpellier;34000;TikTok;Non;;4
+C11723;jade.petit691@yahoo.fr;H;1986-08-13;2021-12-26;Paris;75011;Google Ads;Oui;21.9;12
+C10661;julie.nguyen174@yahoo.fr;F;2000-12-20;2022-04-06;Rennes;35000;Instagram;Oui;21.0;9
+C11508;thomas.michel496@gmail.com;F;1988-09-04;2025-01-17;Rennes;35000;google ads;Oui;27.1;10
+C11534;emma.petit775@hotmail.fr;F;1979-04-09;2022-02-09;Lille;59000;Google Ads;Oui;24.5;2
+C11090;sarah.thomas419@hotmail.fr;H;1978-05-13;2021-01-03;Lyon;69003;Newsletter;Oui;40.9;6
+C11010;nathan.leroy45@outlook.fr;F;1979-09-13;2022-03-24;Nantes;44000;Instagram;Oui;36.5;14
+C10379;manon.mercier332@hotmail.fr;F;1985-05-16;2024-06-30;Lyon;69003;google ads;Non;;4
+C11561;hugo.thomas238@hotmail.fr;F;1990-05-28;2025-06-24;Toulouse;31000;Google Ads;Oui;28.5;2
+C11243;louis.dubois766@hotmail.fr;F;;2025-06-15;Nantes;44000;Newsletter;Oui;43.2;4
+C10158;theo.robert756@orange.fr;H;1982-12-10;2024-01-28;Bordeaux;33000;Google Ads;Oui;21.7;1
+C11793;sofia.laurent738@orange.fr;H;1988-11-20;2024-03-10;;75011;Instagram;yes;15.7;10
+C10210;chloe.moreau781@hotmail.fr;F;1991-04-09;2022-10-22;Paris;75011;insta;Non;;11
+C10106;lucas.martin373@orange.fr;F;1996-06-22;2023-06-09;montpellier ;34000;TikTok;Non;;24
+C11389;louis.benali695@yahoo.fr;H;1999-07-09;2023-09-07;Paris;75011;Instagram;Non;;3
+C10209;camille.laurent626@yahoo.fr;H;1979-11-05;2025-07-03;Lille;59000;Google Ads;no;;17
+C11038;lucas.mercier536@free.fr;F;1995-01-10;2021-03-05;MONTPELLIER;34000;Google Ads;Non;;8
+C11708;louis.benali990@outlook.fr;H;1991-08-04;2023-10-17;Bordeaux;33000;Google Ads;1;24.3;5
+C11186;theo.dubois346@yahoo.fr;F;1984-07-10;2024-11-22;Paris;75011;Google Ads;Oui;19.5;2
+C10898;lea.petit698@outlook.fr;F;1988-11-22;2024-12-01;MARSEILLE;13008;Bouche-à-oreille;Oui;30.7;6
+C11472;manon.garcia204@orange.fr;F;2000-03-28;2023-10-22;Paris;75011;Instagram;Oui;12.5;5
+C10935;amira.thomas318@yahoo.fr;F;1977-08-06;2021-02-14;Marseille;13008;Google Ads;Oui;14.7;2
+C10516;chloe.petit286@orange.fr;F;1994-12-06;2022-11-17;Marseille;13008;Affiliation;Oui;52.9;20
+C11098;thomas.garcia82@yahoo.fr;H;1992-09-15;2025-09-09;Marseille;13008;Affiliation;0;;1
+C10603;ines.mercier772@outlook.fr;F;1991-11-25;2024-11-21;Paris;75011;Newsletter;yes;55.6;13
+C10746;hugo.benali635@outlook.fr;F;1993-03-15;2024-04-17;Lille;59000;google ads;Oui;28.0;5
+C11171;emma.bernard152@yahoo.fr;F;1984-11-16;2025-02-28;Lyon;69003;Affiliation;Oui;31.6;5
+C11184;theo.simon586@free.fr;F;1996-10-17;2021-02-05;Nice;06000;Instagram;Non;;9
+C10887;emma.bernard551@gmail.com;F;2002-06-03;2025-02-14;Paris;75011;TikTok;yes;11.5;6
+C11817;lea.nguyen342@yahoo.fr;H;1997-08-21;2024-01-25;Paris;75011;TikTok;Non;;6
+C10182;lea.simon592@hotmail.fr;F;2005-04-18;2023-08-11;Rennes;35000;TikTok;Non;;3
+C11068;chloe.leroy669@orange.fr;F;;2024-09-17;Bordeaux;33000;Newsletter;Oui;48.5;4
+C11964;louis.petit304@free.fr;H;1996-09-26;2021-04-23;MARSEILLE;13008;Affiliation;Oui;24.6;7
+C11156;louise.nguyen381@hotmail.fr;F;1989-06-26;2024-08-22;Toulouse;31000;Google Ads;0;;2
+C11353;manon.benali139@free.fr;H;;2023-02-05;Paris;75011;Google Ads;Oui;47.3;15
+C10272;nathan.mercier457@yahoo.fr;H;2008-05-15;2024-02-11;Paris;75011;Google Ads;Oui;25.5;9
+C10100;emma.dubois421@orange.fr;F;1998-07-13;2023-11-18;Paris;75011;Affiliation;Oui;37.9;4
+C11093;chloe.moreau505@hotmail.fr;F;2005-02-26;2022-05-26;Paris;75011;TikTok;Non;;4
+C10894;manon.thomas171@outlook.fr;F;2000-05-14;2022-09-30;Marseille;13008;Google Ads;Oui;27.5;5
+C11264;adam.mercier680@hotmail.fr;F;1996-06-17;2023-04-20;Lyon;69003;Instagram;Oui;11.7;13
+C11319;adam.bernard606@hotmail.fr;H;1996-02-23;2023-10-03;LILLE;59000;Instagram;Oui;8.0;4
+C10198;lea.michel681@gmail.com;F;2007-05-07;2022-12-03;Montpellier;34000;Instagram;Non;;2
+C11415;lucas.bernard45@yahoo.fr;F;1990-07-07;2021-12-09;Paris;75011;Bouche-à-oreille;Non;;2
+C10304;ines.garcia513@gmail.com;F;1987-06-11;2021-05-02;Rennes;35000;Newsletter;Oui;54.3;6
+C11164;jade.lefebvre961@hotmail.fr;H;;2021-07-18;Montpellier;34000;Instagram;Oui;18.5;3
+C10047;louise.petit208@outlook.fr;H;1983-06-22;2025-02-15;paris ;75011;Google Ads;Non;;1
+C11714;manon.garcia474@yahoo.fr;;1994-01-07;2023-05-27;Lyon;69003;Google Ads;Oui;39.9;20
+C11880;yanis.dubois736@hotmail.fr;H;2001-02-22;2025-08-18;Lille;59000;Instagram;Oui;24.7;9
+C10248;jade.faure164@free.fr;F;1994-09-13;2025-05-05;Nice;06000;Tiktok;Non;;2
+C11475;emma.thomas889@free.fr;H;2009-08-16;2024-09-28;Bordeaux;33000;TikTok;0;;6
+C10591;lea.michel945@free.fr;H;;2023-12-31;marseille ;13008;TikTok;Non;;13
+C10229;julie.laurent65@gmail.com;H;1972-06-28;2023-11-03;bordeaux ;33000;Newsletter;Oui;44.5;6
+C11218;thomas.petit593@orange.fr;H;1984-02-10;2024-01-05;TOULOUSE;31000;Google Ads;Oui;23.6;19
+C11421;sarah.dubois23@free.fr;F;1999-07-15;2024-08-06;Paris;75011;google ads;0;;4
+C10550;louise.moreau633@orange.fr;H;1996-10-05;2022-11-12;Bordeaux;33000;Google Ads;Oui;24.4;3
+C11417; THEO.PETIT934@HOTMAIL.FR;F;1992-02-18;2021-02-21;Bordeaux;33000;TikTok;Non;;0
+C11236;ines.leroy947@gmail.com;H;2010-04-04;2022-05-30;Toulouse;31000;TikTok;1;19.7;7
+C10488;adam.michel843@outlook.fr;H;1986-12-03;2024-04-18;Paris;75011;Google Ads;Non;;12
+C10598;julie.garcia832@orange.fr;F;1991-03-16;2022-02-06;Lyon;69003;Affiliation;Non;;8
+C11019;louise.moreau788@yahoo.fr;H;;2023-11-20;Paris;75011;TikTok;Non;;12
+C10340;julie.martin413@orange.fr;F;2009-09-05;2023-09-09;Nice;06000;TikTok;Non;;1
+C11927;camille.laurent299@gmail.com;F;1987-01-04;2022-11-09;Strasbourg;67000;Newsletter;yes;30.5;4
+C10301;adam.durand583@free.fr;F;1988-11-08;2023-08-07;;31000;Google Ads;Oui;18.4;4
+C19011;Adam.bernard444@free.fr;;2002-12-03;2025-09-01;Toulouse;31000;Tiktok;Non;;27
+C10318;emma.moreau796@hotmail.fr;F;1992-06-15;2024-02-25;Paris;75011;Affiliation;Non;;7
+C11555;louise.martin80@yahoo.fr;F;1996-03-08;2021-12-30;PARIS;75011;Google Ads;Oui;35.3;9
+C11943;amira.martin747@gmail.com;;1988-12-14;2023-05-24;Grenoble;38000;Google Ads;Non;;3
+C11679;julie.benali17@yahoo.fr;F;1986-10-15;2022-06-16;Paris;75011;Bouche-à-oreille;Oui;30.2;11
+C11320;ines.bernard502@orange.fr;F;1981-02-07;2025-03-15;Rennes;35000;Newsletter;Oui;34.9;3
+C10991;theo.faure412@gmail.com;F;2001-12-21;2021-05-21;Strasbourg;67000;Instagram;Oui;21.7;2
+C11207;nathan.dubois573@free.fr;H;2004-11-28;2022-06-17;Marseille;13008;Instagram;Non;;3
+C11626;yanis.michel604@orange.fr;F;1976-03-08;2022-05-14;marseille ;13008;Newsletter;1;50.2;1
+C10176;louis.nguyen182@outlook.fr;F;1975-05-13;2024-07-31;Marseille;13008;Bouche-à-oreille;Oui;26.6;2
+C10580;louis.bernard664@gmail.com;F;2001-06-13;2023-01-09;Lille;59000;TikTok;Non;;11
+C11625;thomas.robert171@orange.fr;F;1975-02-12;2022-11-29;Lille;59000;Newsletter;Non;;4
+C10312;sofia.moreau995@gmail.com;F;1991-03-05;2023-01-27;Nice;06000;Google Ads;Non;;20
+C11816;hugo.faure342@outlook.fr;H;2007-11-25;2024-06-05;Paris;75011;Instagram;Non;;6
+C11592;louise.garcia436@yahoo.fr;F;1999-06-05;2021-01-25;Rennes;35000;;yes;32.0;8
+C11823;chloe.leroy694@hotmail.fr;H;1995-11-14;2023-04-01;Paris;75011;;Oui;15.4;3
+C10335;ines.thomas463@orange.fr;H;1989-08-02;2023-09-09;Rennes;35000;Affiliation;Oui;22.2;4
+C11172;thomas.simon595@yahoo.fr;H;2010-12-28;2025-05-30;Strasbourg;67000;Tiktok;Oui;18.6;5
+C11983;yanis.bernard589@free.fr;F;1981-03-08;2022-04-10;NANTES;44000;Google Ads;0;;5
+C11361;thomas.leroy448@yahoo.fr;F;1999-06-22;2021-02-12;Bordeaux;33000;TikTok;Oui;5.3;11
+C11029;lea.mercier472@hotmail.fr;F;1983-02-11;2023-09-24;Paris;75011;Affiliation;1;23.6;6
+C10891;sofia.thomas223@orange.fr;F;1988-07-07;2021-07-07;Lille;59000;insta;Oui;16.5;6
+C10247;lea.bernard190@outlook.fr;;1970-10-08;2021-08-07;Toulouse;31000;Newsletter;Oui;35.4;8
+C11932;lea.simon244@outlook.fr;H;1983-09-10;2022-07-07;Nice;06000;Google Ads;Non;;5
+C10138;amira.mercier416@yahoo.fr;F;1994-08-12;2022-09-20;Montpellier;34000;Google Ads;Oui;22.1;1
+C10006;nathan.martin298@free.fr;H;1993-04-02;2023-05-11;Paris;75011;Affiliation;Non;;0
+C10329;louis.dubois703@outlook.fr;F;1991-12-07;2022-04-09;Lille;59000;Affiliation;Non;;24
+C11764;sofia.michel67@yahoo.fr;F;1994-03-28;2022-01-06;Toulouse;31000;Affiliation;Non;;5
+C11676; JADE.ROBERT165@GMAIL.COM;;1973-04-21;2021-12-23;;75011;Newsletter;Oui;33.8;7
+C11813;louise.robert505@free.fr;F;2010-03-14;2022-05-02;PARIS;75011;Tiktok;Oui;5.6;3
+C10693;louis.mercier855@gmail.com;H;2000-09-14;2021-08-23;Toulouse;31000;Affiliation;Non;;7
+C10051;sofia.lefebvre449@orange.fr;F;1982-01-17;2025-01-15;Nice;06000;Newsletter;Oui;39.5;5
+C10476;manon.garcia313@orange.fr;F;1994-02-18;2024-10-22;Paris;75011;TikTok;Non;;2
+C10612;emma.lefebvre265@outlook.fr;H;2010-03-17;2021-01-04;Paris;75011;TikTok;Oui;0.3;5
+C11120;theo.laurent410@free.fr;F;;2022-10-31;strasbourg ;67000;Newsletter;Oui;42.6;5
+C11929;chloe.bernard108@hotmail.fr;F;1984-08-28;2022-01-06;Paris;75011;google ads;Oui;24.8;2
+C11895;lucas.petit979@orange.fr;F;1997-04-28;2022-05-12;LILLE;59000;Instagram;Non;;5
+C11836;ines.petit445@yahoo.fr;F;1968-11-19;2024-03-17;lille ;59000;Newsletter;Oui;45.0;8
+C10267;thomas.leroy536@hotmail.fr;H;2005-08-20;2024-02-24;Lyon;69003;Tiktok;Non;;28
+C10703;chloe.benali872@outlook.fr;F;1997-06-23;2024-06-17;Bordeaux;33000;Instagram;1;16.5;10
+C10421;chloe.martin322@gmail.com;F;2010-04-25;2022-07-11;Nice;06000;;Non;;2
+C10551;sofia.petit543@yahoo.fr;F;1996-01-23;2024-06-22;Paris;75011;Bouche-à-oreille;Oui;26.0;7
+C10491;lea.martin329@free.fr;F;1990-06-20;2021-12-07;Paris;75011;Instagram;Oui;19.5;1
+C10826;sofia.thomas779@free.fr;F;1986-12-21;2022-08-06;Paris;75011;Instagram;Non;;7
+C19013;Jade.dubois363@orange.fr;F;1979-10-13;2025-09-01;Strasbourg;67000;Newsletter;Oui;0.398;6
+C11201;julie.garcia794@gmail.com;H;1986-06-19;2021-08-13;Paris;75011;Affiliation;Oui;26.7;5
+C11803;theo.laurent994@yahoo.fr;F;1978-08-14;2023-07-28;Lyon;69003;Google Ads;Oui;22.2;3
+C10038;lucas.moreau341@gmail.com;F;;2022-02-07;Paris;75011;Google Ads;Non;;6
+C10290;ines.laurent424@yahoo.fr;F;1969-02-13;2024-05-26;Nice;06000;Newsletter;Oui;41.0;8
+C10127;lea.benali47@orange.fr;F;2003-06-16;2021-09-03;Lyon;69003;TikTok;Non;;3
+C10357;louis.bernard586@orange.fr;H;1985-02-12;2022-02-02;Lille;59000;Bouche-à-oreille;Oui;36.1;11
+C10350;yanis.robert19@gmail.com;H;2006-12-22;2023-03-29;Lille;59000;TikTok;Oui;3.7;3
+C10854;thomas.dubois616@yahoo.fr;F;;2025-03-26;MARSEILLE;13008;Newsletter;Oui;53.6;25
+C10081;adam.nguyen683@outlook.fr;F;1981-07-20;2025-03-05;Paris;75011;Newsletter;Oui;0.453;6
+C11594;louis.garcia765@orange.fr;F;1993-06-08;2023-07-20;Paris;75011;insta;Oui;24.9;8
+C11225;sofia.lefebvre955@hotmail.fr;H;2006-12-20;2021-12-09;Paris;75011;Tiktok;Non;;10
+C11473;emma.simon739@orange.fr;F;1996-06-18;2024-06-21;Paris;75011;Affiliation;Oui;25.0;1
+C11364; YANIS.DURAND56@ORANGE.FR;F;1987-04-21;2021-04-17;paris ;75011;Newsletter;Oui;50.0;13
+C11621;jade.nguyen895@orange.fr;F;2002-11-05;2023-11-17;Paris;75011;TikTok;Non;;6
+C10886;theo.leroy504@free.fr;H;1993-12-24;2021-03-11;Paris;75011;Affiliation;1;9.0;4
+C11228;jade.durand536@orange.fr;H;1997-06-11;2021-04-21;Paris;75011;Tiktok;Oui;13.1;5
+C10217;lea.simon120@yahoo.fr;;1998-05-15;2022-02-27;PARIS;75011;Instagram;Oui;7.5;8
+C11596;amira.dubois713@free.fr;H;1969-08-24;2023-10-09;Paris;75011;Newsletter;Oui;64.8;14
+C11479;sarah.faure97@orange.fr;F;2008-09-04;2022-04-21;Bordeaux;33000;TikTok;Oui;7.2;3
+C10597;nathan.dubois857@hotmail.fr;F;1993-07-03;2024-08-13;Toulouse;31000;Newsletter;Oui;31.2;9
+C10161;nathan.durand365@hotmail.fr;F;1998-04-05;2025-01-26;Toulouse;31000;Instagram;Oui;24.9;19
+C10711;adam.nguyen723@yahoo.fr;F;1993-06-06;2025-09-19;Lyon;69003;Google Ads;Non;;10
+C11082; THOMAS.BERNARD229@HOTMAIL.FR;F;;2024-04-18;Toulouse;31000;Instagram;Oui;20.0;3
+C11482;theo.petit54@yahoo.fr;H;2003-03-10;2023-12-17;lyon ;69003;TikTok;Oui;7.7;1
+C11193;amira.michel483@free.fr;F;1998-06-03;2024-08-11;Strasbourg;67000;Newsletter;Oui;35.0;3
+C10896;julie.petit287@orange.fr;F;1992-03-16;2022-07-01;strasbourg ;67000;Affiliation;Oui;28.9;13
+C10325;manon.lefebvre799@gmail.com;F;;2021-01-22;montpellier ;34000;Affiliation;Oui;22.2;3
+C10909;jade.thomas349@gmail.com;F;1982-05-10;2024-09-26;PARIS;75011;Bouche-à-oreille;Oui;31.1;11
+C10237;lucas.nguyen660@free.fr;F;2005-06-03;2021-01-18;Paris;75011;Google Ads;no;;4
+C11271;nathan.thomas319@outlook.fr;F;1993-05-12;2025-05-22;;33000;Bouche-à-oreille;Non;;7
+C11387;hugo.martin342@gmail.com;F;2000-02-13;2021-12-16;Marseille;13008;insta;Non;;2
+C10949;emma.laurent774@free.fr;F;1998-08-13;2025-05-05;Lille;59000;Affiliation;Non;;11
+C11568;louis.laurent240@free.fr;H;2003-09-28;2022-10-18;RENNES;35000;TikTok;Non;;8
+C10088;sofia.laurent797@outlook.fr;H;2004-02-02;2021-04-28;Paris;75011;insta;Non;;22
+C11122;adam.durand974@hotmail.fr;F;1993-08-21;2023-06-12;Paris;75011;Affiliation;Oui;41.8;29
+C10882;julie.dubois465@free.fr;H;1986-01-24;2024-03-09;Marseille;13008;Newsletter;Oui;0.59;22
+C11334;louis.faure308@yahoo.fr;;1996-04-01;2025-04-08;Lyon;69003;Affiliation;Oui;19.3;6
+C19010;Louise.moreau550@hotmail.fr;H;1988-10-04;2025-09-01;Bordeaux;33000;Bouche-à-oreille;Oui;29.5;6
+C11086;thomas.moreau669@free.fr;F;1985-07-09;2021-04-18;Nantes;44000;Newsletter;Oui;42.5;11
+C11635;ines.leroy396@gmail.com;H;1979-06-09;2023-07-05;Paris;75011;Google Ads;Oui;12.2;6
+C10251;julie.dubois629@outlook.fr;F;2000-02-26;2024-06-12;Montpellier;34000;Bouche-à-oreille;Non;;5
+C10563;sofia.thomas19@free.fr;F;1993-09-22;2024-06-21;Marseille;13008;Affiliation;Oui;26.2;5
+C10694;julie.bernard993@gmail.com;;1989-06-08;2023-10-20;Paris;75011;Affiliation;Non;;5
+C11780;jade.durand517@free.fr;F;1984-10-08;2021-02-18;Lyon;69003;Newsletter;Oui;46.5;3
+C11928;adam.bernard797@hotmail.fr;F;2004-11-11;2023-06-30;;69003;Tiktok;Oui;21.7;7
+C11924;hugo.laurent42@free.fr;F;2003-01-02;2021-01-16;Nantes;44000;TikTok;Non;;2
+C10149;lea.michel492@orange.fr;H;2004-03-20;2022-12-16;Nice;06000;Google Ads;Non;;4
+C11995;lea.lefebvre79@outlook.fr;F;2010-06-28;2024-09-23;strasbourg ;67000;TikTok;Non;;13
+C11453;adam.benali812@hotmail.fr;F;2010-04-08;2024-02-09;Paris;75011;Instagram;0;;7
+C11197;theo.nguyen540@outlook.fr;F;1999-01-04;2024-11-02;Paris;75011;insta;Oui;6.0;6
+C10319;louise.benali48@free.fr;F;2001-02-26;2025-04-25;Marseille;13008;TikTok;Non;;11
+C11103;louis.bernard199@hotmail.fr;F;2010-01-12;2023-07-02;Toulouse;31000;TikTok;Oui;33.9;14
+C11048;amira.leroy261@hotmail.fr;F;;2023-06-04;Lyon;69003;Newsletter;Oui;47.7;3
+C11846;ines.martin447@orange.fr;F;2002-02-03;2021-09-23;BORDEAUX;33000;Instagram;Oui;16.0;5
+C10618;jade.petit449@free.fr;;1993-12-12;2025-01-20;Bordeaux;33000;;Oui;39.6;19
+C11907;lea.robert948@outlook.fr;F;1991-09-25;2025-09-18;Lille;59000;Instagram;Oui;19.1;2
+C11462;amira.faure334@orange.fr;F;1985-03-10;2021-03-26;Paris;75011;Newsletter;Non;;1
+C10671;thomas.dubois126@outlook.fr;F;1994-05-10;2023-05-10;Lille;59000;Instagram;Oui;14.9;6
+C11911;lucas.leroy278@free.fr;F;;2023-05-03;Marseille;13008;Instagram;Oui;20.1;4
+C10569;louis.lefebvre768@yahoo.fr;H;2010-03-26;2023-06-18;LYON;69003;Affiliation;Non;;12
+C10375;sofia.moreau392@gmail.com;H;2001-03-04;2021-02-05;Paris;75011;TikTok;Oui;18.0;2
+C11383;manon.simon832@hotmail.fr;F;1983-08-04;2025-02-14;LILLE;59000;Newsletter;Oui;47.4;5
+C10362;ines.garcia780@yahoo.fr;H;1985-09-22;2021-08-04;Rennes;35000;google ads;Non;;6
+C11052;julie.leroy455@free.fr;F;2006-12-10;2025-08-04;NANTES;44000;Google Ads;Non;;15
+C11425;louis.laurent857@yahoo.fr;H;2010-02-04;2022-04-30;PARIS;75011;Instagram;Oui;7.7;3
+C11411;thomas.simon276@gmail.com;F;1992-04-13;2023-11-17;Toulouse;31000;Google Ads;Oui;21.2;10
+C10035;camille.laurent874@gmail.com;H;2003-03-08;2023-03-22;Marseille;13008;Instagram;Oui;32.9;3
+C10566; LOUIS.ROBERT777@HOTMAIL.FR;H;1992-06-25;2024-06-03;Nice;06000;Instagram;1;12.8;3
+C10672;lea.martin640@orange.fr;F;1972-11-19;2025-10-20;;69003;Newsletter;Oui;42.0;1
+C11832;manon.moreau6@outlook.fr;H;1992-04-18;2022-10-09;Paris;75011;Affiliation;Oui;33.7;2
+C11066; ADAM.BERNARD462@OUTLOOK.FR;F;2005-04-11;2021-02-03;Grenoble;38000;TikTok;Oui;23.2;9
+C10500;amira.dubois117@free.fr;F;1996-07-18;2021-01-15;MARSEILLE;13008;Affiliation;Oui;19.7;8
+C10125;sofia.garcia882@gmail.com;F;2008-09-27;2025-06-10;Paris;75011;TikTok;Non;;4
+C10225;adam.simon287@outlook.fr;F;1992-04-21;2022-04-14;Lyon;69003;Instagram;Non;;6
+C11787;camille.dubois324@orange.fr;H;2003-05-27;2025-08-26;Lille;59000;Google Ads;Oui;27.1;7
+C11729;sofia.martin981@outlook.fr;F;1977-01-02;2021-12-15;Toulouse;31000;Newsletter;Oui;48.6;16
+C10801;hugo.benali983@outlook.fr;H;;2022-10-01;Paris;75011;TikTok;Non;;2
+C11330;manon.laurent596@hotmail.fr;H;1991-05-10;2024-10-30;LYON;69003;Newsletter;Oui;53.3;14
+C11132;sarah.mercier288@free.fr;F;1971-02-01;2023-03-17;Rennes;35000;Bouche-à-oreille;1;21.9;2
+C10426;nathan.thomas161@free.fr;F;1990-02-25;2021-12-03;Marseille;13008;Newsletter;yes;35.5;4
+C11016;chloe.petit448@orange.fr;H;2007-06-20;2021-04-09;MARSEILLE;13008;Instagram;Non;;1
+C11871;nathan.mercier632@outlook.fr;H;1991-03-22;2024-08-30;Toulouse;31000;Google Ads;Non;;5
+C10830;amira.garcia819@hotmail.fr;;1996-05-24;2022-05-26;Paris;75011;insta;Oui;24.1;9
+C11885;hugo.benali789@gmail.com;;2002-02-08;2025-04-13;Paris;75011;TikTok;Non;;26
+C10926;jade.benali654@yahoo.fr;H;1982-02-05;2023-06-24;toulouse ;31000;Newsletter;yes;50.1;2
+C10716;hugo.benali986@yahoo.fr;H;1983-12-15;2021-11-20;Rennes;35000;Google Ads;Oui;35.3;7
+C10041;hugo.nguyen20@yahoo.fr;F;2010-05-26;2021-04-27;Nice;06000;;Non;;10
+C10154;hugo.laurent743@gmail.com;F;1999-05-01;2023-01-27;Lyon;69003;Affiliation;Oui;21.0;4
+C11301;louis.lefebvre989@outlook.fr;H;1998-06-23;2023-03-31;Nantes;44000;;Oui;29.1;6
+C10906;chloe.martin362@free.fr;;2010-09-15;2022-12-15;TOULOUSE;31000;TikTok;Non;;10
+C10506;emma.mercier53@outlook.fr;F;1986-08-03;2021-11-07;Grenoble;38000;Bouche-à-oreille;Non;;8
+C10769;jade.faure224@yahoo.fr;H;1997-07-02;2022-01-01;PARIS;75011;Affiliation;Oui;18.2;5
+C11664;sofia.benali320@gmail.com;F;1991-04-12;2021-04-14;Lyon;69003;Affiliation;Oui;23.7;6
+C11874;emma.laurent198@gmail.com;F;2002-07-16;2025-04-23;Paris;75011;Instagram;Oui;8.3;10
+C11770;theo.laurent676@hotmail.fr;F;1998-03-27;2024-03-31;Lille;59000;;Oui;11.8;5
+C11428;sarah.petit779@outlook.fr;F;1982-09-02;2021-09-19;Marseille;13008;Google Ads;Non;;5
+C11983;yanis.bernard589@free.fr;F;1981-03-08;2022-04-10;NANTES;44000;Google Ads;0;;5
+C11056;thomas.thomas237@gmail.com;F;2010-07-12;2024-02-01;Toulouse;31000;Instagram;Non;;5
+C11133;manon.bernard516@free.fr;H;2002-08-20;2022-05-15;Paris;75011;TikTok;Oui;17.9;3
+C10372;hugo.benali618@hotmail.fr;F;1993-07-07;2022-03-08;Lille;59000;Google Ads;Non;;10
+C11502;thomas.martin932@gmail.com;F;1984-04-09;2023-07-15;Nantes;44000;Google Ads;Oui;19.4;15
+C11666;jade.michel122@hotmail.fr;H;1998-06-25;2021-11-21;Lille;59000;Google Ads;Oui;30.9;6
+C10049;julie.faure330@yahoo.fr;F;1992-10-06;2022-12-06;Lyon;69003;Newsletter;Oui;48.4;12
+C11268;louise.dubois852@hotmail.fr;F;1986-01-10;2023-10-21;strasbourg ;67000;Newsletter;Oui;43.4;4
+C11352;camille.benali274@gmail.com;F;1988-01-16;2024-01-04;Nice;06000;Bouche-à-oreille;Oui;29.3;5
+C11821;yanis.michel807@orange.fr;F;1971-08-06;2022-02-02;paris ;75011;Newsletter;Oui;39.8;2
+C11284;jade.michel242@yahoo.fr;F;2010-08-17;2021-06-13;Nice;06000;TikTok;Non;;5
+C11213;lea.martin255@outlook.fr;F;2001-02-05;2022-12-25;Grenoble;38000;Instagram;Non;;3
+C10115;sofia.nguyen184@orange.fr;F;1981-07-07;2025-10-14;Rennes;35000;Newsletter;Oui;42.2;7
+C11412;nathan.bernard527@outlook.fr;F;2003-04-07;2024-05-25;Paris;75011;Instagram;Oui;34.3;8
+C11715;sarah.bernard71@gmail.com;F;1994-12-19;2021-06-08;Lille;59000;Bouche-à-oreille;Oui;31.0;7
+C10073;louise.simon646@yahoo.fr;F;1977-08-16;2023-08-26;Strasbourg;67000;Newsletter;Oui;39.7;3
+C10112;camille.moreau956@free.fr;H;1986-08-03;2025-08-14;Nantes;44000;Bouche-à-oreille;Oui;39.9;8
+C10170;louis.simon991@free.fr;F;2004-03-14;2021-11-27;Lyon;69003;TikTok;Oui;14.4;8
+C11792;ines.lefebvre955@outlook.fr;H;2006-01-05;2021-09-28;Toulouse;31000;TikTok;Non;;3
+C11333;ines.simon69@yahoo.fr;F;1999-02-04;2021-05-09;Paris;75011;TikTok;Non;;12
+C10151;julie.robert56@hotmail.fr;H;1997-08-04;2022-04-03;;33000;Google Ads;Oui;23.6;3
+C10408;camille.petit900@free.fr;H;1989-06-07;2025-02-10;Marseille;13008;Google Ads;Non;;27
+C11250;hugo.leroy527@hotmail.fr;F;1998-05-05;2024-12-17;Paris;75011;Affiliation;Oui;23.2;6
+C11801;sarah.michel675@gmail.com;F;1994-09-14;2024-04-18;Nantes;44000;TikTok;Non;;5
+C11554;manon.nguyen763@orange.fr;F;1994-06-23;2024-07-14;Toulouse;31000;Instagram;Non;;22
+C11280;sarah.robert464@outlook.fr;F;1985-08-23;2021-02-11;Toulouse;31000;Google Ads;Oui;21.6;10
+C11808;theo.leroy502@gmail.com;F;1994-10-11;2022-02-03;lyon ;69003;Affiliation;Oui;36.7;13
+C11533;sarah.garcia827@orange.fr;F;1984-03-04;2024-04-07;Paris;75011;Newsletter;Oui;44.7;3
+C10650;adam.laurent14@hotmail.fr;F;1988-02-15;2021-06-29;Marseille;13008;Google Ads;Oui;26.2;13
+C10423;yanis.lefebvre459@outlook.fr;F;2010-02-18;2025-06-14;;31000;Instagram;Oui;24.0;6
+C10189;sofia.michel537@hotmail.fr;H;1996-06-18;2023-09-10;Paris;75011;Instagram;Oui;24.8;6
+C10624;yanis.nguyen796@orange.fr;F;1999-10-16;2024-07-27;Marseille;13008;Google Ads;0;;3
+C11916;jade.moreau170@outlook.fr;F;2000-12-23;2023-06-29;Nice;06000;Instagram;Non;;3
+C10031;emma.bernard765@hotmail.fr;F;1994-02-03;2023-10-25;Lyon;69003;Instagram;Non;;4
+C11513;ines.simon534@yahoo.fr;F;1996-10-28;2025-09-27;Paris;75011;Bouche-à-oreille;Non;;2
+C11798;jade.durand112@outlook.fr;H;1997-01-19;2023-07-22;TOULOUSE;31000;Google Ads;Oui;29.2;6
+C10771;camille.moreau381@orange.fr;H;1997-10-16;2023-03-14;Lyon;69003;TikTok;Oui;22.4;10
+C10269;adam.mercier292@orange.fr;H;;2021-05-23;Montpellier;34000;Instagram;Non;;4
+C11973;julie.mercier581@orange.fr;F;2007-03-28;2025-03-10;Nantes;44000;Instagram;Non;;4
+C11000;emma.martin560@outlook.fr;F;2009-05-09;2021-12-15;Lille;59000;;Oui;18.6;15
+C10761;sarah.robert59@gmail.com;F;1999-04-06;2023-02-20;Toulouse;31000;Instagram;Oui;8.5;2
+C11693;thomas.michel135@gmail.com;F;1992-12-16;2023-01-06;Grenoble;38000;Affiliation;Non;;11
+C11403;chloe.lefebvre423@hotmail.fr;H;1996-06-24;2023-04-21;Bordeaux;33000;Affiliation;yes;0.309;10
+C10587;adam.dubois841@hotmail.fr;;1996-06-14;2024-08-09;Grenoble;38000;TikTok;Non;;7
+C10135;amira.durand477@free.fr;H;1994-03-24;2022-08-23;LYON;69003;Newsletter;Oui;0.564;5
+C10390;louise.benali428@outlook.fr;H;1988-08-28;2024-12-06;Nice;06000;Newsletter;Non;;4
+C10233;julie.laurent295@orange.fr;H;2010-10-12;2023-12-26;;33000;TikTok;Non;;24
+C11735;louise.lefebvre238@hotmail.fr;H;1993-02-18;2021-05-18;Toulouse;31000;Bouche-à-oreille;Oui;48.4;19
+C11381;sofia.laurent278@outlook.fr;F;1990-10-06;2023-10-09;Paris;75011;Affiliation;Oui;13.7;11
+C11238;amira.durand131@yahoo.fr;F;1995-08-18;2021-07-04;Bordeaux;33000;Google Ads;Non;;9
+C10458;nathan.simon599@yahoo.fr;F;2002-07-12;2024-05-28;paris ;75011;TikTok;Non;;4
+C10805;jade.thomas123@orange.fr;H;1995-12-18;2021-07-26;Toulouse;31000;Instagram;Non;;8
+C11701;lea.moreau247@outlook.fr;F;1973-09-18;2024-05-01;NANTES;44000;Bouche-à-oreille;1;15.7;11
+C10897;yanis.moreau485@gmail.com;H;1988-09-16;2022-10-01;Strasbourg;67000;Newsletter;Oui;35.7;5
+C11452;ines.durand623@gmail.com;H;1986-06-08;2024-07-04;Lille;59000;Newsletter;0;;4
+C10633;thomas.thomas124@gmail.com;H;2007-05-12;2023-07-12;Marseille;13008;insta;Non;;7
+C11176;theo.benali348@hotmail.fr;H;1992-12-12;2021-06-07;Bordeaux;33000;Google Ads;Oui;26.1;5
+C10459;hugo.benali45@hotmail.fr;H;1999-05-15;2023-01-26;Lyon;69003;Affiliation;Non;;7
+C11142;emma.simon941@orange.fr;F;1992-07-28;2021-03-31;Marseille;13008;Instagram;Non;;10
+C10163;jade.bernard780@hotmail.fr;F;1988-01-25;2023-01-31;Marseille;13008;Bouche-à-oreille;Oui;24.0;1
+C11235;jade.robert233@free.fr;H;1989-02-13;2021-06-21;nice ;06000;Affiliation;Non;;8
+C10578;manon.leroy876@free.fr;H;1990-08-16;2023-12-06;Marseille;13008;Google Ads;Non;;2
+C11231;yanis.laurent100@free.fr;F;1997-12-06;2025-10-31;Marseille;13008;Bouche-à-oreille;1;19.7;9
+C11771;louise.michel425@outlook.fr;H;1988-11-20;2023-12-28;Paris;75011;Google Ads;Oui;0.236;4
+C11116;thomas.moreau270@gmail.com;H;2004-04-20;2022-02-01;Grenoble;38000;TikTok;Oui;7.4;3
+C11845;sofia.garcia272@hotmail.fr;F;2002-02-18;2023-07-09;Toulouse;31000;TikTok;Oui;7.4;3
+C11618;hugo.mercier346@gmail.com;H;1997-11-01;2024-03-27;Paris;75011;Affiliation;Oui;27.7;1
+C10328;emma.leroy285@free.fr;F;1985-08-19;2022-05-10;Marseille;13008;Google Ads;Non;;1
+C11795;nathan.nguyen201@gmail.com;H;1995-04-02;2025-02-20;Paris;75011;Google Ads;Oui;27.8;3
+C10378;amira.petit532@yahoo.fr;F;2003-07-04;2024-01-29;Paris;75011;Instagram;Non;;3
+C10555;camille.robert715@yahoo.fr;F;1986-07-05;2023-05-12;Lille;59000;Google Ads;no;;3
+C10510;jade.leroy437@hotmail.fr;F;1998-02-19;2024-03-21;Lyon;69003;Google Ads;Oui;27.3;5
+C10943;thomas.lefebvre355@hotmail.fr;F;1983-02-15;2025-08-30;Marseille;13008;Bouche-à-oreille;Oui;21.3;5
+C10954;ines.simon520@yahoo.fr;F;;2023-03-09;Paris;75011;google ads;Oui;42.0;24
+C10245; JADE.MERCIER885@OUTLOOK.FR;H;1987-03-19;2022-07-17;Bordeaux;33000;Google Ads;Non;;5
+C10322;manon.faure647@outlook.fr;F;1985-09-15;2023-08-26;Lyon;69003;Affiliation;Non;;4
+C11691;ines.bernard189@orange.fr;F;1979-01-18;2021-01-10;Lyon;69003;Google Ads;Oui;25.6;1
+C11758;chloe.nguyen953@hotmail.fr;F;2010-02-02;2022-03-21;Bordeaux;33000;Instagram;Oui;7.3;8
+C10108;nathan.martin133@hotmail.fr;F;2008-06-25;2023-03-24;Paris;75011;Tiktok;Non;;4
+C10428;sofia.durand561@free.fr;F;1992-11-15;2022-08-01;Lyon;69003;Instagram;Non;;7
+C11951;thomas.faure796@gmail.com;F;2007-06-25;2023-04-06;Paris;75011;TikTok;Non;;5
+C10914;theo.mercier131@hotmail.fr;F;1977-05-18;2021-08-31;Paris;75011;google ads;Oui;29.5;3
+C10643;theo.martin88@orange.fr;F;2003-10-17;2021-10-13;Paris;75011;Instagram;0;;10
+C10880;theo.martin197@orange.fr;F;1998-05-08;2023-09-08;Paris;75011;TikTok;Oui;17.6;18
+C10007;chloe.thomas255@free.fr;H;1988-07-18;2021-05-17;Rennes;35000;Instagram;Oui;16.4;5
+C10686;sarah.mercier99@yahoo.fr;F;1999-03-04;2022-12-22;Paris;75011;Instagram;Oui;19.1;8
+C11110;jade.moreau909@yahoo.fr;F;2010-02-01;2023-12-18;Nantes;44000;TikTok;Non;;3
+C11536;jade.bernard238@outlook.fr;H;1974-03-16;2025-07-01;;75011;;Oui;38.4;4
+C11451;julie.mercier48@free.fr;F;1989-09-28;2023-10-17;Paris;75011;Instagram;Non;;4
+C11355;chloe.dubois851@free.fr;F;1987-03-24;2021-12-22;Toulouse;31000;Google Ads;Oui;20.1;5
+C11658;lea.lefebvre582@gmail.com;H;1987-08-23;2025-05-14;Paris;75011;Newsletter;Oui;43.7;6
+C10676;amira.faure890@gmail.com;F;2010-11-17;2025-01-04;Paris;75011;Instagram;Non;;3
+C10745;theo.laurent943@free.fr;F;1986-01-04;2023-11-29;Nantes;44000;Google Ads;Oui;28.3;11
+C11118;lea.mercier889@gmail.com;F;1998-05-16;2022-05-03;GRENOBLE;38000;Bouche-à-oreille;Non;;5
+C11392;yanis.simon466@free.fr;H;2010-03-13;2024-03-20;Lille;59000;Affiliation;Oui;10.9;5
+C10236;camille.durand142@outlook.fr;F;2004-02-22;2024-03-05;Toulouse;31000;Google Ads;Non;;9
+C11015;chloe.michel945@free.fr;F;;2021-02-23;Rennes;35000;Affiliation;Non;;8
+C11202; LOUISE.THOMAS380@GMAIL.COM;F;2003-03-17;2023-11-25;Paris;75011;Affiliation;Oui;14.3;5
+C11784;louise.thomas64@free.fr;H;2000-03-07;2023-07-31;Toulouse;31000;Google Ads;Oui;29.9;6
+C10344;chloe.dubois155@outlook.fr;H;1988-08-12;2025-10-17;Lyon;69003;Google Ads;Oui;33.9;14
+C10762;lea.mercier831@orange.fr;H;1988-09-25;2024-11-02;Grenoble;38000;Instagram;Non;;4
+C11547;nathan.bernard247@free.fr;F;1995-06-11;2023-07-30;;67000;insta;Oui;27.8;6
+C10756;ines.nguyen48@gmail.com;H;2006-03-11;2023-12-04;Strasbourg;67000;TikTok;Oui;2.2;1
+C11194;amira.thomas86@gmail.com;H;1995-10-14;2021-08-05;;69003;Affiliation;Oui;17.6;9
+C11391;lucas.faure151@outlook.fr;;1998-04-10;2021-11-03;;75011;Instagram;0;;3
+C10707;sofia.petit938@free.fr;H;1997-09-14;2025-07-16;Bordeaux;33000;Affiliation;Non;;17
+C11859;thomas.laurent944@outlook.fr;F;1989-05-05;2021-06-14;paris ;75011;Newsletter;Non;;9
+C10302;sofia.dubois51@gmail.com;F;1990-02-23;2021-06-16;Paris;75011;Affiliation;Oui;38.2;9
+C11828;lucas.lefebvre226@yahoo.fr;F;1985-09-17;2024-01-06;Lille;59000;Affiliation;Oui;32.4;6
+C11663;yanis.garcia449@orange.fr;F;2010-08-09;2021-07-02;Lille;59000;TikTok;Oui;24.6;19
+C10892;hugo.petit848@outlook.fr;F;2004-03-09;2025-05-29;Lille;59000;Instagram;Oui;21.2;5
+C11996;camille.faure812@hotmail.fr;F;1997-10-07;2024-05-13;Lyon;69003;Instagram;Oui;22.1;5
+C10594;emma.mercier703@yahoo.fr;F;1990-06-08;2024-11-28;Toulouse;31000;Google Ads;Non;;7
+C10358;adam.faure948@free.fr;H;1991-06-08;2023-12-01;Paris;75011;Bouche-à-oreille;yes;23.8;4
+C11123;louise.bernard598@orange.fr;F;1983-06-10;2023-12-30;Paris;75011;Bouche-à-oreille;Oui;31.0;3
+C10530;theo.faure764@hotmail.fr;H;1988-01-01;2022-03-22;Lyon;69003;Newsletter;Oui;39.3;4
+C10610;yanis.benali641@orange.fr;H;;2024-01-23;Nice;06000;TikTok;Non;;5
+C10537;lea.robert920@hotmail.fr;F;1980-07-24;2024-01-23;Nantes;44000;Newsletter;Oui;46.0;4
+C10973;louise.faure88@gmail.com;F;;2024-08-24;Nice;06000;Bouche-à-oreille;Non;;2
+C11315;thomas.nguyen528@yahoo.fr;F;;2021-06-16;Paris;75011;Instagram;Oui;14.8;8
+C11669;ines.thomas215@yahoo.fr;F;2003-05-12;2024-10-21;Lyon;69003;TikTok;Non;;3
+C11562;amira.thomas878@free.fr;F;1991-08-23;2021-12-16;Marseille;13008;Google Ads;Non;;18
+C10822;amira.robert785@yahoo.fr;F;1969-04-24;2025-06-17;Rennes;35000;Newsletter;Oui;30.2;11
+C11558;sarah.simon265@orange.fr;H;2010-08-16;2023-07-19;Marseille;13008;Instagram;Non;;0
+C10002;jade.benali13@yahoo.fr;F;2005-06-05;2021-12-11;Toulouse;31000;TikTok;Non;;3
+C10336;sarah.robert918@outlook.fr;F;2000-01-24;2021-12-11;Grenoble;38000;Instagram;Oui;18.7;7
+C11532;nathan.mercier983@gmail.com;F;;2025-03-09;Paris;75011;TikTok;Non;;1
+C10844;louis.martin941@outlook.fr;H;1989-12-17;2024-10-25;Lyon;69003;Google Ads;Oui;22.4;4
+C10617;louise.durand970@gmail.com;F;1993-09-11;2022-11-23;Rennes;35000;TikTok;Non;;2
+C10649;louise.durand353@free.fr;H;1987-06-20;2023-10-08;Lyon;69003;Instagram;Oui;22.3;0
+C11083; NATHAN.LEFEBVRE183@YAHOO.FR;F;2003-10-04;2022-05-24;Toulouse;31000;TikTok;Non;;5
+C11844;sofia.thomas425@orange.fr;H;2003-09-23;2022-12-08;lyon ;69003;Instagram;Oui;32.8;8
+C11672;thomas.dubois846@hotmail.fr;F;1992-10-11;2021-02-20;;13008;TikTok;Non;;7
+C10860;thomas.mercier447@free.fr;F;1989-03-28;2023-10-03;LYON;69003;Bouche-à-oreille;Non;;4
+C10188;nathan.benali72@gmail.com;H;1996-02-26;2023-12-23;Toulouse;31000;Instagram;1;22.6;4
+C11650;manon.martin69@orange.fr;F;1989-09-09;2024-09-21;Paris;75011;Affiliation;Oui;34.2;5
+C10232;camille.martin725@orange.fr;H;2000-06-01;2025-03-05;Grenoble;38000;TikTok;Non;;4
+C10920;ines.michel449@yahoo.fr;F;2008-07-15;2025-05-02;Paris;75011;TikTok;Oui;23.6;8
+C11345;adam.petit494@outlook.fr;;1991-05-14;2022-12-05;Bordeaux;33000;Instagram;Non;;5
+C10589;ines.dubois611@hotmail.fr;H;1993-08-25;2021-10-06;Nantes;44000;Affiliation;Oui;39.5;3
+C10249;amira.simon455@orange.fr;F;2005-02-08;2022-10-09;Paris;75011;TikTok;Non;;17
+C11145;adam.nguyen637@orange.fr;H;1990-03-15;2024-09-22;Nantes;44000;Google Ads;Oui;27.5;5
+C11313;lucas.faure509@free.fr;F;1984-01-18;2025-04-15;Lille;59000;Bouche-à-oreille;Oui;44.4;15
+C10601;jade.laurent930@orange.fr;F;2008-10-04;2021-02-04;toulouse ;31000;TikTok;Non;;3
+C11595;louise.robert513@outlook.fr;F;2005-10-13;2022-07-06;Paris;75011;TikTok;yes;13.0;7
+C11829;yanis.faure879@hotmail.fr;F;1991-04-25;2023-11-03;Nantes;44000;Instagram;Oui;22.9;1
+C10615;lucas.thomas793@hotmail.fr;H;1985-04-02;2023-04-30;Paris;75011;Google Ads;Oui;34.9;8
+C11720;thomas.lefebvre906@orange.fr;H;1983-04-05;2023-02-17;Bordeaux;33000;Newsletter;Oui;45.2;5
+C10710; LOUISE.LEFEBVRE934@FREE.FR;F;1981-06-15;2025-08-01;Bordeaux;33000;Instagram;Oui;12.4;7
+C11942;camille.michel219@yahoo.fr;F;1980-06-28;2024-03-10;MARSEILLE;13008;Newsletter;Oui;34.4;7
+C10187;adam.lefebvre975@hotmail.fr;;1982-07-17;2021-01-20;Montpellier;34000;Google Ads;Oui;15.8;10
+C10824;ines.mercier613@gmail.com;F;2007-09-28;2023-09-04;Lille;59000;TikTok;Non;;7
+C10916;adam.bernard308@yahoo.fr;F;1995-05-14;2022-06-01;Marseille;13008;Instagram;Oui;4.8;1
+C11519;theo.simon962@yahoo.fr;F;2006-09-14;2024-01-25;Paris;75011;insta;Oui;19.2;0
+C11009;jade.lefebvre951@outlook.fr;F;2006-12-15;2021-07-28;Paris;75011;Tiktok;Non;;3
+C11894;emma.nguyen95@outlook.fr;H;1981-01-13;2025-06-15;Lille;59000;Google Ads;Oui;22.4;3
+C11754;louis.faure995@hotmail.fr;F;1983-09-06;2025-09-23;Toulouse;31000;Newsletter;Non;;1
+C11151;jade.faure632@yahoo.fr;F;1992-10-27;2022-10-23;Paris;75011;Affiliation;Non;;7
+C10253;ines.bernard312@outlook.fr;H;2001-02-26;2024-09-25;Lyon;69003;TikTok;Oui;13.2;6
+C11727;louise.dubois336@hotmail.fr;F;1992-06-03;2021-06-22;Toulouse;31000;Instagram;0;;4
+C10872;lucas.dubois230@hotmail.fr;F;1996-02-15;2024-02-16;Nantes;44000;Instagram;Oui;13.3;2
+C11838;nathan.benali596@outlook.fr;F;1992-07-11;2025-01-13;Rennes;35000;Newsletter;Oui;44.5;9
+C10317;emma.mercier843@orange.fr;H;1974-06-11;2021-11-15;Bordeaux;33000;Newsletter;Oui;41.2;6
+C10934;chloe.robert600@outlook.fr;F;1999-03-14;2021-12-23;MARSEILLE;13008;Affiliation;Oui;13.2;6
+C11810;sarah.lefebvre349@hotmail.fr;H;2003-09-13;2021-02-21;TOULOUSE;31000;Affiliation;Oui;15.1;2
+C10124;theo.lefebvre406@orange.fr;H;2002-11-12;2024-03-15;;31000;Tiktok;Oui;18.1;5
+C10709;emma.moreau290@outlook.fr;H;1990-10-08;2023-03-06;Paris;75011;Affiliation;Oui;18.7;1
+C10895;chloe.martin825@free.fr;F;1985-09-01;2023-08-15;Rennes;35000;Google Ads;Oui;38.4;8
+C11043;theo.durand939@free.fr;F;1995-02-02;2025-08-27;toulouse ;31000;Google Ads;Oui;31.6;5
+C11348;sofia.michel942@free.fr;H;1999-07-07;2022-12-14;Paris;75011;Google Ads;Oui;0.437;17
+C10518;lea.mercier304@outlook.fr;H;2000-05-09;2022-01-23;Paris;75011;insta;Non;;5
+C10636;ines.laurent426@hotmail.fr;F;1995-08-27;2025-03-21;Paris;75011;Instagram;Non;;6
+C10093;ines.simon468@yahoo.fr;F;1980-05-21;2022-04-14;Strasbourg;67000;Bouche-à-oreille;Oui;28.5;3
+C10244;emma.simon32@hotmail.fr;F;1998-12-02;2023-05-11;Lille;59000;Google Ads;yes;25.6;8
+C11612;lucas.lefebvre892@gmail.com;F;1989-11-26;2024-12-04;Bordeaux;33000;Google Ads;Oui;34.7;16
+C10449;camille.martin92@hotmail.fr;H;1990-02-07;2024-08-12;Rennes;35000;Affiliation;1;37.4;13
+C11272;yanis.benali761@hotmail.fr;F;;2024-04-19;Paris;75011;Bouche-à-oreille;Oui;14.9;7
+C11376;lea.moreau859@free.fr;F;2009-01-02;2022-10-18;Strasbourg;67000;TikTok;Oui;7.7;9
+C11260; SOFIA.ROBERT677@YAHOO.FR;H;2002-02-01;2021-10-11;marseille ;13008;Instagram;Non;;6
+C10609;manon.faure935@hotmail.fr;F;1992-11-01;2022-03-25;Bordeaux;33000;Affiliation;Oui;26.3;2
+C11590;ines.petit698@gmail.com;F;1979-10-02;2021-04-21;Paris;75011;Google Ads;Oui;33.9;10
+C10842;hugo.robert933@outlook.fr;F;1990-11-21;2022-02-15;Lille;59000;google ads;1;13.2;1
+C10478;adam.benali190@yahoo.fr;H;1980-04-12;2025-04-02;Strasbourg;67000;Newsletter;Oui;42.1;5
+C10263;amira.moreau677@hotmail.fr;F;2004-08-10;2021-12-25;Nice;06000;Instagram;Non;;10
+C10058;emma.nguyen797@yahoo.fr;F;1988-09-22;2023-12-14;Montpellier;34000;Bouche-à-oreille;Oui;26.2;3
+C10430;hugo.laurent141@orange.fr;F;1993-11-11;2025-06-15;Grenoble;38000;Bouche-à-oreille;0;;10
+C10250;adam.nguyen974@orange.fr;F;;2023-04-25;Bordeaux;33000;Newsletter;Non;;4
+C11106;louis.leroy447@gmail.com;H;1992-06-25;2021-05-31;Paris;75011;TikTok;Oui;14.2;2
+C10020;hugo.bernard399@outlook.fr;F;1992-07-04;2021-05-31;Paris;75011;Instagram;Non;;10
+C11420;sofia.faure334@hotmail.fr;F;2000-05-02;2023-11-21;Paris;75011;TikTok;Oui;10.0;4
+C10714;amira.martin173@yahoo.fr;F;;2023-02-06;Rennes;35000;Newsletter;Non;;1
+C11910;julie.thomas761@hotmail.fr;F;2003-11-15;2021-04-03;Bordeaux;33000;TikTok;Non;;7
+C11108;emma.durand220@outlook.fr;F;1999-01-13;2023-02-25;Marseille;13008;Google Ads;Oui;18.6;3
+C10839;adam.bernard247@hotmail.fr;F;2000-02-06;2022-11-06;Montpellier;34000;TikTok;Oui;0.0;2
+C10486;jade.benali501@yahoo.fr;H;2001-05-03;2025-10-24;Toulouse;31000;TikTok;Oui;20.2;13
+C10403;julie.lefebvre685@free.fr;F;1994-12-13;2023-03-25;Rennes;35000;google ads;Non;;10
+C11458; AMIRA.DUBOIS57@ORANGE.FR;F;2004-04-21;2023-09-06;Paris;75011;Instagram;Oui;26.6;10
+C10354;louise.bernard927@hotmail.fr;F;1998-01-05;2021-06-25;PARIS;75011;Instagram;Oui;21.1;9
+C11875;lucas.michel652@orange.fr;H;1996-07-11;2024-12-20;Bordeaux;33000;;Non;;5
+C11208;ines.laurent830@yahoo.fr;;1992-12-24;2021-06-24;;06000;Instagram;Oui;17.2;7
+C11655;amira.laurent636@gmail.com;H;1986-01-28;2024-01-16;Bordeaux;33000;Google Ads;Non;;10
+C11826;hugo.simon179@orange.fr;H;;2025-05-11;Paris;75011;Instagram;Non;;7
+C11962;jade.benali939@orange.fr;H;1980-10-01;2022-05-09;Bordeaux;33000;Newsletter;yes;38.8;4
+C10052;thomas.laurent547@yahoo.fr;F;1984-06-02;2022-11-04;Nantes;44000;Bouche-à-oreille;Oui;31.9;9
+C10738;lucas.petit465@gmail.com;F;1984-05-26;2022-02-20;Paris;75011;Affiliation;Non;;16
+C11987;lea.bernard659@gmail.com;;1989-11-22;2021-01-22;Strasbourg;67000;Instagram;Non;;5
+C10571;adam.mercier393@gmail.com;F;1983-10-22;2025-06-10;Rennes;35000;Bouche-à-oreille;Oui;24.8;2
+C11946;emma.laurent58@gmail.com;F;1990-08-27;2025-03-26;Marseille;13008;Google Ads;Oui;28.5;4
+C10870;emma.lefebvre46@free.fr;H;1991-12-13;2023-11-12;Lille;59000;;Non;;2
+C10904;theo.moreau7@outlook.fr;F;1989-07-03;2025-06-05;Lyon;69003;Google Ads;Non;;9
+C10985;camille.laurent67@free.fr;F;1978-03-23;2021-07-08;;75011;Newsletter;Oui;72.6;27
+C11382;theo.faure860@orange.fr;F;2002-02-03;2024-05-03;LYON;69003;TikTok;Non;;5
+C11809;nathan.martin31@gmail.com;H;1989-02-22;2023-06-21;Lille;59000;Bouche-à-oreille;Non;;3
+C19002;Emma.bernard820@orange.fr;H;2004-07-09;2025-09-01;Paris;75011;TikTok;0;;7
+C10043;manon.mercier357@free.fr;H;1984-10-23;2022-04-22;TOULOUSE;31000;Bouche-à-oreille;Non;;15
+C11893;sofia.garcia163@gmail.com;F;1980-01-03;2024-12-23;grenoble ;38000;Newsletter;Oui;39.9;6
+C11876;jade.durand302@free.fr;H;1991-06-25;2023-05-04;Nice;06000;Google Ads;Oui;22.6;8
+C11883;ines.simon386@yahoo.fr;H;1977-11-04;2025-10-14;Lyon;69003;Bouche-à-oreille;Non;;2
+C10791;sofia.benali854@gmail.com;F;1991-04-01;2024-03-01;Paris;75011;Google Ads;Non;;7
+C10851;sofia.dubois668@outlook.fr;F;1988-11-03;2023-06-23;Paris;75011;Newsletter;Oui;50.4;1
+C11560;amira.mercier386@orange.fr;F;2004-03-24;2022-10-25;NANTES;44000;TikTok;Oui;12.6;1
+C10076;ines.benali922@hotmail.fr;H;2009-05-24;2021-11-22;NANTES;44000;TikTok;Non;;5
+C10228;lucas.durand595@outlook.fr;F;1991-10-15;2021-07-25;Lyon;69003;Bouche-à-oreille;Oui;25.2;12
+C10996;julie.simon254@orange.fr;H;1985-04-13;2023-06-16;Paris;75011;Instagram;Non;;3
+C11069;yanis.lefebvre360@outlook.fr;H;2004-02-17;2025-05-08;Rennes;35000;Instagram;Oui;23.5;6
+C11705;emma.mercier314@outlook.fr;F;1990-12-15;2021-02-24;Nice;06000;Instagram;Oui;18.8;5
+C19003;Yanis.faure68@yahoo.fr;F;1978-11-21;2025-09-01;TOULOUSE;31000;Bouche-à-oreille;Oui;26.5;7
+C10153;louise.laurent9@yahoo.fr;F;1998-11-13;2024-07-21;Nantes;44000;Instagram;Non;;9
+C10353;thomas.robert755@yahoo.fr;H;2000-12-04;2021-05-31;Toulouse;31000;TikTok;Oui;32.7;20
+C10903;manon.moreau571@free.fr;F;1995-05-26;2021-02-10;Paris;75011;Affiliation;Non;;4
+C11298;thomas.thomas488@gmail.com;F;1998-06-21;2023-08-19;Toulouse;31000;Affiliation;Non;;4
+C11757;amira.petit399@outlook.fr;H;1964-07-14;2022-12-13;Marseille;13008;Newsletter;Oui;26.6;1
+C11659;nathan.faure679@gmail.com;H;2010-04-24;2021-12-18;Bordeaux;33000;TikTok;Non;;4
+C10120;julie.mercier863@gmail.com;F;2001-11-06;2023-11-08;bordeaux ;33000;TikTok;Non;;5
+C11265; INES.MERCIER31@GMAIL.COM;F;2004-02-01;2023-09-01;LILLE;59000;Instagram;Oui;23.1;7
+C10950;lucas.durand436@free.fr;H;1988-01-01;2025-07-16;Paris;75011;;Oui;14.0;5
+C11121;ines.michel899@orange.fr;F;1994-10-26;2025-05-04;Lille;59000;google ads;Non;;2
+C11614;thomas.robert375@free.fr;F;1991-02-22;2025-09-25;;69003;Instagram;Oui;19.0;1
+C11226;julie.thomas313@yahoo.fr;F;2010-04-16;2021-01-14;Paris;75011;TikTok;Non;;3
+C10543;emma.durand638@yahoo.fr;H;1996-10-06;2024-05-23;Marseille;13008;Google Ads;Non;;10
+C11797;manon.moreau587@outlook.fr;F;1991-02-05;2022-08-30;Paris;75011;Google Ads;Non;;12
+C10202;julie.thomas505@outlook.fr;F;1987-05-05;2022-11-28;Lyon;69003;Google Ads;Oui;20.7;2
+C11593;sofia.laurent60@gmail.com;F;2010-04-26;2025-06-25;Bordeaux;33000;TikTok;no;;4
+C10065;adam.durand256@gmail.com;F;1989-09-06;2024-02-06;Toulouse;31000;;Non;;19
+C11434;hugo.dubois379@hotmail.fr;F;1999-05-17;2024-06-21;strasbourg ;67000;TikTok;Oui;22.1;10
+C10179;yanis.bernard182@free.fr;H;1984-07-25;2022-06-25;;69003;Bouche-à-oreille;Non;;12
+C10741;louis.benali30@outlook.fr;H;1999-06-21;2021-10-08;PARIS;75011;Google Ads;Oui;29.2;5
+C11483;thomas.laurent356@free.fr;H;1990-07-24;2022-06-06;Paris;75011;Google Ads;Oui;26.9;2
+C11131;thomas.leroy6@outlook.fr;F;1985-04-17;2025-04-18;Marseille;13008;Bouche-à-oreille;Oui;27.8;13
+C19004;Lucas.robert622@free.fr;F;1977-01-06;2025-09-01;Paris;75011;Bouche-à-oreille;Non;;1
+C11134;amira.faure618@hotmail.fr;F;2008-03-27;2024-01-10;Lille;59000;TikTok;Non;;2
+C10593;nathan.faure688@orange.fr;F;1979-02-06;2021-03-20;BORDEAUX;33000;Bouche-à-oreille;Oui;23.8;5
+C11112;amira.dubois707@gmail.com;F;2004-07-17;2021-07-18;PARIS;75011;insta;1;16.7;9
+C10339;jade.benali229@outlook.fr;F;2010-10-27;2023-09-17;Paris;75011;Instagram;Oui;14.7;2
+C10867;amira.laurent355@outlook.fr;H;1996-05-06;2023-12-24;Nice;06000;Google Ads;Non;;8
+C11796;sarah.benali744@gmail.com;F;1987-03-08;2024-03-15;Rennes;35000;Newsletter;Oui;32.2;4
+C10361;thomas.thomas385@outlook.fr;;1986-06-02;2025-08-17;Strasbourg;67000;Affiliation;Non;;9
+C11423;adam.martin809@gmail.com;F;1985-02-10;2025-07-29;Lyon;69003;Bouche-à-oreille;Oui;46.7;9
+C10877;thomas.mercier683@hotmail.fr;F;1980-11-21;2022-10-19;grenoble ;38000;Bouche-à-oreille;Oui;32.5;6
+C11111;julie.nguyen215@free.fr;F;2007-10-18;2021-11-20;;13008;Tiktok;1;13.1;4
+C10588;ines.mercier41@hotmail.fr;F;2003-11-15;2024-09-29;Grenoble;38000;Affiliation;Non;;4
+C11814;jade.nguyen989@free.fr;H;1988-02-10;2021-06-28;Nice;06000;Google Ads;Non;;3
+C11969;emma.robert712@yahoo.fr;F;2000-11-26;2025-10-25;Montpellier;34000;Affiliation;Non;;14
+C11168;lea.durand958@orange.fr;F;;2023-04-03;Montpellier;34000;Newsletter;Oui;0.299;2
+C11802;manon.durand770@gmail.com;F;1999-08-03;2022-12-10;Marseille;13008;TikTok;Non;;1
+C11124;chloe.michel391@free.fr;H;2009-03-25;2023-12-16;Nantes;44000;TikTok;Non;;7
+C10098;chloe.leroy427@free.fr;F;1992-01-01;2025-02-10;lyon ;69003;Google Ads;Oui;33.8;10
+C10284;jade.moreau877@yahoo.fr;H;1979-01-14;2023-05-02;Rennes;35000;Google Ads;1;10.7;1
+C10678;thomas.durand998@hotmail.fr;F;1993-04-11;2022-04-10;Lyon;69003;Instagram;Oui;18.7;12
+C11158;camille.faure612@orange.fr;F;1977-06-14;2024-10-16;Toulouse;31000;Bouche-à-oreille;Non;;13
+C11638;emma.durand27@gmail.com;F;1996-11-03;2021-07-18;Nice;06000;Instagram;Oui;8.3;6
+C10922;camille.simon928@outlook.fr;F;1996-08-13;2025-10-20;Grenoble;38000;Affiliation;Oui;19.9;3
+C11858;theo.martin648@orange.fr;F;2010-10-10;2025-01-25;Lille;59000;TikTok;Oui;16.6;18
+C10862;julie.leroy491@free.fr;F;1998-01-07;2021-07-01;Paris;75011;insta;Oui;11.9;4
+C10443;manon.robert361@gmail.com;H;1991-11-07;2022-05-26;grenoble ;38000;Affiliation;Oui;30.6;10
+C11285;julie.robert382@hotmail.fr;F;2007-05-07;2023-09-19;Strasbourg;67000;insta;Oui;10.6;1
+C10164;sofia.dubois985@yahoo.fr;F;1996-01-26;2022-12-06;Montpellier;34000;Google Ads;Oui;27.0;4
+C10885;theo.leroy168@outlook.fr;F;2010-08-05;2023-03-05;Lille;59000;TikTok;Non;;16
+C10747;nathan.lefebvre39@yahoo.fr;;1998-09-20;2025-06-28;Strasbourg;67000;Instagram;Oui;16.3;6
+C10425;adam.faure866@gmail.com;F;1992-04-10;2022-01-22;Paris;75011;Bouche-à-oreille;Non;;4
+C11071;lucas.thomas81@yahoo.fr;F;1997-02-17;2024-10-27;Paris;75011;google ads;Oui;28.1;2
+C11646;camille.faure657@hotmail.fr;F;2006-10-21;2022-07-28;Lyon;69003;Google Ads;Oui;21.9;9
+C11204;manon.petit627@outlook.fr;F;2003-04-04;2023-10-03;MARSEILLE;13008;Affiliation;Non;;1
+C11974;lea.dubois155@gmail.com;H;1986-08-04;2021-08-01;Bordeaux;33000;Affiliation;no;;5
+C11310;ines.garcia861@gmail.com;H;1990-06-19;2022-10-09;Bordeaux;33000;google ads;yes;35.2;10
+C10977;chloe.simon525@outlook.fr;H;2001-03-01;2024-06-07;Rennes;35000;insta;Non;;4
+C10133;chloe.garcia710@free.fr;F;2010-04-12;2025-09-04;Paris;75011;Tiktok;Oui;10.8;5
+C10841;chloe.martin503@hotmail.fr;H;1996-03-06;2021-12-19;;06000;Google Ads;Non;;18
+C10585;adam.bernard498@free.fr;F;1992-11-12;2023-10-17;Lille;59000;Bouche-à-oreille;Oui;29.4;9
+C10964;lucas.simon765@orange.fr;H;1989-03-07;2022-10-12;montpellier ;34000;Google Ads;no;;4
+C10144;amira.dubois515@yahoo.fr;H;1985-05-23;2021-02-09;Marseille;13008;Newsletter;Oui;38.6;4
+C11137;nathan.thomas994@orange.fr;F;2001-12-02;2021-09-19;Paris;75011;TikTok;Non;;2
+C10952; HUGO.BENALI530@HOTMAIL.FR;F;1995-09-11;2024-04-20;Marseille;13008;Google Ads;Non;;9
+C11835;jade.garcia819@outlook.fr;F;2006-10-11;2021-03-17;Paris;75011;TikTok;Oui;12.0;2
+C11673;manon.leroy895@orange.fr;H;1983-09-16;2021-08-27;Nantes;44000;Newsletter;Oui;59.8;14
+C11553;thomas.robert108@orange.fr;F;1982-01-25;2024-10-08;STRASBOURG;67000;Bouche-à-oreille;Oui;21.2;6
+C10857;sarah.robert253@hotmail.fr;F;2010-09-01;2025-04-19;Paris;75011;TikTok;Oui;17.6;2
+C10381;sarah.simon989@outlook.fr;F;;2021-10-30;MARSEILLE;13008;Google Ads;Non;;16
+C11429;jade.moreau980@yahoo.fr;F;1987-02-26;2025-08-09;Paris;75011;insta;Non;;10
+C10802;ines.simon102@free.fr;F;1981-02-26;2022-06-23;lille ;59000;Newsletter;Oui;51.7;2
+C10315;lea.benali574@orange.fr;F;1994-09-21;2021-12-24;Nantes;44000;TikTok;Oui;9.5;6
+C11794;manon.garcia308@yahoo.fr;F;1993-04-01;2022-09-03;Lyon;69003;Affiliation;Oui;28.3;6
+C10360;amira.leroy123@outlook.fr;H;1997-03-19;2025-01-21;strasbourg ;67000;Affiliation;Oui;50.4;22
+C11393;thomas.faure207@yahoo.fr;F;;2023-05-07;Paris;75011;Instagram;Oui;0.336;7
+C10816;theo.moreau76@orange.fr;H;2005-10-22;2025-06-22;rennes ;35000;Instagram;Oui;20.5;4
+C10899;sofia.laurent511@outlook.fr;F;1997-07-08;2021-05-22;Paris;75011;Instagram;Oui;11.4;2
+C11032;chloe.martin876@free.fr;F;1998-08-16;2025-09-15;MONTPELLIER;34000;TikTok;Non;;5
+C11696;manon.moreau236@gmail.com;F;2002-07-26;2022-12-02;Paris;75011;TikTok;Oui;19.5;9
+C10613;amira.mercier552@yahoo.fr;H;1978-02-13;2024-12-12;rennes ;35000;Google Ads;Non;;2
+C11978;emma.michel894@orange.fr;F;1996-07-16;2023-02-11;Nantes;44000;Instagram;Oui;23.3;3
+C11214;yanis.leroy227@yahoo.fr;F;2001-06-20;2023-07-22;;75011;Instagram;Oui;17.4;3
+C11350;ines.durand30@outlook.fr;H;1983-04-10;2021-10-05;Marseille;13008;Google Ads;Non;;9
+C10730; CHLOE.DUBOIS619@YAHOO.FR;H;1995-08-25;2022-04-02;Marseille;13008;Instagram;Oui;24.8;13
+C10688;sarah.michel792@outlook.fr;;1984-06-01;2023-01-04;Marseille;13008;Affiliation;Oui;33.7;9
+C10008;adam.faure321@gmail.com;F;1993-08-16;2024-03-26;lille ;59000;Google Ads;Oui;14.4;3
+C11153;louis.nguyen59@orange.fr;F;1985-11-10;2023-11-05;;75011;google ads;Oui;25.1;3
+C11182;nathan.moreau89@orange.fr;F;1995-05-10;2022-01-17;Paris;75011;Instagram;0;;11
+C11281;lucas.laurent813@orange.fr;H;1980-09-05;2022-03-22;Rennes;35000;Google Ads;Non;;5
+C11146;julie.michel606@gmail.com;F;1988-12-21;2025-03-06;Paris;75011;Google Ads;Oui;8.6;0
+C10889;adam.faure743@hotmail.fr;F;1981-04-12;2021-01-04;Toulouse;31000;Newsletter;Oui;41.0;5
+C11143;yanis.garcia269@orange.fr;H;;2023-10-23;Nice;06000;Newsletter;Oui;27.7;0
+C10239;theo.lefebvre170@outlook.fr;F;1985-03-17;2024-06-13;Rennes;35000;;Oui;41.9;12
+C10079;camille.bernard737@free.fr;F;2005-02-27;2021-04-27;Lille;59000;TikTok;Non;;5
+C11551;lucas.lefebvre880@orange.fr;F;2003-03-15;2025-07-27;Toulouse;31000;Instagram;Oui;19.0;13
+C11644;lucas.bernard426@free.fr;F;2005-01-17;2024-10-18;Paris;75011;TikTok;1;2.0;11
+C10986;thomas.garcia411@hotmail.fr;H;1991-01-25;2024-01-09;Bordeaux;33000;Instagram;Oui;26.6;13
+C10117;sofia.durand621@hotmail.fr;H;1978-05-19;2025-07-04;;31000;Newsletter;Oui;33.6;10
+C10324;chloe.thomas886@gmail.com;H;1976-10-19;2025-06-06;Bordeaux;33000;Newsletter;Oui;46.8;4
+C11589;lea.garcia170@outlook.fr;F;1987-09-24;2021-05-15;Marseille;13008;Instagram;Oui;26.8;8
+C10440;adam.nguyen563@orange.fr;F;1999-06-16;2021-11-21;Grenoble;38000;Affiliation;Oui;32.4;5
+C10549;yanis.moreau324@orange.fr;H;1990-05-04;2022-07-28;TOULOUSE;31000;Instagram;Oui;19.1;3
+C10174;emma.petit306@outlook.fr;F;2006-03-21;2024-04-29;Marseille;13008;Instagram;Oui;30.1;9
+C11703;hugo.robert862@orange.fr;F;2000-11-06;2023-11-05;Montpellier;34000;Google Ads;Oui;36.6;13
+C11884;lea.nguyen660@free.fr;F;;2023-06-15;Lille;59000;TikTok;Non;;19
+C19015;Yanis.faure873@outlook.fr;F;2002-10-04;2025-09-01;Paris;75011;TikTok;Non;;8
+C11125;sofia.petit487@hotmail.fr;F;1990-12-06;2023-03-19;Lyon;69003;Instagram;1;34.2;7
+C11992;thomas.leroy296@hotmail.fr;H;1996-01-10;2021-11-02;marseille ;13008;Instagram;Non;;15
+C11495;hugo.garcia323@hotmail.fr;F;1989-08-16;2021-06-08;Lille;59000;Newsletter;Oui;44.7;9
+C11465;lucas.simon661@orange.fr;H;1981-08-03;2024-01-30;Paris;75011;Newsletter;Oui;42.6;1
+C10415;louis.garcia778@gmail.com;F;1990-05-03;2024-12-04;BORDEAUX;33000;Google Ads;Oui;33.3;12
+C11640;thomas.leroy610@orange.fr;H;1995-10-16;2024-02-15;paris ;75011;Google Ads;Oui;22.0;1
+C10092;lea.robert30@yahoo.fr;F;1980-04-28;2024-03-28;Lille;59000;Newsletter;Oui;44.0;13
+C10807;camille.laurent540@yahoo.fr;H;1999-08-12;2025-03-21;lyon ;69003;TikTok;Oui;7.0;2
+C10165;yanis.durand325@yahoo.fr;F;2000-08-07;2021-03-06;Montpellier;34000;Affiliation;Oui;18.8;3
+C11162;lea.moreau13@orange.fr;F;1997-09-18;2022-07-20;Paris;75011;TikTok;Non;;5
+C11324;chloe.nguyen177@gmail.com;F;1996-10-01;2024-04-01;Toulouse;31000;Google Ads;Oui;14.3;4
+C11639;lucas.michel628@orange.fr;F;1981-01-18;2021-05-03;Lille;59000;Google Ads;Oui;20.0;6
+C11037;lea.moreau460@hotmail.fr;F;2010-02-21;2024-07-23;PARIS;75011;TikTok;Oui;9.3;3
+C11349;jade.garcia619@free.fr;F;2003-07-03;2021-04-10;Strasbourg;67000;Instagram;Oui;17.7;2
+C11731;sofia.dubois470@gmail.com;F;1992-01-07;2025-10-21;Toulouse;31000;Instagram;Oui;28.0;1
+C10387;sarah.dubois237@hotmail.fr;H;1984-04-26;2021-04-13;Paris;75011;google ads;Oui;34.8;6
+C11459;louis.nguyen946@orange.fr;F;1996-02-19;2022-10-09;montpellier ;34000;Bouche-à-oreille;Oui;21.3;2
+C10123;chloe.laurent449@outlook.fr;F;1998-05-04;2025-09-17;Montpellier;34000;Google Ads;Oui;25.3;3
+C10096;emma.petit303@free.fr;F;1998-10-17;2022-01-31;PARIS;75011;Affiliation;Oui;15.1;3
+C11431;thomas.nguyen971@gmail.com;F;1986-11-05;2021-12-31;Paris;75011;Affiliation;1;28.1;7
+C10046;louise.durand848@free.fr;F;2000-07-14;2024-11-01;Toulouse;31000;TikTok;Non;;4
+C10875;lea.leroy213@free.fr;H;1997-11-26;2021-02-21;Strasbourg;67000;Instagram;yes;10.0;3
+C11605;yanis.faure55@free.fr;F;2010-06-13;2024-05-22;PARIS;75011;Google Ads;Non;;6
+C11586;nathan.lefebvre212@orange.fr;F;1973-01-10;2024-08-01;Nantes;44000;Google Ads;1;28.9;8
+C10383;sarah.moreau266@hotmail.fr;F;2010-05-16;2021-02-11;Paris;75011;TikTok;yes;22.5;5
+C11262;manon.laurent379@hotmail.fr;H;1988-01-02;2024-10-31;Nantes;44000;Instagram;Non;;1
+C10764;hugo.dubois93@outlook.fr;F;1994-06-06;2021-06-21;Paris;75011;Affiliation;Non;;18
+C11791;manon.martin925@free.fr;F;1988-11-11;2021-02-05;Bordeaux;33000;;Oui;43.7;13
+C11402;adam.laurent740@yahoo.fr;F;;2021-02-07;Nantes;44000;TikTok;no;;5
+C10191;louis.robert376@orange.fr;F;2010-02-04;2025-02-10;lille ;59000;;Non;;3
+C11224;chloe.moreau460@orange.fr;F;2007-07-02;2023-02-27;Paris;75011;Instagram;Oui;20.9;6
+C10728;yanis.thomas988@yahoo.fr;H;2006-05-09;2025-08-17;Toulouse;31000;TikTok;Non;;0
+C11259;sofia.martin687@orange.fr;;1994-10-26;2021-06-18;MONTPELLIER;34000;google ads;Oui;20.3;8
+C10958;nathan.bernard897@yahoo.fr;H;2008-04-24;2021-10-06;Bordeaux;33000;Affiliation;1;37.6;27
+C10039;jade.mercier981@free.fr;H;1990-02-25;2024-05-03;Paris;75011;Bouche-à-oreille;Non;;5
+C10207;adam.leroy737@yahoo.fr;F;;2021-12-29;Toulouse;31000;google ads;Oui;36.6;10
+C11694;camille.moreau97@outlook.fr;F;2009-12-02;2025-01-23;;13008;TikTok;yes;10.0;7
+C10256;manon.faure106@free.fr;H;1973-02-14;2021-03-26;Paris;75011;Newsletter;Oui;34.9;9
+C10092;lea.robert30@yahoo.fr;F;1980-04-28;2024-03-28;Lille;59000;Newsletter;Oui;44.0;13
+C10726;julie.moreau140@free.fr;F;1996-10-16;2025-06-14;Montpellier;34000;Bouche-à-oreille;Oui;17.8;11
+C10698;thomas.durand878@hotmail.fr;F;;2025-06-20;Paris;75011;Google Ads;Non;;16
+C11682;sarah.garcia305@orange.fr;H;1999-05-20;2024-03-05;Montpellier;34000;Instagram;Oui;3.7;3
+C11170;camille.mercier249@yahoo.fr;F;1983-04-01;2022-06-01;Lille;59000;Bouche-à-oreille;Non;;5
+C11681;yanis.lefebvre838@free.fr;H;1990-09-14;2024-12-25;Rennes;35000;Google Ads;Oui;22.2;5
+C11623;nathan.petit329@gmail.com;H;1982-07-05;2023-02-17;Lyon;69003;Newsletter;Oui;40.5;7
+C11454;lucas.nguyen442@outlook.fr;H;2010-08-07;2023-12-28;Lyon;69003;Instagram;Non;;7
+C10939;yanis.durand377@hotmail.fr;F;;2025-07-19;Nantes;44000;Instagram;Oui;10.2;4
+C10371;theo.moreau602@free.fr;F;2005-04-16;2024-06-12;Lille;59000;Instagram;Oui;18.3;5
+C11913;camille.michel565@orange.fr;F;1996-04-05;2024-02-02;Paris;75011;Affiliation;yes;22.9;1
+C11014;camille.martin358@yahoo.fr;F;2004-03-08;2021-08-19;Toulouse;31000;Affiliation;Oui;44.8;16
+C10586;lea.garcia116@gmail.com;F;1988-09-21;2024-08-06;Strasbourg;67000;insta;Non;;9
+C11732;sarah.faure377@hotmail.fr;H;1985-02-25;2021-11-15;Toulouse;31000;Newsletter;Oui;43.8;4
+C10553;adam.petit346@orange.fr;F;1976-07-28;2023-03-22;Lyon;69003;Newsletter;Non;;14
+C10592;yanis.moreau203@orange.fr;F;1976-04-02;2022-10-26;Grenoble;38000;Newsletter;Oui;42.6;6
+C10627;emma.nguyen107@orange.fr;F;1996-12-02;2023-03-15;Marseille;13008;Bouche-à-oreille;no;;2
+C10655;louise.bernard636@yahoo.fr;F;1995-08-13;2022-08-10;Paris;75011;Affiliation;Oui;28.9;9
+C10998;yanis.dubois229@orange.fr;F;1996-12-04;2022-05-19;lille ;59000;Instagram;Non;;12
+C10793;manon.dubois17@gmail.com;H;;2022-12-26;Toulouse;31000;Instagram;Non;;3
+C10424;amira.garcia79@orange.fr;F;2010-09-23;2021-05-08;Nice;06000;TikTok;Non;;15
+C10348;manon.moreau77@hotmail.fr;F;1987-08-22;2025-04-20;Paris;75011;Affiliation;Oui;22.5;2
+C10912;theo.moreau823@yahoo.fr;F;2008-09-10;2022-02-21;Grenoble;38000;Affiliation;1;28.7;10
+C10422;sarah.petit320@gmail.com;H;2003-04-01;2022-02-08;Paris;75011;TikTok;Non;;18
+C10522;jade.garcia848@orange.fr;H;1990-07-11;2024-04-02;Lyon;69003;Affiliation;Non;;33
+C11210;sarah.lefebvre220@gmail.com;F;1979-03-06;2024-11-08;Marseille;13008;Newsletter;Oui;43.8;6
+C11524;camille.garcia976@yahoo.fr;F;2010-04-08;2022-01-10;Lyon;69003;TikTok;Non;;6
+C11569;louise.bernard674@outlook.fr;F;1993-12-14;2021-10-21;Toulouse;31000;Bouche-à-oreille;Non;;2
+C11245;yanis.bernard609@free.fr;F;1992-12-28;2023-08-07;Lyon;69003;Instagram;Non;;6
+C11839;sofia.nguyen661@yahoo.fr;H;1992-02-09;2021-10-27;paris ;75011;Google Ads;Oui;13.0;2
+C11572;sofia.martin829@gmail.com;H;2009-04-26;2023-12-01;Paris;75011;insta;0;;16
+C10297;theo.moreau248@hotmail.fr;F;1993-01-28;2024-08-11;Marseille;13008;Google Ads;Oui;20.5;8
+C11958;sarah.faure888@hotmail.fr;H;1999-08-18;2022-01-06;Lille;59000;Instagram;Non;;5
+C10116;emma.lefebvre107@outlook.fr;H;1990-09-28;2025-05-17;Bordeaux;33000;google ads;Oui;22.2;13
+C11140;yanis.mercier474@outlook.fr;F;1985-10-19;2022-11-09;Nice;06000;Newsletter;Oui;35.0;4
+C11981; LEA.GARCIA410@YAHOO.FR;F;1983-08-21;2024-03-31;Lille;59000;Google Ads;no;;3
+C11989;emma.mercier506@free.fr;H;2003-12-03;2024-06-15;Paris;75011;TikTok;yes;8.5;5
+C10469;lucas.moreau349@gmail.com;F;1989-12-16;2025-10-06;Strasbourg;67000;Bouche-à-oreille;0;;16
+C10689;lucas.dubois65@gmail.com;H;1990-01-12;2022-10-12;Paris;75011;Affiliation;Non;;24
+C10280;sarah.laurent984@gmail.com;H;1972-01-21;2022-05-25;Paris;75011;Newsletter;yes;42.2;3
+C10451;emma.simon508@free.fr;H;1985-07-21;2022-05-19;Paris;75011;Affiliation;Non;;1
+C10847;louis.dubois79@yahoo.fr;F;1997-02-08;2021-06-10;Marseille;13008;TikTok;Non;;9
+C10540;adam.leroy381@hotmail.fr;H;2009-12-18;2021-05-27;Nice;06000;Instagram;Oui;16.9;4
+C11504;louis.laurent241@hotmail.fr;F;1994-09-24;2023-01-19;Paris;75011;Instagram;Non;;3
+C11263;jade.thomas184@gmail.com;F;1991-02-04;2022-11-20;Lyon;69003;Newsletter;Oui;47.6;6
+C11862;manon.petit534@yahoo.fr;F;1984-01-20;2022-08-20;Paris;75011;google ads;Oui;19.3;3
+C10054;julie.martin595@gmail.com;F;1900-01-01;2022-08-31;Rennes;35000;Bouche-à-oreille;Oui;30.0;11
+C10515; EMMA.SIMON763@YAHOO.FR;;2008-07-21;2021-06-27;Lyon;69003;Instagram;Non;;8
+C10483;ines.lefebvre830@free.fr;F;2002-07-17;2023-11-28;Nantes;44000;Bouche-à-oreille;Oui;27.2;10
+C10575;jade.bernard893@outlook.fr;H;1981-06-04;2021-04-11;Nantes;44000;Newsletter;Oui;32.2;3
+C11215;ines.laurent328@hotmail.fr;F;1992-02-19;2022-12-30;Bordeaux;33000;Instagram;Oui;28.1;14
+C11537;jade.martin586@outlook.fr;F;1985-08-11;2024-10-06;Lille;59000;Newsletter;1;47.2;6
+C11152;sofia.lefebvre203@free.fr;H;1996-07-13;2024-07-26;;33000;Google Ads;Oui;29.7;1
+C11295;julie.petit774@hotmail.fr;F;1982-11-27;2023-09-02;;75011;Bouche-à-oreille;no;;3
+C10388;adam.robert952@gmail.com;F;2000-07-20;2023-09-14;grenoble ;38000;Tiktok;Non;;9
+C10748;adam.robert578@free.fr;H;;2024-06-18;;31000;TikTok;yes;6.1;4
+C10203;louis.martin774@gmail.com;H;1996-11-08;2024-12-03;;75011;Instagram;Oui;25.6;7
+C10503;theo.bernard31@hotmail.fr;F;2006-02-28;2024-08-22;Lyon;69003;Instagram;Non;;7
+C11631;lea.petit827@outlook.fr;F;2004-01-01;2021-01-18;PARIS;75011;Affiliation;Oui;29.2;8
+C10529;adam.benali467@yahoo.fr;F;2003-08-12;2021-03-13;Bordeaux;33000;TikTok;Non;;5
+C11583;louise.faure355@gmail.com;H;1981-12-13;2023-11-05;Toulouse;31000;Bouche-à-oreille;Oui;23.9;7
+C11329;emma.mercier846@yahoo.fr;F;2002-11-28;2022-01-05;Nice;06000;Google Ads;Oui;33.8;5
+C10110;lea.faure848@free.fr;F;2008-06-08;2024-07-02;Strasbourg;67000;TikTok;Non;;6
+C10143;yanis.bernard526@hotmail.fr;F;1989-06-21;2021-12-16;Lyon;69003;Instagram;Non;;2
+C10784;camille.nguyen570@outlook.fr;H;1999-03-05;2021-12-24;Paris;75011;TikTok;Non;;2
+C10928;emma.lefebvre767@gmail.com;H;1988-11-13;2022-03-23;Paris;75011;Instagram;Oui;16.5;1
+C11055;hugo.dubois837@hotmail.fr;F;2003-07-05;2024-07-18;PARIS;75011;Instagram;yes;22.4;3
+C10402;theo.simon627@outlook.fr;F;1970-07-05;2022-12-23;Paris;75011;Newsletter;1;42.9;11
+C10159; CAMILLE.LEFEBVRE261@YAHOO.FR;F;1999-11-28;2024-12-30;lille ;59000;TikTok;Non;;0
+C10775;yanis.benali143@free.fr;;2002-07-05;2022-09-02;LYON;69003;Google Ads;Non;;5
+C10446;camille.leroy510@orange.fr;F;2010-05-17;2021-12-15;LILLE;59000;TikTok;Oui;10.7;8
+C11509;amira.benali916@outlook.fr;F;1988-11-25;2024-07-02;Lille;59000;Newsletter;Oui;36.9;2
+C10572;lea.petit399@free.fr;H;1986-04-14;2021-06-07;Lyon;69003;Bouche-à-oreille;Oui;21.6;8
+C11677;lea.robert948@gmail.com;F;1994-10-26;2021-09-26;Paris;75011;Newsletter;Oui;35.5;3
+C11611;camille.garcia147@yahoo.fr;H;1994-04-27;2024-12-17;paris ;75011;TikTok;Oui;0.234;10
+C11901;adam.thomas526@gmail.com;H;1980-10-08;2023-01-14;Toulouse;31000;Newsletter;Oui;42.4;4
+C10215;julie.martin736@free.fr;H;2002-05-10;2021-10-27;MARSEILLE;13008;Instagram;Non;;11
+C10779;manon.leroy987@outlook.fr;F;1991-04-05;2025-04-18;Paris;75011;Affiliation;Non;;7
+C10963;louis.dubois900@hotmail.fr;F;1984-12-10;2022-08-04;TOULOUSE;31000;Google Ads;Oui;31.4;4
+C11001;camille.benali421@outlook.fr;F;2000-10-16;2023-06-19;Lille;59000;Affiliation;Non;;3
+C11877;louis.moreau649@gmail.com;F;2000-02-01;2021-07-25;NICE;06000;Instagram;Oui;20.0;9
+C11096; LOUIS.BENALI655@FREE.FR;F;2010-01-04;2024-01-22;Paris;75011;TikTok;Oui;32.1;10
+C10331;louise.mercier773@yahoo.fr;H;;2022-10-15;Paris;75011;Tiktok;Non;;6
+C11637;julie.thomas33@hotmail.fr;F;1980-02-14;2022-11-01;Paris;75011;Newsletter;Oui;38.7;6
+C11390;emma.durand281@hotmail.fr;F;1970-06-11;2025-06-10;Lyon;69003;Newsletter;Oui;49.8;10
+C11522;sofia.leroy276@outlook.fr;F;1984-02-25;2024-03-04;PARIS;75011;Bouche-à-oreille;Oui;27.5;6
+C11195;theo.michel184@free.fr;F;1991-06-05;2021-08-13;Marseille;13008;Google Ads;1;19.6;3
+C10429;lea.mercier532@orange.fr;H;;2022-01-13;Toulouse;31000;Bouche-à-oreille;Oui;19.0;7
+C11662; THEO.MERCIER929@OUTLOOK.FR;H;1999-10-13;2021-07-09;Lyon;69003;TikTok;Non;;5
+C10834; HUGO.LAURENT438@FREE.FR;F;2001-06-25;2024-05-16;Paris;75011;Instagram;Oui;9.3;8
+C10713;louise.bernard872@outlook.fr;H;;2021-03-19;Bordeaux;33000;Affiliation;Oui;20.6;3
+C11012;yanis.thomas149@outlook.fr;F;1977-05-12;2022-01-26;Lyon;69003;Google Ads;Oui;19.4;5
+C11180;amira.moreau864@yahoo.fr;F;2005-07-20;2021-05-19;Nantes;44000;insta;Non;;8
+C11963;jade.thomas524@gmail.com;F;1985-01-10;2022-12-12;Strasbourg;67000;Newsletter;Oui;48.9;6
+C11035;manon.moreau685@hotmail.fr;F;1990-07-27;2025-03-27;Paris;75011;Newsletter;Oui;43.2;5
+C11477;amira.garcia76@hotmail.fr;H;1995-03-20;2022-04-12;STRASBOURG;67000;Google Ads;0;;4
+C10638;sarah.robert112@free.fr;F;1980-11-06;2022-10-10;Paris;75011;Bouche-à-oreille;Oui;30.9;4
+C11927;camille.laurent299@gmail.com;F;1987-01-04;2022-11-09;Strasbourg;67000;Newsletter;yes;30.5;4
+C11557;thomas.thomas399@gmail.com;F;;2022-06-27;Marseille;13008;Instagram;Oui;33.8;7
+C11141;julie.dubois172@outlook.fr;F;1984-06-10;2024-12-24;PARIS;75011;Bouche-à-oreille;Non;;12
+C10596; INES.LEROY930@GMAIL.COM;H;1990-05-07;2025-04-03;Paris;75011;Google Ads;Non;;12
+C11089;louise.mercier202@free.fr;H;1993-12-19;2023-11-29;Nice;06000;Affiliation;Non;;3
+C10238;ines.thomas364@hotmail.fr;F;2006-07-09;2024-08-21;Toulouse;31000;Instagram;Oui;23.0;5
+C10448;jade.lefebvre901@gmail.com;F;2002-05-05;2023-12-31;paris ;75011;insta;Oui;7.4;4
+C11189;theo.faure359@gmail.com;F;1989-08-06;2024-05-02;Nantes;44000;Instagram;Oui;26.7;9
+C11779;emma.benali274@yahoo.fr;F;1998-05-18;2022-08-09;Montpellier;34000;TikTok;Oui;17.2;1
+C10216;louis.benali504@gmail.com;F;1990-03-18;2023-05-27;Marseille;13008;Instagram;Oui;24.4;5
+C10517;louis.simon10@hotmail.fr;H;2004-06-28;2025-10-31;LYON;69003;Instagram;Non;;6
+C10564;thomas.leroy51@gmail.com;H;2006-07-27;2023-12-26;lille ;59000;insta;Non;;2
+C11220;jade.leroy247@outlook.fr;F;1994-10-08;2023-10-23;Grenoble;38000;Google Ads;Non;;8
+C10992;lea.lefebvre585@orange.fr;F;1981-01-22;2023-08-12;Paris;75011;Instagram;1;23.7;12
+C10759;sarah.petit132@orange.fr;H;;2025-01-01;Paris;75011;Google Ads;Oui;13.9;5
+C10273;adam.michel865@yahoo.fr;F;1984-06-24;2021-09-25;Strasbourg;67000;Bouche-à-oreille;Non;;3
+C11076;hugo.dubois510@yahoo.fr;F;1996-07-10;2024-03-04;Lille;59000;Google Ads;Non;;10
+C10639;thomas.benali991@hotmail.fr;F;1992-06-09;2021-06-12;Paris;75011;Google Ads;Oui;32.8;10
+C11903;louise.martin463@free.fr;F;1982-02-08;2024-10-04;Nice;06000;Affiliation;Oui;0.23;9
+C10140;amira.nguyen286@gmail.com;H;1988-05-23;2023-03-16;Nice;06000;Google Ads;Oui;16.3;9
+C11254;manon.leroy25@free.fr;H;1984-05-01;2024-08-02;Lille;59000;Newsletter;Oui;37.1;0
+C10850;emma.garcia206@yahoo.fr;H;2004-02-15;2022-02-24;Montpellier;34000;Affiliation;Non;;4
+C11773;sarah.robert382@orange.fr;F;1987-10-12;2021-02-02;Paris;75011;Google Ads;0;;9
+C11442;jade.martin53@gmail.com;H;;2025-04-11;Paris;75011;Bouche-à-oreille;Non;;19
+C11722;emma.benali793@free.fr;F;1987-12-28;2024-02-26;Marseille;13008;Affiliation;Oui;24.5;10
+C11571;julie.faure44@orange.fr;F;1998-05-21;2024-10-30;Nice;06000;Instagram;Non;;4
+C10782;lucas.durand252@hotmail.fr;H;1984-03-26;2025-01-08;Strasbourg;67000;Google Ads;Oui;19.1;3
+C11949;theo.michel706@orange.fr;F;1997-02-11;2022-05-10;Grenoble;38000;google ads;Non;;12
+C11327;adam.moreau574@outlook.fr;F;1973-09-20;2021-08-10;Rennes;35000;Bouche-à-oreille;Oui;11.8;4
+C10675;hugo.nguyen506@hotmail.fr;H;1998-05-11;2023-08-07;Montpellier;34000;Google Ads;Oui;23.8;2
+C10820;louis.moreau949@orange.fr;F;1975-06-08;2024-10-28;Lyon;69003;Bouche-à-oreille;1;16.6;8
+C10800;sofia.thomas822@hotmail.fr;F;1981-02-13;2024-01-13;Lyon;69003;Bouche-à-oreille;Oui;20.1;5
+C10647; LOUIS.BERNARD530@GMAIL.COM;F;2003-06-01;2022-08-15;Bordeaux;33000;Instagram;Oui;27.9;14
+C10432;nathan.laurent879@yahoo.fr;H;2000-08-15;2021-05-13;Paris;75011;Affiliation;Non;;4
+C11620;sarah.nguyen303@outlook.fr;F;1994-02-07;2023-02-12;Nantes;44000;Affiliation;Oui;10.0;3
+C11497;emma.dubois912@gmail.com;F;1996-10-11;2021-12-31;Marseille;13008;insta;Oui;11.9;2
+C11258;thomas.laurent6@hotmail.fr;H;2001-01-22;2025-04-01;Lyon;69003;Instagram;Oui;23.9;3
+C10750;adam.leroy972@orange.fr;F;2000-11-04;2023-11-30;Lyon;69003;Instagram;Oui;23.5;18
+C11007;chloe.simon346@gmail.com;F;1995-09-12;2021-09-01;Nice;06000;Google Ads;Oui;32.5;12
+C11276;ines.bernard33@gmail.com;F;1995-02-02;2023-01-09;Bordeaux;33000;TikTok;Non;;10
+C11422;manon.robert769@orange.fr;F;1989-06-26;2022-11-30;Paris;75011;Instagram;Oui;15.0;5
+C10116;emma.lefebvre107@outlook.fr;H;1990-09-28;2025-05-17;Bordeaux;33000;google ads;Oui;22.2;13
+C11851;camille.mercier897@yahoo.fr;F;2000-05-09;2021-07-30;PARIS;75011;TikTok;Non;;2
+C11424;julie.simon504@free.fr;F;2001-04-02;2024-08-28;Bordeaux;33000;TikTok;Oui;10.7;1
+C11707;thomas.robert453@outlook.fr;H;1993-07-13;2021-02-21;Paris;75011;Affiliation;Oui;210.0;3
+C11344;adam.petit892@hotmail.fr;F;1980-02-17;2021-06-02;Paris;75011;Bouche-à-oreille;Oui;12.9;3
+C11865;chloe.leroy121@outlook.fr;H;2004-04-17;2021-02-09;paris ;75011;TikTok;Oui;29.2;23
+C11229;thomas.michel78@hotmail.fr;F;1986-09-05;2023-01-02;Lille;59000;Bouche-à-oreille;1;20.4;5
+C10683;sofia.leroy260@free.fr;H;1988-11-07;2025-05-08;paris ;75011;Instagram;Oui;29.0;8
+C10734;sarah.robert14@hotmail.fr;F;1999-05-13;2024-01-28;Lyon;69003;Instagram;Oui;24.1;15
+C11579;adam.michel361@orange.fr;F;2010-03-14;2021-11-25;Paris;75011;TikTok;Oui;18.9;8
+C11414;camille.benali796@orange.fr;F;;2021-07-12;Marseille;13008;Affiliation;Oui;29.2;10
+C11489;lucas.martin904@hotmail.fr;F;2002-07-05;2025-06-03;TOULOUSE;31000;Affiliation;Non;;3
+C10721;lea.durand61@yahoo.fr;H;1999-08-23;2025-01-02;Toulouse;31000;Instagram;Non;;3
+C10890;camille.petit766@free.fr;F;1988-03-08;2021-02-05;PARIS;75011;Newsletter;Non;;2
+C11073;lea.martin642@free.fr;F;2002-07-04;2021-04-24;NICE;06000;TikTok;0;;6
+C10009;amira.petit858@hotmail.fr;F;2007-06-19;2022-05-26;Lyon;69003;Google Ads;Non;;12
+C11600;amira.mercier25@outlook.fr;F;1990-12-03;2023-12-19;Toulouse;31000;Newsletter;Oui;44.7;10
+C11686;manon.simon961@hotmail.fr;H;1994-04-24;2024-11-14;Paris;75011;Bouche-à-oreille;Non;;3
+C11881;amira.simon398@hotmail.fr;F;1991-10-17;2022-09-06;Lille;59000;google ads;Oui;35.1;16
+C11652;sofia.leroy687@orange.fr;F;2009-11-14;2021-12-19;Nantes;44000;insta;Oui;20.0;9
+C10527;yanis.dubois256@free.fr;H;2004-07-15;2021-01-10;Paris;75011;Tiktok;0;;13
+C10978;yanis.mercier139@yahoo.fr;;1997-10-17;2023-07-08;Nice;06000;Affiliation;Oui;30.8;8
+C10507;ines.lefebvre825@hotmail.fr;F;;2021-11-20;Marseille;13008;Affiliation;Oui;22.7;2
+C10902;amira.faure321@gmail.com;F;;2025-10-29;Lille;59000;Newsletter;Oui;49.5;10
+C11945;louis.thomas214@outlook.fr;H;1986-03-21;2023-08-06;Marseille;13008;Newsletter;Oui;53.1;3
+C10717;amira.benali688@orange.fr;H;;2022-03-23;Grenoble;38000;Newsletter;Oui;46.1;7
+C10271;sofia.robert12@outlook.fr;H;1992-05-27;2024-06-29;Strasbourg;67000;Affiliation;Non;;4
+C10028;amira.benali928@gmail.com;F;2006-07-25;2021-08-24;Lille;59000;Affiliation;Non;;2
+C11157;yanis.moreau630@gmail.com;F;;2024-12-08;Nice;06000;TikTok;yes;21.5;2
+C10055;amira.dubois996@free.fr;F;2004-02-13;2023-09-21;Lyon;69003;Google Ads;Oui;39.7;10
+C10541;sofia.dubois380@free.fr;F;1991-08-02;2023-02-01;Lyon;69003;Google Ads;Non;;7
+C11326;louis.garcia587@yahoo.fr;F;1993-08-04;2023-08-01;Bordeaux;33000;Google Ads;1;18.1;1
+C10767;ines.michel292@hotmail.fr;F;1986-07-08;2024-07-02;Nice;06000;Newsletter;Oui;56.7;8
+C11380;lucas.mercier675@free.fr;F;1993-02-09;2021-11-29;Strasbourg;67000;google ads;Oui;22.8;5
+C11922;theo.dubois162@free.fr;H;2007-07-05;2023-06-12;Rennes;35000;TikTok;Oui;20.8;8
+C10190;lucas.laurent509@free.fr;H;1979-01-27;2023-11-09;Rennes;35000;Newsletter;Oui;46.8;10
+C10109;emma.garcia86@gmail.com;F;2010-09-11;2021-08-22;Toulouse;31000;Instagram;Oui;18.5;4
+C10538;thomas.durand739@outlook.fr;H;;2023-01-10;Paris;75011;Google Ads;Oui;36.8;8
+C10855;jade.petit548@free.fr;F;1997-06-28;2021-06-11;;44000;Google Ads;Oui;40.2;12
+C11095;camille.simon914@free.fr;H;2002-02-07;2021-05-03;Bordeaux;33000;TikTok;Non;;3
+C11064;lucas.dubois556@gmail.com;H;1990-04-01;2024-02-21;Bordeaux;33000;Affiliation;Oui;33.5;7
+C10023;julie.moreau254@free.fr;F;1979-03-25;2022-01-21;Strasbourg;67000;Bouche-à-oreille;yes;25.8;2
+C10377;louis.petit907@outlook.fr;F;1982-01-16;2025-04-27;STRASBOURG;67000;google ads;0;;16
+C10737;lea.laurent55@outlook.fr;F;2006-04-28;2025-09-05;Paris;75011;Instagram;Non;;7
+C11388;julie.petit348@gmail.com;F;1982-07-12;2025-02-23;montpellier ;34000;Google Ads;Oui;21.4;16
+C10595;louise.dubois230@hotmail.fr;F;2009-03-01;2021-12-28;Paris;75011;TikTok;0;;2
+C11827;julie.benali161@orange.fr;F;1983-08-09;2022-08-18;Marseille;13008;Affiliation;Oui;31.0;3
+C10206;adam.laurent706@hotmail.fr;F;1999-08-04;2024-04-28;Toulouse;31000;Affiliation;Oui;19.6;3
+C10094;louise.benali732@orange.fr;H;;2021-05-01;Paris;75011;Google Ads;0;;13
+C10808;yanis.laurent387@outlook.fr;F;;2022-03-15;Lyon;69003;Instagram;Oui;9.4;9
+C11887;sofia.moreau165@outlook.fr;F;2003-04-01;2021-01-02;Nantes;44000;TikTok;Non;;3
+C10724;louis.lefebvre98@yahoo.fr;F;1995-02-25;2021-01-14;Paris;75011;Google Ads;Non;;4
+C11671;manon.bernard687@gmail.com;H;1998-07-11;2024-01-22;Marseille;13008;TikTok;Non;;12
+C11670;manon.garcia804@hotmail.fr;F;1988-11-09;2024-03-27;STRASBOURG;67000;Affiliation;Non;;8
+C10447;sarah.martin241@outlook.fr;F;1994-10-06;2022-09-08;Paris;75011;Bouche-à-oreille;Oui;25.8;7
+C11601;camille.thomas61@free.fr;H;2004-12-17;2022-06-08;Lille;59000;Tiktok;Oui;14.1;5
+C10568;louise.michel536@hotmail.fr;F;1990-08-25;2022-03-11;Lyon;69003;Google Ads;Oui;19.8;5
+C11369;jade.simon809@yahoo.fr;H;1998-07-12;2022-10-21;Marseille;13008;Affiliation;Oui;37.1;8
+C10936;lea.mercier491@hotmail.fr;F;1980-08-22;2025-01-14;Paris;75011;Newsletter;Oui;0.393;2
+C11902;chloe.moreau817@outlook.fr;H;2007-11-04;2022-06-09;Marseille;13008;TikTok;Non;;2
+C11953;louis.lefebvre946@yahoo.fr;F;1987-12-17;2022-01-22;Lyon;69003;Affiliation;Oui;28.6;4
+C10778;adam.robert321@orange.fr;H;1998-05-08;2021-01-05;Toulouse;31000;TikTok;Non;;5
+C11005;amira.garcia817@outlook.fr;F;1978-08-28;2023-06-27;Lyon;69003;Newsletter;1;35.7;4
+C10460;chloe.mercier699@yahoo.fr;H;1998-10-01;2021-10-29;Nice;06000;Instagram;Oui;23.4;7
+C10708;hugo.moreau389@yahoo.fr;H;1992-03-21;2025-07-29;Bordeaux;33000;Affiliation;Non;;4
+C10561;emma.dubois76@orange.fr;F;1984-05-15;2022-07-04;Bordeaux;33000;Newsletter;Oui;38.4;2
+C11470;ines.bernard530@yahoo.fr;H;2004-10-10;2024-07-27;Marseille;13008;Google Ads;Non;;6
+C11549;amira.moreau645@gmail.com;H;1996-12-15;2023-11-21;Paris;75011;Instagram;yes;12.3;2
+C11419;ines.faure442@orange.fr;H;2010-01-13;2023-06-16;Paris;75011;TikTok;Non;;10
+C10956;lucas.laurent28@outlook.fr;H;1995-01-02;2022-12-16;PARIS;75011;Newsletter;Oui;47.7;9
+C11219;lucas.martin925@gmail.com;H;2006-09-21;2024-01-26;Nantes;44000;Google Ads;Oui;22.3;6
+C11413;jade.durand902@gmail.com;F;1988-08-23;2025-08-17;strasbourg ;67000;Bouche-à-oreille;Oui;16.3;4
+C10470;lea.durand947@yahoo.fr;F;2010-08-21;2024-03-01;GRENOBLE;38000;TikTok;1;14.6;13
+C10987;emma.faure835@gmail.com;H;1988-06-16;2022-05-28;Bordeaux;33000;Instagram;1;22.0;5
+C11869;adam.laurent900@orange.fr;F;1987-04-13;2024-08-22;Paris;75011;Instagram;Non;;10
+C10810;camille.durand100@orange.fr;F;1985-02-14;2022-05-09;Marseille;13008;Bouche-à-oreille;1;31.5;7
+C11460;ines.thomas856@yahoo.fr;F;1986-12-25;2024-03-04;Paris;75011;Newsletter;Oui;45.9;3
+C10131;camille.bernard64@free.fr;F;1998-09-04;2021-12-27;Paris;75011;Instagram;Oui;19.7;5
+C10982; LEA.SIMON955@FREE.FR;H;2003-04-21;2024-03-25;;75011;Google Ads;Oui;29.5;5
+C10848; CAMILLE.ROBERT474@YAHOO.FR;F;1994-02-04;2021-12-09;Marseille;13008;Google Ads;Non;;3
+C10945;louis.thomas492@free.fr;F;2006-04-20;2022-05-20;Lyon;69003;Instagram;0;;10
+C10025;ines.petit675@outlook.fr;F;2006-05-21;2025-03-04;Toulouse;31000;Google Ads;Oui;21.1;6
+C10584;sofia.martin152@orange.fr;H;1999-12-03;2024-04-14;Toulouse;31000;TikTok;Non;;7
+C10392;julie.robert815@free.fr;F;1989-02-03;2023-04-16;Paris;75011;Newsletter;Oui;41.8;3
+C10343;ines.mercier985@hotmail.fr;F;1999-03-03;2022-12-04;Paris;75011;insta;Non;;5
+C10407;julie.moreau742@yahoo.fr;H;1973-09-13;2024-02-25;toulouse ;31000;Newsletter;1;32.3;4
+C11476;yanis.petit713@free.fr;H;1984-01-22;2024-11-21;Lyon;69003;Bouche-à-oreille;Oui;30.3;5
+C10156;jade.michel244@yahoo.fr;F;1981-08-08;2022-12-29;Lille;59000;google ads;Oui;33.8;8
+C11939;nathan.mercier988@orange.fr;F;2006-02-27;2022-09-17;Lyon;69003;TikTok;Non;;16
+C11239;amira.thomas835@gmail.com;H;1995-05-22;2024-09-19;Paris;75011;Affiliation;Oui;21.3;4
+C11288;theo.simon682@free.fr;F;1977-05-05;2021-05-08;Toulouse;31000;Bouche-à-oreille;Oui;20.8;2
+C11023;julie.mercier381@hotmail.fr;F;1994-02-03;2024-02-09;Lille;59000;Instagram;yes;12.0;5
+C11265; INES.MERCIER31@GMAIL.COM;F;2004-02-01;2023-09-01;LILLE;59000;Instagram;Oui;23.1;7
+C10630;nathan.mercier741@yahoo.fr;F;1987-01-22;2025-10-20;Grenoble;38000;Bouche-à-oreille;Oui;27.7;8
+C11837;yanis.bernard13@orange.fr;F;1971-12-26;2025-02-19;LYON;69003;Newsletter;Non;;1
+C11824;sofia.michel86@orange.fr;F;2002-11-17;2023-02-09;Paris;75011;Instagram;Oui;20.9;0
+C11128;emma.robert642@hotmail.fr;H;1996-05-13;2023-02-04;Lyon;69003;Instagram;Non;;11
+C11057;jade.laurent856@yahoo.fr;H;1996-01-21;2024-04-18;Bordeaux;33000;Google Ads;Non;;4
+C10881;nathan.dubois746@free.fr;H;1968-06-19;2022-01-26;Paris;75011;Newsletter;Oui;50.6;8
+C11456;yanis.petit442@outlook.fr;F;2005-04-07;2021-01-01;Paris;75011;TikTok;Non;;3
+C10180;camille.mercier860@orange.fr;F;1990-07-05;2022-01-18;Marseille;13008;google ads;Oui;24.6;12
+C10948;thomas.simon362@free.fr;F;1993-12-23;2024-10-14;Lille;59000;Instagram;Oui;25.3;20
+C11088;sarah.faure29@hotmail.fr;F;2005-06-23;2024-10-26;Paris;75011;Instagram;Non;;13
+C10011;sarah.leroy156@hotmail.fr;H;1983-04-11;2021-03-08;Bordeaux;33000;Newsletter;Oui;43.2;4
+C10355;jade.mercier255@orange.fr;F;1986-07-26;2022-09-29;Paris;75011;Google Ads;Oui;43.1;28
+C10068;julie.faure327@free.fr;F;1986-12-02;2023-12-03;Montpellier;34000;Google Ads;Oui;34.2;10
+C11289;amira.laurent935@outlook.fr;F;1995-09-13;2024-04-23;Toulouse;31000;Google Ads;Non;;8
+C10146;sofia.thomas113@orange.fr;F;1996-12-07;2022-11-17;Paris;75011;Google Ads;Oui;22.0;9
+C11997;yanis.bernard14@orange.fr;H;2002-06-27;2023-04-16;Montpellier;34000;Tiktok;Oui;15.2;3
+C10416; THEO.NGUYEN400@ORANGE.FR;F;2005-02-19;2025-04-10;Paris;75011;Instagram;Non;;17
+C10393;jade.dubois267@free.fr;H;1999-11-09;2022-09-23;Strasbourg;67000;Instagram;Non;;2
+C10524;emma.michel505@free.fr;H;2001-04-25;2024-10-30;Marseille;13008;Affiliation;Oui;24.5;9
+C11979;camille.simon181@orange.fr;;1986-08-15;2024-03-30;Rennes;35000;Newsletter;1;77.6;25
+C11728;chloe.faure474@orange.fr;F;1993-09-10;2022-06-12;;44000;Affiliation;Non;;4
+C10438;yanis.durand181@gmail.com;F;1996-06-17;2025-06-01;Nantes;44000;Affiliation;Non;;2
+C11234;manon.faure508@gmail.com;H;1995-02-16;2021-04-12;Paris;75011;Instagram;Oui;22.4;7
+C10056;manon.mercier41@outlook.fr;H;2000-01-12;2024-06-30;MARSEILLE;13008;TikTok;Non;;26
+C10139;hugo.michel804@outlook.fr;F;2010-10-01;2025-10-31;Rennes;35000;Instagram;Non;;5
+C11667; LUCAS.GARCIA107@ORANGE.FR;H;1990-08-27;2025-06-20;Nantes;44000;Affiliation;Oui;30.4;5
+C10196;sofia.moreau271@hotmail.fr;F;2010-01-06;2024-04-30;Marseille;13008;TikTok;Non;;10
+C11410;nathan.moreau283@outlook.fr;F;1983-08-13;2021-09-22;Lille;59000;Bouche-à-oreille;Non;;21
+C11060;lucas.garcia418@hotmail.fr;F;1993-01-27;2024-02-09;Paris;75011;Instagram;Oui;0.362;20
+C10450;jade.dubois378@hotmail.fr;F;1997-03-01;2023-05-03;Bordeaux;33000;Instagram;Non;;1
+C10547;jade.thomas133@orange.fr;F;1974-09-22;2025-08-03;Paris;75011;Newsletter;Oui;42.6;3
+C10989;hugo.benali517@hotmail.fr;F;2010-10-18;2025-07-23;LILLE;59000;TikTok;Oui;14.7;17
+C11651;emma.lefebvre34@free.fr;H;1978-02-06;2025-05-24;Rennes;35000;Newsletter;Non;;5
+C10970;jade.garcia309@hotmail.fr;;1981-06-12;2023-08-29;;75011;Newsletter;Oui;46.1;8
+C11654;lea.moreau246@free.fr;F;1994-10-15;2023-09-12;Lyon;69003;Affiliation;Oui;37.4;15
+C11366;hugo.garcia180@orange.fr;F;1983-12-19;2022-02-02;Bordeaux;33000;Bouche-à-oreille;Non;;14
+C10175;amira.nguyen477@yahoo.fr;F;1998-11-18;2023-04-15;Montpellier;34000;insta;Oui;20.2;12
+C10255;hugo.lefebvre740@outlook.fr;F;2010-11-23;2024-02-05;Paris;75011;TikTok;0;;2
+C10386;yanis.durand756@hotmail.fr;F;1999-11-10;2023-10-14;Lille;59000;Instagram;Non;;3
+C11919;lea.garcia759@orange.fr;F;2010-09-06;2023-01-18;Rennes;35000;TikTok;Non;;4
+C11102;thomas.michel301@yahoo.fr;F;1984-08-24;2024-06-09;Montpellier;34000;Bouche-à-oreille;Oui;32.6;16
+C11755;hugo.thomas446@orange.fr;F;2001-08-19;2023-12-26;Strasbourg;67000;Instagram;Non;;3
+C10712;louis.robert698@yahoo.fr;H;1996-09-17;2021-07-15;Nantes;44000;TikTok;Oui;12.6;4
+C10838;yanis.faure450@gmail.com;F;1984-06-12;2022-01-09;LYON;69003;Affiliation;Non;;5
+C11940;amira.thomas470@yahoo.fr;F;1996-09-01;2024-01-01;Bordeaux;33000;TikTok;Non;;4
+C11905;sarah.martin632@yahoo.fr;F;;2022-11-22;;75011;Instagram;Oui;19.0;6
+C10090;adam.moreau225@orange.fr;H;1990-08-26;2025-06-26;NANTES;44000;;Oui;27.6;2
+C11354; CHLOE.DURAND670@OUTLOOK.FR;;1986-07-10;2025-01-12;Strasbourg;67000;Google Ads;Non;;12
+C11211;thomas.martin730@hotmail.fr;F;1988-02-13;2023-11-22;Paris;75011;Google Ads;Non;;11
+C11897;camille.durand981@orange.fr;H;1993-01-10;2024-06-28;Nice;06000;Affiliation;Oui;33.7;4
+C10001;louis.thomas857@orange.fr;F;1997-02-28;2024-07-08;Rennes;35000;Instagram;Oui;12.5;4
+C11426;yanis.martin893@outlook.fr;F;1976-06-23;2023-04-24;Paris;75011;Newsletter;Oui;49.8;6
+C10823;lucas.petit856@free.fr;H;1995-05-21;2025-04-12;Nantes;44000;Affiliation;Oui;25.4;7
+C10614;chloe.moreau953@gmail.com;H;2009-01-03;2023-10-09;;75011;Instagram;Oui;29.1;15
+C11030;amira.simon687@yahoo.fr;H;1989-06-18;2021-11-30;Bordeaux;33000;Google Ads;Non;;4
+C11126;julie.martin768@free.fr;H;1997-05-04;2022-03-17;Marseille;13008;insta;0;;7
+C11257; MANON.LAURENT160@HOTMAIL.FR;H;1995-06-15;2023-05-10;PARIS;75011;TikTok;Non;;21
+C10040;thomas.thomas571@outlook.fr;F;2001-05-13;2022-10-08;NICE;06000;Affiliation;Non;;2
+C11316;louise.simon332@gmail.com;H;1997-03-20;2023-06-29;LYON;69003;Instagram;no;;27
+C11013;thomas.martin527@hotmail.fr;F;2005-04-13;2021-05-30;Nice;06000;Affiliation;Oui;18.7;4
+C10944;manon.leroy352@yahoo.fr;H;1989-02-08;2024-08-31;Marseille;13008;Instagram;yes;12.5;3
+C10666;nathan.garcia258@free.fr;H;1994-02-02;2021-05-14;nantes ;44000;TikTok;Non;;1
+C10453;sarah.garcia87@gmail.com;H;1993-12-20;2023-01-06;Paris;75011;Google Ads;yes;30.0;20
+C10781;louis.durand438@outlook.fr;H;1984-05-13;2025-08-12;Grenoble;38000;Google Ads;yes;18.9;4
+C11149;sarah.simon958@free.fr;F;1999-11-17;2021-03-06;Toulouse;31000;Instagram;Non;;8
+C10178;sarah.lefebvre356@orange.fr;H;1993-09-07;2023-08-08;Paris;75011;insta;Oui;22.1;6
+C10137;nathan.bernard142@free.fr;;1986-02-05;2021-12-23;Lille;59000;Newsletter;yes;35.9;6
+C10337;lucas.robert348@hotmail.fr;F;1988-08-26;2023-05-20;Montpellier;34000;Bouche-à-oreille;1;29.1;10
+C10119;thomas.laurent337@outlook.fr;F;1992-05-11;2025-04-16;Lyon;69003;Instagram;Non;;4
+C11906;theo.laurent673@yahoo.fr;F;1995-06-18;2023-04-17;NANTES;44000;Bouche-à-oreille;Non;;6
+C11898;hugo.leroy382@orange.fr;H;2000-09-05;2024-04-25;Bordeaux;33000;Instagram;Oui;8.8;2
+C11267;sarah.simon35@gmail.com;F;1998-08-02;2023-05-30;Lille;59000;Instagram;Oui;46.7;14
+C10352;louis.laurent940@gmail.com;H;2000-10-20;2024-01-11;NICE;06000;Google Ads;Oui;13.2;1
+C10625;manon.faure674@gmail.com;H;1989-05-08;2024-11-30;Paris;75011;Affiliation;Oui;33.9;11
+C10193;yanis.leroy306@free.fr;H;;2022-11-24;PARIS;75011;Google Ads;Non;;2
+C11501;sarah.benali103@hotmail.fr;F;1995-08-26;2024-08-29;TOULOUSE;31000;Affiliation;0;;6
+C11384;sofia.lefebvre624@yahoo.fr;F;1990-10-19;2022-10-29;Nice;06000;Affiliation;Non;;3
+C10136;camille.martin565@orange.fr;H;1999-06-19;2025-10-26;Bordeaux;33000;Google Ads;Non;;2
+C10461; INES.BENALI604@OUTLOOK.FR;F;1999-06-04;2023-02-17;Paris;75011;Affiliation;Oui;17.0;4
+C10042;lea.leroy382@outlook.fr;H;2005-01-03;2021-01-28;Bordeaux;33000;Affiliation;Oui;8.1;2
+C10724;louis.lefebvre98@yahoo.fr;F;1995-02-25;2021-01-14;Paris;75011;Google Ads;Non;;4
+C10699;sarah.benali747@yahoo.fr;F;1972-09-23;2024-05-04;Nice;06000;Newsletter;Oui;48.4;10
+C10637;theo.thomas680@hotmail.fr;H;1992-01-05;2022-12-06;Lyon;69003;Google Ads;Non;;11
+C10359;louis.garcia66@outlook.fr;F;1980-06-12;2021-10-14;Bordeaux;33000;Google Ads;yes;31.0;4
+C11756;ines.leroy17@yahoo.fr;F;2008-09-17;2025-04-19;Rennes;35000;TikTok;Oui;9.9;6
+C10559;lucas.durand989@yahoo.fr;H;1998-06-06;2022-01-26;Lyon;69003;Tiktok;yes;17.1;6
+C10814;camille.bernard603@yahoo.fr;H;1977-05-27;2023-12-26;Paris;75011;Newsletter;Oui;40.1;10
+C10619;lucas.benali33@orange.fr;F;1997-08-19;2025-07-03;Lyon;69003;Instagram;Oui;15.8;10
+C10466;hugo.martin758@free.fr;F;2002-06-08;2024-01-11;Marseille;13008;TikTok;Non;;3
+C11807;yanis.faure15@free.fr;F;2003-11-08;2025-03-31;Montpellier;34000;TikTok;Non;;4
+C11982;sofia.mercier322@outlook.fr;F;2010-12-11;2024-02-13;Nantes;44000;Instagram;Oui;15.8;5
+C11567;sofia.benali248@outlook.fr;F;2008-10-12;2022-10-09;Paris;75011;TikTok;Oui;15.9;4
+C10080;chloe.moreau22@yahoo.fr;H;2000-05-11;2025-05-30;Paris;75011;Google Ads;Non;;3
+C11786;louis.durand759@yahoo.fr;F;1978-10-24;2023-01-05;Marseille;13008;Google Ads;Non;;20
+C10492;jade.michel497@hotmail.fr;F;1990-07-19;2025-01-15;Paris;75011;Affiliation;Non;;4
+C11873; LUCAS.SIMON496@YAHOO.FR;F;2002-09-06;2025-07-23;marseille ;13008;TikTok;Non;;15
+C10528;nathan.laurent10@outlook.fr;H;1978-03-26;2022-09-03;Lyon;69003;Newsletter;Oui;39.6;7
+C11848;manon.dubois909@outlook.fr;F;2008-11-08;2022-12-03;Paris;75011;TikTok;Non;;12
+C11998;julie.bernard256@free.fr;F;1999-11-06;2022-09-13;Paris;75011;Google Ads;Non;;8
+C10758;sarah.faure97@yahoo.fr;F;1993-06-12;2023-03-07;Paris;75011;insta;Oui;20.4;0
+C11500;louis.petit584@free.fr;H;2010-08-07;2023-09-08;Rennes;35000;TikTok;Non;;5
+C11856; NATHAN.FAURE573@ORANGE.FR;F;1993-02-23;2021-10-01;Marseille;13008;Instagram;Oui;14.5;2
+C11959;adam.garcia881@free.fr;H;1900-01-01;2024-07-12;lyon ;69003;TikTok;Non;;18
+C11716;adam.mercier446@gmail.com;H;1993-08-04;2024-02-15;;33000;Newsletter;Oui;44.3;18
+C11136;louise.faure487@gmail.com;F;1994-10-03;2025-08-05;Rennes;35000;Google Ads;Oui;32.4;6
+C10480;theo.simon747@yahoo.fr;F;1984-10-24;2025-06-02;Marseille;13008;Google Ads;Oui;27.7;7
+C11789;sarah.benali689@hotmail.fr;F;1980-02-24;2022-02-09;Lille;59000;Bouche-à-oreille;Oui;14.5;7
+C11610;nathan.thomas663@hotmail.fr;F;2009-12-16;2022-06-18;Marseille;13008;;Oui;13.5;3
+C10103;louis.thomas412@free.fr;H;1987-08-04;2023-06-07;Marseille;13008;Affiliation;Oui;20.0;2
+C10664;hugo.laurent736@orange.fr;H;1998-09-10;2024-03-17;Lyon;69003;TikTok;Non;;2
+C10743;lucas.thomas916@free.fr;F;1985-07-24;2021-01-16;Marseille;13008;google ads;Oui;25.2;10
+C11546;sarah.robert681@outlook.fr;F;1981-04-06;2024-01-26;Paris;75011;Bouche-à-oreille;0;;28
+C11970;lea.martin80@hotmail.fr;H;1989-05-04;2025-01-20;Marseille;13008;Google Ads;Non;;12
+C10054;julie.martin595@gmail.com;F;1900-01-01;2022-08-31;Rennes;35000;Bouche-à-oreille;Oui;30.0;11
+C10988;lucas.dubois248@gmail.com;F;1971-02-20;2024-08-20;Nantes;44000;Newsletter;Oui;47.4;9
+C11418;hugo.laurent885@orange.fr;F;;2022-04-28;PARIS;75011;Bouche-à-oreille;Oui;19.4;14
+C11416;lucas.martin155@orange.fr;H;1986-09-27;2025-06-11;Paris;75011;Bouche-à-oreille;Oui;41.9;21
+C10069;theo.bernard547@hotmail.fr;F;1988-08-21;2021-08-18;Bordeaux;33000;Bouche-à-oreille;Non;;10
+C11748;sarah.nguyen435@orange.fr;H;1996-11-24;2025-05-26;Paris;75011;Google Ads;Oui;23.5;2
+C10718;lucas.moreau641@outlook.fr;F;1999-04-19;2024-01-06;Bordeaux;33000;Affiliation;Non;;3
+C11101;amira.garcia697@yahoo.fr;F;1987-10-24;2024-10-10;Lille;59000;Google Ads;Oui;6.7;2
+C10727;lucas.dubois255@outlook.fr;F;1991-07-19;2025-05-22;MARSEILLE;13008;Tiktok;Non;;2
+C10334;adam.michel982@yahoo.fr;F;1988-01-17;2025-06-27;Bordeaux;33000;Affiliation;Oui;23.6;8
+C11318;jade.dubois984@gmail.com;F;1986-07-26;2025-04-25;Paris;75011;Bouche-à-oreille;Non;;2
+C10787;emma.faure61@gmail.com;H;1992-09-10;2023-11-03;LYON;69003;Newsletter;1;35.7;9
+C10785;manon.garcia754@gmail.com;H;2000-09-01;2021-09-28;Paris;75011;Affiliation;Non;;12
+C11432;theo.martin687@free.fr;F;2006-11-12;2023-03-08;Paris;75011;TikTok;Non;;7
+C11159;lucas.laurent658@yahoo.fr;H;2008-08-08;2024-02-18;Marseille;13008;TikTok;1;2.8;1
+C10955;nathan.simon723@outlook.fr;F;1987-01-17;2023-12-06;Paris;75011;Instagram;Oui;15.1;8
+C11138;julie.lefebvre851@free.fr;F;1986-11-25;2021-07-26;Paris;75011;Bouche-à-oreille;1;33.8;19
+C11400;lucas.michel221@hotmail.fr;H;;2023-06-22;Paris;75011;Instagram;Oui;38.3;22
+C10659;manon.martin199@hotmail.fr;F;1984-09-05;2024-12-26;Nantes;44000;Google Ads;Oui;27.9;14
+C10128;manon.moreau911@gmail.com;F;2007-06-10;2024-03-08;Nantes;44000;TikTok;Oui;25.2;14
+C11491;louise.durand151@orange.fr;F;2010-01-23;2021-10-29;Nantes;44000;TikTok;Non;;7
+C11861;emma.mercier347@outlook.fr;F;1993-05-19;2021-02-09;;38000;Google Ads;Non;;1
+C11516;louise.nguyen6@outlook.fr;H;1989-09-02;2024-06-01;Paris;75011;Google Ads;Non;;4
+C11588;louis.faure440@hotmail.fr;H;1996-09-13;2023-04-04;Bordeaux;33000;Google Ads;no;;13
+C10460;chloe.mercier699@yahoo.fr;H;1998-10-01;2021-10-29;Nice;06000;Instagram;Oui;23.4;7
+C11107;adam.benali635@hotmail.fr;F;1997-06-03;2024-02-09;LILLE;59000;Tiktok;Non;;6
+C10951;lea.moreau914@free.fr;F;1989-08-17;2022-06-16;Nice;06000;Affiliation;Non;;4
+C11080;lucas.mercier434@free.fr;F;2002-02-15;2025-03-13;Strasbourg;67000;Instagram;Oui;26.3;5
+C10770;lea.bernard763@yahoo.fr;H;1978-02-22;2022-07-09;Marseille;13008;Newsletter;Oui;44.4;6
+C10075;louis.leroy328@hotmail.fr;F;1998-08-19;2022-10-31;Paris;75011;Google Ads;Oui;13.9;15
+C11130;emma.moreau855@free.fr;H;2000-01-18;2022-08-20;nice ;06000;Instagram;Oui;14.2;2
+C11188;louis.thomas25@free.fr;F;1984-07-18;2024-06-02;Paris;75011;Google Ads;Oui;31.4;17
+C11834;yanis.michel483@yahoo.fr;F;1989-07-05;2024-06-04;PARIS;75011;Google Ads;Oui;27.4;3
+C10462;emma.laurent536@free.fr;F;1992-06-20;2021-01-07;Paris;75011;insta;Oui;29.7;18
+C11443;jade.robert14@hotmail.fr;F;1987-01-23;2021-08-20;Paris;75011;Newsletter;Non;;4
+C10640;camille.laurent279@gmail.com;F;1992-11-22;2023-11-28;Toulouse;31000;Instagram;Oui;37.1;29
+C11737;chloe.lefebvre981@outlook.fr;;1985-02-08;2025-03-24;Lyon;69003;Affiliation;Non;;0
+C10652;louise.lefebvre642@yahoo.fr;H;;2025-04-25;Marseille;13008;Affiliation;Oui;35.0;6
+C10519;thomas.laurent107@orange.fr;H;1993-11-11;2021-05-08;PARIS;75011;Instagram;Oui;30.5;12
+C11778;nathan.durand831@gmail.com;F;1979-03-18;2021-04-01;Paris;75011;Affiliation;Non;;4
+C11751;chloe.dubois252@outlook.fr;H;;2024-08-07;Paris;75011;Newsletter;Oui;50.1;3
+C10930;yanis.robert670@outlook.fr;F;1991-04-02;2022-08-18;Marseille;13008;Newsletter;Oui;28.0;2
+C10231;adam.lefebvre854@hotmail.fr;;2002-03-17;2023-09-01;Rennes;35000;Instagram;Oui;15.8;9
+C10413;jade.mercier439@outlook.fr;H;1988-08-01;2021-04-01;Montpellier;34000;Google Ads;Non;;3
+C10556;emma.martin334@yahoo.fr;H;2005-07-03;2023-02-04;Paris;75011;google ads;Oui;30.4;7
+C10544;louis.faure278@gmail.com;F;1977-06-08;2024-09-16;Marseille;13008;google ads;Oui;27.3;2
+C11396;thomas.benali672@hotmail.fr;;2010-07-23;2023-11-20;Strasbourg;67000;TikTok;Oui;41.7;20
+C11726;louis.faure28@gmail.com;H;2002-10-24;2021-08-04;Montpellier;34000;Instagram;Non;;7
+C11395;adam.bernard889@outlook.fr;H;2001-07-17;2023-03-17;Rennes;35000;insta;Oui;15.1;7
+C11870;nathan.faure254@free.fr;F;1996-02-23;2022-09-02;NICE;06000;Affiliation;Non;;3
+C11251;hugo.laurent263@free.fr;F;1994-09-26;2024-12-26;Toulouse;31000;Affiliation;yes;20.7;4
+C10645;louise.faure163@hotmail.fr;F;1980-07-05;2023-08-28;Paris;75011;Bouche-à-oreille;Non;;7
+C11481;camille.petit725@yahoo.fr;F;1997-04-08;2021-12-19;Paris;75011;Affiliation;Oui;22.1;2
+C11653;sarah.petit889@outlook.fr;H;;2022-04-04;PARIS;75011;TikTok;Non;;12
+C10959;theo.nguyen45@yahoo.fr;F;1995-06-03;2024-02-28;Marseille;13008;Instagram;Oui;118.5;7
+C10665;thomas.garcia401@hotmail.fr;F;1983-10-07;2025-04-09;Toulouse;31000;Google Ads;Oui;30.6;15
+C11406;jade.garcia459@outlook.fr;F;2003-05-04;2022-06-07;LYON;69003;TikTok;Oui;1.9;3
+C11379;louise.simon761@outlook.fr;F;1991-05-25;2025-08-22;Paris;75011;Affiliation;Non;;3
+C10772; INES.ROBERT127@ORANGE.FR;H;2005-10-09;2024-07-03;NICE;06000;Affiliation;Non;;3
+C11490;manon.benali837@gmail.com;F;1993-06-16;2023-02-01;Paris;75011;Instagram;Oui;29.9;14
+C11800;thomas.thomas104@hotmail.fr;F;1995-08-26;2022-07-13;Nice;06000;Instagram;Non;;3
+C10262;theo.dubois448@free.fr;H;1987-06-16;2023-10-09;NANTES;44000;Affiliation;Oui;25.7;3
+C10295;ines.faure954@free.fr;F;2000-01-28;2022-03-20;Bordeaux;33000;Google Ads;Oui;31.1;16
+C10722;amira.laurent413@orange.fr;H;1995-05-14;2023-06-25;Marseille;13008;TikTok;Non;;1
+C11781;manon.robert263@gmail.com;F;1999-03-05;2023-05-07;PARIS;75011;Google Ads;1;29.1;5
+C11768;lucas.durand659@outlook.fr;F;1980-08-09;2022-08-07;Lyon;69003;Bouche-à-oreille;Oui;17.3;5
+C11339;sofia.petit280@outlook.fr;F;1978-01-11;2023-06-08;paris ;75011;Google Ads;Non;;2
+C11323;sarah.moreau160@free.fr;F;2002-11-20;2025-10-05;Paris;75011;TikTok;Non;;9
+C10160;chloe.simon956@gmail.com;H;2006-03-08;2025-06-15;Lyon;69003;Google Ads;1;28.1;1
+C11401;sarah.petit307@outlook.fr;H;1994-10-26;2021-04-17;Paris;75011;Google Ads;Oui;15.0;3
+C10651;lucas.nguyen685@gmail.com;F;1979-03-13;2025-07-28;Paris;75011;Bouche-à-oreille;0;;0
+C11698;sofia.lefebvre782@gmail.com;F;2006-08-24;2021-01-04;Paris;75011;TikTok;Non;;4
+C10695;lucas.robert622@free.fr;F;1977-01-06;2021-05-28;Paris;75011;Bouche-à-oreille;Non;;1
+C10910;thomas.robert637@yahoo.fr;H;1993-12-12;2024-04-10;Bordeaux;33000;insta;Oui;23.1;13
+C11993;theo.benali731@orange.fr;F;1976-12-18;2021-05-23;Nice;06000;Newsletter;0;;6
+C10869;adam.bernard444@free.fr;;2002-12-03;2025-03-14;Toulouse;31000;Tiktok;Non;;27
+C11738;lea.simon927@orange.fr;F;1998-08-12;2022-05-07;lyon ;69003;Newsletter;Oui;44.0;5
+C10015;louis.michel716@yahoo.fr;F;2003-08-22;2021-01-16;Paris;75011;Instagram;Oui;7.2;3
+C10976;theo.dubois387@free.fr;F;1993-01-05;2021-12-13;Marseille;13008;Instagram;Oui;13.6;7
+C11690;lucas.nguyen56@orange.fr;F;1981-04-24;2024-06-29;Nantes;44000;Newsletter;Oui;39.8;1
+C10463;emma.simon185@hotmail.fr;F;1987-05-23;2024-11-08;Toulouse;31000;Affiliation;Non;;7
+C11741;julie.michel412@free.fr;H;2007-01-14;2023-09-17;Rennes;35000;;Oui;30.4;5
+C11408;adam.martin349@orange.fr;F;1986-10-10;2023-10-05;Lyon;69003;Google Ads;Non;;10
+C10620;lucas.leroy466@free.fr;F;1982-01-25;2025-08-25;Toulouse;31000;insta;Non;;1
+C11587;sofia.bernard106@hotmail.fr;H;2010-10-01;2022-01-24;Paris;75011;TikTok;Oui;9.3;1
+C11494;theo.bernard395@yahoo.fr;;1985-12-13;2022-07-27;Lille;59000;Newsletter;1;38.0;2
+C11261;amira.petit535@hotmail.fr;H;1985-07-23;2023-06-06;Paris;75011;Newsletter;Oui;50.8;9
+C10874;jade.benali100@outlook.fr;F;1990-02-14;2022-05-01;Lille;59000;Google Ads;Oui;14.1;3
+C10467;theo.faure614@free.fr;F;2010-06-03;2022-08-11;Marseille;13008;;Oui;15.2;7
+C10754;yanis.leroy495@yahoo.fr;F;;2022-10-25;Paris;75011;Instagram;Non;;6
+C11649;ines.faure199@orange.fr;F;1986-08-04;2023-08-14;Grenoble;38000;Bouche-à-oreille;Non;;19
+C10942;camille.lefebvre82@outlook.fr;F;1994-08-06;2021-12-15;Lyon;69003;Affiliation;Oui;43.6;12
+C10883;jade.lefebvre728@outlook.fr;F;2010-03-02;2024-01-23;Lyon;69003;TikTok;Oui;2.3;2
+C10292;hugo.thomas667@yahoo.fr;F;1989-06-24;2024-01-28;Toulouse;31000;Bouche-à-oreille;Oui;18.1;4
+C10234;emma.mercier217@outlook.fr;H;;2023-08-28;Marseille;13008;Bouche-à-oreille;Oui;15.5;2
+C10742;amira.faure980@outlook.fr;H;2005-12-15;2024-01-26;Nantes;44000;Affiliation;Oui;17.7;2
+C11358;louise.mercier345@gmail.com;F;1997-03-18;2022-03-27;Lille;59000;Instagram;Oui;25.6;9
+C11305;lucas.robert961@yahoo.fr;F;1971-01-01;2022-03-25;Strasbourg;67000;Newsletter;yes;48.9;11
+C11872;louise.martin679@yahoo.fr;;1989-03-10;2022-01-13;Paris;75011;Instagram;Oui;28.3;8
+C11785;chloe.dubois18@orange.fr;F;1993-09-18;2022-11-04;Paris;75011;Instagram;Oui;13.1;1
+C10050;lea.leroy390@orange.fr;F;1995-11-21;2023-11-23;Marseille;13008;google ads;Non;;12
+C10786;julie.garcia447@orange.fr;F;1997-09-27;2021-11-24;Montpellier;34000;Google Ads;Oui;18.4;2
+C11084;camille.faure838@hotmail.fr;F;2004-09-07;2021-06-06;Toulouse;31000;TikTok;Non;;30
+C11645;amira.garcia372@hotmail.fr;F;2001-03-25;2022-11-09;Paris;75011;Instagram;Oui;4.2;2
+C11242;chloe.michel764@hotmail.fr;F;2003-07-12;2023-04-01;Lyon;69003;Tiktok;Oui;17.9;6
+C10535;amira.nguyen290@free.fr;F;;2021-10-13;Paris;75011;Google Ads;Non;;9
+C10629;chloe.benali588@gmail.com;F;2001-03-01;2023-03-03;Lille;59000;TikTok;Non;;7
+C10929;emma.thomas797@orange.fr;F;1986-10-16;2023-04-25;Marseille;13008;Google Ads;Non;;10
+C11744;manon.dubois885@free.fr;F;1970-07-15;2024-09-07;Paris;75011;Newsletter;Oui;31.1;8
+C10526;chloe.dubois187@gmail.com;F;1992-07-25;2021-01-11;Paris;75011;Bouche-à-oreille;Non;;24
+C11081;chloe.leroy530@gmail.com;H;2008-10-12;2021-10-07;Toulouse;31000;TikTok;Non;;3
+C10400;julie.nguyen529@gmail.com;H;1986-10-19;2024-08-08;Lyon;69003;Instagram;Oui;25.6;12
+C11486;lea.faure702@hotmail.fr;F;1997-08-02;2023-12-17;Rennes;35000;TikTok;Oui;14.2;7
+C11632;sarah.petit269@free.fr;H;2001-01-21;2022-08-12;PARIS;75011;TikTok;Non;;3
+C11478;yanis.nguyen681@free.fr;H;1993-03-11;2021-07-25;Paris;75011;Bouche-à-oreille;Non;;9
+C11474;lucas.leroy383@outlook.fr;F;1974-05-19;2022-08-10;Paris;75011;Google Ads;Oui;18.5;6
+C11062;jade.benali513@free.fr;H;1994-12-22;2024-09-28;Paris;75011;Bouche-à-oreille;Oui;38.0;5
+C10590;thomas.faure297@gmail.com;H;1976-06-15;2025-09-30;Lille;59000;Newsletter;1;41.1;7
+C10674;chloe.thomas568@yahoo.fr;F;2010-12-16;2025-07-01;Nice;06000;Instagram;Oui;24.6;5
+C11457;emma.lefebvre79@orange.fr;F;2003-07-07;2022-10-15;Nantes;44000;TikTok;Non;;4
+C10107;manon.petit492@yahoo.fr;F;1997-09-01;2025-02-09;Toulouse;31000;Affiliation;Oui;36.1;18
+C11347;camille.martin998@outlook.fr;F;1986-10-26;2023-11-05;Bordeaux;33000;Affiliation;Oui;31.7;6
+C10836;yanis.laurent653@free.fr;H;1992-10-14;2022-03-08;Bordeaux;33000;Google Ads;Oui;40.2;19
+C10252;thomas.lefebvre944@outlook.fr;H;1979-11-14;2021-01-27;Lille;59000;Google Ads;Non;;17
+C11609;sarah.lefebvre506@outlook.fr;F;;2025-09-28;Lille;59000;TikTok;Oui;18.0;9
+C11468;ines.benali147@orange.fr;F;1995-08-19;2025-02-14;Toulouse;31000;Instagram;1;17.9;3
+C10391;sarah.moreau601@outlook.fr;F;1982-04-21;2024-07-25;Strasbourg;67000;Google Ads;Oui;16.2;4
+C11240;adam.mercier339@free.fr;H;1970-08-17;2024-10-16;Bordeaux;33000;Newsletter;Non;;5
+C10795;thomas.petit59@orange.fr;F;1999-01-27;2024-01-09;Montpellier;34000;Instagram;Non;;11
+C10057;chloe.simon626@yahoo.fr;H;1995-09-09;2025-09-29;Paris;75011;Affiliation;0;;5
+C10669;yanis.lefebvre169@orange.fr;F;2004-01-25;2021-01-15;PARIS;75011;TikTok;Oui;7.8;1
+C10682;amira.mercier271@yahoo.fr;H;1992-03-11;2022-06-10;Lille;59000;Google Ads;Non;;8
+C10804;lucas.laurent697@free.fr;F;2010-07-15;2021-07-15;Lyon;69003;TikTok;Oui;23.3;12
+C11206;emma.michel476@yahoo.fr;F;;2023-11-24;Rennes;35000;insta;Non;;2
+C11078;theo.lefebvre235@free.fr;H;1991-02-10;2025-05-29;Lille;59000;;no;;3
+C11530;amira.dubois416@hotmail.fr;;1983-09-20;2025-07-24;Paris;75011;Newsletter;Oui;41.3;3
+C11904;sofia.robert729@outlook.fr;F;1999-08-08;2024-01-05;Montpellier;34000;Instagram;Non;;7
+C10347;adam.bernard630@yahoo.fr;F;2002-03-08;2022-03-07;Bordeaux;33000;TikTok;Oui;15.1;4
+C11762;sofia.faure715@gmail.com;F;1993-02-07;2023-06-01;Montpellier;34000;Instagram;Non;;15
+C10152;yanis.nguyen51@hotmail.fr;H;1997-03-16;2021-11-23;Paris;75011;TikTok;Non;;4
+C11746;jade.bernard959@gmail.com;H;1986-03-08;2021-01-16;Lyon;69003;Instagram;Oui;27.1;5
+C10828;theo.thomas368@free.fr;H;1992-11-18;2023-11-30;Nantes;44000;Instagram;Oui;22.7;8
+C11255;yanis.simon742@outlook.fr;F;2005-09-25;2022-12-08;Montpellier;34000;TikTok;Non;;13
+C10525;manon.robert549@yahoo.fr;F;1990-08-22;2025-02-17;;75011;Bouche-à-oreille;yes;24.6;7
+C11266;hugo.leroy86@gmail.com;H;1996-12-24;2023-07-26;Rennes;35000;Instagram;Oui;20.3;4
+C10022;manon.lefebvre293@yahoo.fr;F;1984-06-09;2023-06-30;Toulouse;31000;Bouche-à-oreille;Oui;25.1;5
+C10406;sarah.dubois787@orange.fr;F;;2023-05-08;Strasbourg;67000;google ads;Oui;33.4;7
+C10258;louis.mercier757@outlook.fr;F;1991-08-04;2021-12-09;Toulouse;31000;Google Ads;Non;;10
+C10701;lea.dubois827@outlook.fr;H;1969-01-05;2025-06-08;Montpellier;34000;Newsletter;1;37.1;9
+C10389;jade.laurent819@hotmail.fr;F;1984-05-16;2023-10-25;Paris;75011;Newsletter;yes;39.7;4
+C10186;sarah.mercier383@orange.fr;H;2000-06-28;2021-07-08;Lyon;69003;google ads;Oui;29.8;3
+C10044;theo.bernard288@free.fr;H;1991-09-19;2022-04-15;MARSEILLE;13008;Google Ads;Oui;24.7;8
+C10474;chloe.michel501@yahoo.fr;F;2003-06-11;2022-04-13;Lyon;69003;TikTok;Oui;19.2;5
+C10853;ines.durand953@hotmail.fr;F;2010-08-01;2024-08-24;Bordeaux;33000;TikTok;Non;;3
+C11505;thomas.leroy526@outlook.fr;F;1985-03-18;2024-02-24;Paris;75011;Bouche-à-oreille;Oui;28.4;7
+C10341;sofia.lefebvre941@yahoo.fr;F;;2024-05-13;Montpellier;34000;Instagram;Non;;7
+C11167;sofia.moreau599@free.fr;F;1984-07-14;2024-08-14;Paris;75011;Newsletter;Oui;30.1;5
+C11471;thomas.garcia75@yahoo.fr;F;1991-05-15;2024-07-05;Paris;75011;Instagram;Oui;37.2;21
+C11552;yanis.benali353@hotmail.fr;F;1981-06-10;2022-06-23;Paris;75011;Newsletter;Oui;44.0;5
+C11042;yanis.lefebvre357@yahoo.fr;F;1999-11-12;2022-10-11;Nantes;44000;Affiliation;Oui;30.3;10
+C11956;louise.nguyen761@outlook.fr;H;1989-02-23;2023-03-31;Paris;75011;Bouche-à-oreille;Non;;7
+C10961;adam.bernard578@hotmail.fr;H;1982-01-22;2025-10-13;Lyon;69003;Google Ads;Non;;14
+C11512;louise.garcia893@gmail.com;H;1997-03-05;2023-06-09;paris ;75011;Instagram;Oui;19.9;2
+C11463;sarah.robert302@orange.fr;F;2010-08-01;2023-05-17;Lille;59000;Instagram;Non;;10
+C11351;julie.robert335@gmail.com;F;1988-04-01;2023-12-17;Toulouse;31000;Newsletter;yes;47.5;16
+C10316;theo.durand904@hotmail.fr;F;1993-11-06;2024-01-03;Nice;06000;Affiliation;Oui;25.3;11
+C10330;amira.durand900@hotmail.fr;F;1981-08-11;2024-01-16;Paris;75011;Bouche-à-oreille;Oui;27.4;23
+C10513;amira.petit694@orange.fr;F;;2023-12-22;Paris;75011;Instagram;Oui;23.9;0
+C10361;thomas.thomas385@outlook.fr;;1986-06-02;2025-08-17;Strasbourg;67000;Affiliation;Non;;9
+C10346;emma.michel747@hotmail.fr;F;;2025-05-14;Paris;75011;Google Ads;1;49.9;11
+C10833;yanis.nguyen365@yahoo.fr;F;1997-11-16;2024-06-07;Bordeaux;33000;Instagram;Non;;15
+C11311;camille.durand791@free.fr;F;1999-09-27;2023-09-03;Montpellier;34000;Instagram;Non;;1
+C10684;emma.garcia504@free.fr;F;;2025-08-06;Paris;75011;;Oui;24.3;7
+C11003;jade.mercier290@outlook.fr;F;2001-05-07;2024-06-07;Nice;06000;insta;Non;;10
+C11976;sarah.dubois139@yahoo.fr;F;2004-03-07;2021-10-10;Toulouse;31000;;yes;12.5;5
+C11915;yanis.durand416@outlook.fr;H;1990-08-26;2023-01-25;Paris;75011;Google Ads;Oui;17.3;6
+C10773;sofia.durand512@yahoo.fr;H;1996-05-02;2024-08-31;rennes ;35000;Google Ads;Non;;5
+C10067;theo.dubois906@outlook.fr;H;1986-02-13;2022-10-19;Rennes;35000;Google Ads;Oui;28.1;10
+C11661;nathan.benali693@orange.fr;F;1985-12-22;2022-08-29;Bordeaux;33000;Bouche-à-oreille;Non;;4
+C10933;theo.lefebvre2@gmail.com;F;1994-11-12;2021-10-31;Rennes;35000;Bouche-à-oreille;Non;;16
+C11966;thomas.benali178@yahoo.fr;F;2006-07-21;2021-12-20;rennes ;35000;Tiktok;Non;;8
+C11841;lea.laurent672@orange.fr;H;1983-12-21;2021-04-20;Lille;59000;Google Ads;yes;28.5;4
+C10644;ines.simon162@yahoo.fr;;1993-01-24;2021-08-04;Lille;59000;Affiliation;Oui;25.4;18
+C11806;hugo.faure968@yahoo.fr;H;1992-08-23;2024-09-30;Paris;75011;Google Ads;0;;9
+C10809; NATHAN.ROBERT277@HOTMAIL.FR;H;1986-03-20;2023-03-08;Rennes;35000;Google Ads;no;;0
+C11308;louis.martin594@hotmail.fr;F;1985-05-14;2021-11-01;Bordeaux;33000;google ads;no;;4
+C10646;lucas.benali763@gmail.com;F;1999-03-16;2025-04-08;Nice;06000;Affiliation;Oui;15.8;2
+C10418;jade.robert896@free.fr;H;2002-05-14;2023-09-18;Paris;75011;TikTok;Oui;9.5;3
+C11742;camille.martin867@orange.fr;H;1992-06-24;2023-11-05;Rennes;35000;insta;0;;4
+C11740;ines.lefebvre232@yahoo.fr;H;1999-10-10;2024-07-18;LILLE;59000;Affiliation;Oui;44.0;23
+C11139;sarah.laurent986@gmail.com;H;1992-06-08;2022-09-24;PARIS;75011;Affiliation;Oui;9.7;2
+C10542;ines.robert903@orange.fr;F;1985-05-02;2023-01-23;Toulouse;31000;Affiliation;Oui;36.5;9
+C11950;yanis.faure210@orange.fr;F;1990-05-18;2025-09-25;Paris;75011;Google Ads;Oui;24.8;4
+C11906;theo.laurent673@yahoo.fr;F;1995-06-18;2023-04-17;NANTES;44000;Bouche-à-oreille;Non;;6
+C11850;camille.bernard621@free.fr;H;2010-02-23;2024-08-30;Paris;75011;TikTok;Oui;10.9;3
+C11296;sofia.bernard68@free.fr;;2010-04-24;2023-08-25;Rennes;35000;TikTok;Oui;10.0;3
+C10314;thomas.bernard37@orange.fr;F;1986-10-11;2024-08-14;Lyon;69003;Affiliation;Non;;11
+C10307;julie.benali502@gmail.com;H;1992-03-12;2023-06-04;Montpellier;34000;Instagram;Oui;25.2;7
+C10941;thomas.simon990@free.fr;F;1990-07-08;2021-01-30;Rennes;35000;Google Ads;Non;;8
+C11309;ines.leroy407@yahoo.fr;H;1989-09-03;2025-10-24;Montpellier;34000;Google Ads;Non;;8
+C10130;hugo.dubois795@orange.fr;F;1989-05-09;2022-10-07;Paris;75011;Newsletter;Oui;40.1;5
+C10396;theo.petit546@free.fr;F;2005-05-05;2025-05-31;PARIS;75011;TikTok;Non;;4
+C11866;lucas.durand575@orange.fr;F;2000-07-21;2022-01-14;Lyon;69003;Affiliation;Oui;19.9;4
+C10327;lucas.bernard771@outlook.fr;F;2010-05-21;2024-10-30;Lille;59000;TikTok;Non;;1
+C10192;julie.garcia402@free.fr;H;2005-01-07;2022-11-23;Bordeaux;33000;google ads;Oui;31.2;7
+C10723;camille.faure871@free.fr;H;1992-12-06;2022-08-06;Lille;59000;Newsletter;1;33.5;5
+C11174;lucas.robert179@free.fr;F;1997-12-21;2023-05-10;Lyon;69003;Instagram;Oui;27.0;19
+C11523;adam.nguyen74@free.fr;H;1986-03-21;2021-07-05;Paris;75011;Bouche-à-oreille;Oui;26.5;10
+C11065;chloe.bernard972@gmail.com;;2007-07-02;2023-11-03;Paris;75011;TikTok;Oui;9.1;3
+C11331;julie.moreau515@free.fr;H;1975-09-01;2022-09-06;Marseille;13008;Newsletter;Oui;62.5;21
+C11398;hugo.robert129@gmail.com;F;1999-09-03;2022-03-07;PARIS;75011;TikTok;Non;;1
+C10994;ines.garcia674@yahoo.fr;F;1987-06-14;2024-06-24;;69003;Instagram;Oui;29.9;9
+C10921;sofia.martin612@outlook.fr;F;1987-11-24;2021-02-11;Bordeaux;33000;google ads;1;16.5;3
+C10496;louise.michel747@outlook.fr;H;1994-09-27;2025-03-13;nice ;06000;Instagram;Oui;14.5;4
+C11297;amira.petit338@free.fr;F;1993-12-07;2023-09-29;Toulouse;31000;Instagram;Non;;3
+C11033;manon.laurent188@gmail.com;F;1999-11-04;2021-03-08;MARSEILLE;13008;Bouche-à-oreille;0;;4
+C10868;yanis.leroy905@hotmail.fr;F;2004-07-22;2022-10-04;Lyon;69003;Google Ads;1;24.9;0
+C10385;ines.leroy898@free.fr;F;2010-07-05;2021-09-10;Lyon;69003;Affiliation;0;;10
+C11488;lucas.laurent606@orange.fr;H;;2025-09-18;Marseille;13008;Google Ads;0;;6
+C10653;theo.moreau613@outlook.fr;F;2009-01-14;2024-12-11;Lyon;69003;TikTok;Non;;18
+C11674;ines.dubois987@free.fr;F;2004-08-24;2024-11-06;Paris;75011;Instagram;Non;;0
+C10398;ines.durand949@hotmail.fr;F;1999-02-09;2024-07-23;Rennes;35000;TikTok;Non;;17
+C11952;amira.lefebvre601@gmail.com;F;2010-12-28;2025-09-01;Rennes;35000;TikTok;Oui;28.4;9
+C10947;camille.laurent53@yahoo.fr;F;1989-03-09;2024-06-21;Nantes;44000;Google Ads;Oui;25.5;6
+C11503;adam.benali40@outlook.fr;F;1979-08-01;2024-04-18;Rennes;35000;google ads;Oui;22.7;7
+C10736;sarah.benali111@outlook.fr;H;2001-03-19;2023-11-23;Paris;75011;Instagram;0;;4
+C10725;nathan.leroy825@orange.fr;;1983-07-14;2024-05-01;Lyon;69003;Google Ads;Oui;27.2;6
+C10533;manon.thomas271@yahoo.fr;F;2000-04-03;2024-12-11;Paris;75011;TikTok;Oui;1.1;3
+C10763;lucas.dubois679@hotmail.fr;F;1979-04-17;2022-03-19;Paris;75011;Google Ads;Oui;32.3;3
+C10162;chloe.durand878@outlook.fr;F;1985-08-15;2023-02-23;Marseille;13008;Bouche-à-oreille;Oui;25.6;4
+C11335;ines.benali653@orange.fr;H;1996-10-20;2022-06-08;Nantes;44000;insta;Non;;4
+C11687;amira.benali699@orange.fr;H;1988-06-17;2025-01-23;Lyon;69003;Bouche-à-oreille;1;28.4;10
+C11104;amira.simon354@hotmail.fr;F;2003-10-18;2025-05-28;Nice;06000;TikTok;Non;;24
+C10937;chloe.laurent203@gmail.com;F;1986-05-02;2024-08-27;TOULOUSE;31000;Google Ads;Oui;20.6;5
+C11040;theo.moreau322@yahoo.fr;F;2002-04-15;2025-08-25;;13008;;Oui;16.6;2
+C11367;emma.petit987@orange.fr;F;;2023-07-12;;69003;Instagram;1;0.367;5
+C11438;sarah.faure157@free.fr;F;1978-09-12;2022-12-01;Paris;75011;Newsletter;Oui;48.7;8
+C11074; EMMA.BERNARD695@FREE.FR;F;1981-09-20;2023-04-18;Strasbourg;67000;Bouche-à-oreille;Non;;5
+C11275;amira.martin115@orange.fr;H;2004-12-08;2024-03-01;Paris;75011;Tiktok;Oui;11.2;2
+C11805;manon.leroy836@outlook.fr;F;1990-05-14;2025-01-21;Lille;59000;Bouche-à-oreille;Oui;27.0;8
+C10021;sofia.faure939@free.fr;H;1993-06-26;2024-11-29;Marseille;13008;Affiliation;Oui;27.3;5
+C10570;sarah.martin610@gmail.com;H;1985-12-04;2023-10-05;Paris;75011;Google Ads;Oui;0.413;24
+C11455;adam.durand177@outlook.fr;F;2003-08-17;2025-04-01;Paris;75011;Google Ads;Oui;27.3;3
+C11160;jade.nguyen547@yahoo.fr;F;1986-06-11;2021-11-29;Paris;75011;google ads;Non;;10
+C10654;yanis.simon502@outlook.fr;F;;2022-06-28;Paris;75011;TikTok;Oui;11.8;6
+C10697;camille.michel631@orange.fr;F;1989-01-08;2024-11-14;Montpellier;34000;Google Ads;Non;;10
+C10482;julie.dubois710@orange.fr;F;2008-10-08;2024-03-21;lyon ;69003;Instagram;Non;;13
+C10034;amira.michel484@gmail.com;H;1991-12-02;2024-03-31;Marseille;13008;Google Ads;Oui;20.1;8
+C11135;manon.garcia599@yahoo.fr;F;1992-03-09;2022-03-06;Paris;75011;Instagram;Non;;14
+C11407; CHLOE.MARTIN741@HOTMAIL.FR;;1999-06-02;2025-01-25;Paris;75011;TikTok;Non;;11
+C11050;amira.thomas502@free.fr;H;1999-08-04;2025-02-04;Strasbourg;67000;Instagram;Oui;11.4;4
+C10048;julie.petit280@yahoo.fr;F;1973-01-23;2024-10-04;Grenoble;38000;Newsletter;Oui;32.9;5
+C11461;theo.leroy14@yahoo.fr;H;1993-02-01;2025-05-09;Paris;75011;Affiliation;Oui;27.6;3
+C11199;amira.mercier162@hotmail.fr;F;2000-05-18;2022-03-04;Paris;75011;TikTok;Non;;3
+C10030;sofia.martin596@orange.fr;H;1992-07-26;2024-05-18;Paris;75011;Google Ads;yes;28.1;16
+C11006;sofia.robert566@hotmail.fr;F;2003-06-21;2024-11-08;bordeaux ;33000;TikTok;Non;;15
+C11178;nathan.bernard943@yahoo.fr;F;1988-10-01;2023-05-03;paris ;75011;Google Ads;Oui;31.6;6
+C11492;julie.faure988@outlook.fr;H;1992-09-22;2022-07-05;Nantes;44000;Google Ads;Oui;33.8;5
+C11531;lucas.robert915@gmail.com;F;2007-08-05;2021-12-26;Paris;75011;Tiktok;Oui;15.2;7
+C11730;hugo.mercier393@outlook.fr;H;1984-03-02;2021-01-23;Lyon;69003;Newsletter;Non;;8
+C11186;theo.dubois346@yahoo.fr;F;1984-07-10;2024-11-22;Paris;75011;Google Ads;Oui;19.5;2
+C11269;louis.simon181@gmail.com;F;1999-03-13;2022-02-20;montpellier ;34000;Tiktok;no;;4
+C10511;louise.faure763@outlook.fr;F;1987-06-06;2024-10-12;Rennes;35000;Google Ads;Oui;25.9;7
+C11183;julie.laurent162@orange.fr;F;1990-01-06;2025-03-09;Toulouse;31000;Google Ads;Oui;33.7;10
+C10531;louise.thomas888@hotmail.fr;H;1981-05-20;2023-09-12;Montpellier;34000;Newsletter;Oui;37.6;6
+C10923;amira.michel713@gmail.com;H;1995-12-14;2023-02-02;Paris;75011;Google Ads;Oui;13.8;9
+C10502;amira.lefebvre773@orange.fr;F;1987-10-17;2023-10-03;Paris;75011;Newsletter;Oui;51.5;18
+C10433;louis.dubois540@yahoo.fr;F;1986-08-23;2023-10-23;Toulouse;31000;Google Ads;yes;36.0;14
+C10254; LOUIS.BENALI287@YAHOO.FR;F;1976-06-03;2023-10-27;Strasbourg;67000;Newsletter;Oui;50.9;11
+C11968;theo.dubois205@gmail.com;F;1980-03-28;2022-04-25;Marseille;13008;Google Ads;Oui;20.6;23
+C11854;lea.durand480@yahoo.fr;F;2009-04-26;2021-11-30;Lille;59000;TikTok;Oui;0.194;9
+C11767; NATHAN.MICHEL713@OUTLOOK.FR;F;2005-04-10;2025-07-13;Nantes;44000;insta;Non;;8
+C11860;lea.leroy376@outlook.fr;;1981-11-24;2021-02-26;Lille;59000;Newsletter;1;42.1;2
+C10780;camille.nguyen805@hotmail.fr;F;2005-07-01;2024-09-11;Nantes;44000;Instagram;Non;;2
+C10367;adam.michel421@yahoo.fr;F;1996-08-17;2025-05-22;Toulouse;31000;insta;Oui;13.0;3
+C11077;manon.lefebvre771@hotmail.fr;H;1992-01-15;2025-01-20;Rennes;35000;Google Ads;Oui;20.1;4
+C11079;louis.moreau825@free.fr;H;1983-07-26;2021-07-29;Paris;75011;Google Ads;0;;4
+C10681;yanis.faure993@outlook.fr;F;1983-10-11;2021-12-09;Bordeaux;33000;Newsletter;Oui;45.8;5
+C11630;yanis.leroy394@orange.fr;F;2004-08-21;2021-08-14;Paris;75011;TikTok;Non;;2
+C10813;amira.lefebvre479@outlook.fr;H;1995-09-13;2022-12-08;Bordeaux;33000;TikTok;Non;;3
+C10736;sarah.benali111@outlook.fr;H;2001-03-19;2023-11-23;Paris;75011;Instagram;0;;4
+C11049;emma.bernard820@orange.fr;H;2004-07-09;2025-03-27;Paris;75011;TikTok;0;;7
+C10299;hugo.benali292@yahoo.fr;H;1993-05-20;2022-08-30;Paris;75011;Google Ads;Oui;30.4;3
+C10557;lea.moreau649@free.fr;H;1989-08-13;2021-03-09;Lille;59000;Instagram;Oui;23.1;1
+C10576;camille.garcia402@hotmail.fr;F;1988-10-10;2023-04-23;Marseille;13008;Instagram;Oui;26.3;2
+C10019;hugo.thomas284@hotmail.fr;F;1997-07-11;2025-05-10;Bordeaux;33000;Instagram;Oui;15.7;0
+C10573;jade.mercier701@hotmail.fr;H;2001-07-02;2022-12-14;Lille;59000;Instagram;Oui;22.5;5
+C11279;camille.thomas17@free.fr;F;1985-06-21;2022-02-10;PARIS;75011;Newsletter;Oui;35.6;10
+C10226;lea.leroy310@free.fr;F;1900-01-01;2024-01-18;paris ;75011;TikTok;0;;19
+C10600;sofia.martin140@free.fr;H;2004-04-10;2021-03-04;Paris;75011;Tiktok;Non;;28
+C10420;lucas.laurent789@free.fr;H;1993-10-09;2025-06-20;;33000;Affiliation;Oui;20.9;2
+C11582;amira.benali725@hotmail.fr;H;1996-10-15;2025-08-10;PARIS;75011;Google Ads;Oui;31.9;4
+C11303;louis.dubois228@free.fr;F;1993-08-16;2023-06-12;Rennes;35000;Google Ads;Oui;16.4;3
+C11247;thomas.mercier961@free.fr;F;1999-03-01;2021-06-09;Paris;75011;TikTok;Oui;5.6;2
+C11665;nathan.michel985@hotmail.fr;F;1989-12-03;2021-12-09;Toulouse;31000;Google Ads;Oui;11.4;1
+C11449;adam.thomas417@free.fr;F;2010-10-10;2023-05-04;Paris;75011;Instagram;Non;;14
+C10219;manon.faure550@yahoo.fr;H;1984-04-13;2025-05-29;BORDEAUX;33000;Newsletter;Oui;48.2;8
+C10308;camille.garcia821@orange.fr;H;1988-09-04;2023-02-06;Lille;59000;google ads;Oui;33.8;7
+C10157;thomas.lefebvre666@orange.fr;F;1988-04-09;2025-07-12;Paris;75011;Google Ads;Oui;21.2;1
+C10172;lea.moreau469@free.fr;H;1991-11-24;2023-01-23;Lille;59000;Instagram;1;8.9;2
+C11467;manon.laurent32@gmail.com;H;1983-03-20;2023-08-12;Paris;75011;Google Ads;0;;12
+C11616;lucas.lefebvre175@free.fr;F;2001-12-04;2024-08-20;Bordeaux;33000;Google Ads;Oui;29.7;7
+C10706; HUGO.SIMON310@ORANGE.FR;F;1998-07-02;2023-06-18;Marseille;13008;Instagram;Non;;2
+C10287;hugo.laurent749@hotmail.fr;;2002-04-22;2022-03-25;Lyon;69003;Instagram;Oui;22.9;7
+C11091;jade.durand225@outlook.fr;H;2006-04-09;2021-10-11;Marseille;13008;Instagram;Oui;18.3;6
+C10454;julie.thomas465@hotmail.fr;H;1989-02-14;2022-03-07;Paris;75011;Affiliation;Oui;30.4;5
+C11975;lea.faure349@yahoo.fr;F;1993-09-24;2024-08-11;Toulouse;31000;Instagram;Non;;2
+C10072;sofia.benali445@gmail.com;H;2000-08-05;2024-12-07;Paris;75011;Affiliation;Oui;22.5;6
+C11935;jade.thomas783@hotmail.fr;F;1979-03-21;2025-10-05;;34000;Bouche-à-oreille;Non;;13
+C11437;ines.bernard270@outlook.fr;H;1998-11-26;2025-10-14;;75011;Affiliation;Non;;5
+C10083;louise.faure783@free.fr;H;2004-04-01;2021-01-04;Toulouse;31000;Instagram;Oui;8.3;2
+C11944;hugo.lefebvre406@outlook.fr;F;2001-10-07;2021-04-05;Paris;75011;Instagram;Oui;24.1;5
+C11574;julie.mercier988@hotmail.fr;F;2000-09-28;2021-09-02;Strasbourg;67000;Affiliation;0;;8
+C11954;sofia.petit694@orange.fr;F;1997-07-20;2025-03-03;Paris;75011;Google Ads;Oui;23.1;3
+C10016;jade.petit110@gmail.com;F;;2024-07-29;Paris;75011;Google Ads;Non;;14
+C11749;nathan.bernard591@orange.fr;F;1977-09-23;2023-03-07;Lyon;69003;Newsletter;Oui;41.2;15
+C10536;nathan.durand161@outlook.fr;F;;2022-11-01;Nice;06000;Google Ads;Oui;26.5;12
+C11559;lucas.benali925@outlook.fr;H;1988-05-25;2025-01-05;Paris;75011;Google Ads;Oui;25.6;18
+C10919;sofia.petit62@outlook.fr;F;1997-08-07;2022-07-01;Toulouse;31000;Instagram;Oui;27.1;13
+C10452;theo.petit107@free.fr;F;1998-12-14;2021-11-03;Montpellier;34000;Newsletter;Oui;59.7;15
+C11869;adam.laurent900@orange.fr;F;1987-04-13;2024-08-22;Paris;75011;Instagram;Non;;10
+C10405;amira.lefebvre838@orange.fr;;2002-03-24;2025-10-03;Nice;06000;Tiktok;Non;;8
+C11886;hugo.garcia341@orange.fr;;1980-07-22;2025-05-12;Bordeaux;33000;Newsletter;Oui;60.8;32
+C11515;jade.lefebvre275@hotmail.fr;H;1995-08-27;2024-12-22;Lyon;69003;Instagram;0;;4
+C11833;sarah.lefebvre304@gmail.com;H;2003-08-18;2024-01-24;Paris;75011;TikTok;Non;;3
+C10740;sarah.bernard887@outlook.fr;F;2006-10-05;2021-01-12;PARIS;75011;TikTok;Oui;17.4;4
+C10365;lea.benali997@free.fr;F;1987-09-01;2024-12-14;Strasbourg;67000;Newsletter;Oui;41.1;6
+C11484;lea.thomas46@yahoo.fr;H;2002-10-15;2024-03-12;Montpellier;34000;Instagram;Oui;22.7;6
+C10105;adam.garcia977@yahoo.fr;F;2010-06-18;2023-12-11;Lille;59000;TikTok;Non;;5
+C11293;chloe.nguyen819@outlook.fr;H;1992-12-25;2021-09-12;Toulouse;31000;Instagram;Oui;18.6;5
+C11892;yanis.moreau527@free.fr;H;1989-03-17;2022-05-08;Strasbourg;67000;Bouche-à-oreille;Oui;32.3;7
+C11684;ines.faure317@outlook.fr;F;1981-06-21;2025-04-02;Bordeaux;33000;Newsletter;Oui;41.6;1
+C10662;manon.benali118@orange.fr;F;;2022-07-04;Lille;59000;TikTok;Oui;4.3;3
+C10242;manon.nguyen252@hotmail.fr;H;1990-06-06;2022-09-10;PARIS;75011;Bouche-à-oreille;Non;;6
+C10431;louise.michel94@free.fr;F;2003-06-04;2021-04-13;Lyon;69003;Instagram;0;;26
+C10815;emma.martin574@hotmail.fr;F;;2022-12-10;;13008;Newsletter;Oui;41.9;3
+C11955;hugo.bernard372@orange.fr;F;1979-08-09;2022-02-09;Bordeaux;33000;Newsletter;1;37.6;12
+C11228;jade.durand536@orange.fr;H;1997-06-11;2021-04-21;Paris;75011;Tiktok;Oui;13.1;5
+C10631;chloe.lefebvre573@free.fr;F;1988-09-16;2021-05-07;Nantes;44000;Instagram;Oui;24.6;11
+C10097;emma.bernard896@free.fr;H;2000-07-28;2023-07-08;Grenoble;38000;Instagram;Oui;12.5;6
+C10468;nathan.dubois305@gmail.com;;1994-07-19;2022-08-15;Paris;75011;Affiliation;Oui;24.7;7
+C11607;yanis.dubois829@free.fr;;1976-08-03;2025-01-12;Lyon;69003;Newsletter;Oui;33.7;7
+C11517;theo.martin481@yahoo.fr;H;1986-01-09;2021-05-30;Lyon;69003;Bouche-à-oreille;yes;24.2;4
+C11191;chloe.leroy409@orange.fr;H;1990-01-10;2023-07-06;Nice;06000;Instagram;1;20.6;6
+C10085;sarah.bernard580@orange.fr;F;1994-11-21;2024-07-05;Marseille;13008;Instagram;Non;;13
+C10702;adam.petit684@free.fr;F;2002-12-22;2021-06-22;Paris;75011;Affiliation;Non;;7
+C10010;sofia.lefebvre101@outlook.fr;H;1990-04-11;2022-07-17;Lyon;69003;TikTok;Oui;4.5;11
+C10605;lea.michel184@yahoo.fr;F;1996-09-27;2025-03-20;Strasbourg;67000;Instagram;Non;;7
+C10879;camille.dubois377@outlook.fr;F;2001-09-17;2025-06-29;paris ;75011;Instagram;Non;;2
+C11340;thomas.mercier85@yahoo.fr;F;2007-03-15;2021-08-19;Paris;75011;TikTok;Oui;7.0;5
+C10774; AMIRA.DUBOIS476@ORANGE.FR;F;1997-12-23;2021-08-12;Paris;75011;Instagram;Non;;2
+C11386;theo.lefebvre924@free.fr;H;2004-10-19;2024-04-23;;67000;;0;;14
+C11163;manon.moreau620@yahoo.fr;F;1999-03-13;2023-07-26;Nantes;44000;insta;Non;;4
+C10277;louis.thomas552@gmail.com;F;;2022-04-16;Lyon;69003;Google Ads;Non;;13
+C11409;chloe.dubois929@orange.fr;H;1999-02-24;2021-10-14;paris ;75011;Instagram;Non;;11
+C11373;chloe.robert249@orange.fr;F;1996-11-17;2023-03-21;Paris;75011;TikTok;Non;;5
+C10089;hugo.martin296@free.fr;H;;2021-06-15;Paris;75011;Instagram;Oui;26.0;10
+C10091;camille.garcia648@gmail.com;;;2024-11-15;Paris;75011;TikTok;Oui;20.6;6
+C10766;lucas.thomas457@orange.fr;F;1968-03-23;2022-01-04;Bordeaux;33000;Bouche-à-oreille;Oui;24.4;1
+C10281; INES.MICHEL801@YAHOO.FR;F;1999-08-01;2023-05-14;Paris;75011;Google Ads;Non;;3
+C11008;sofia.mercier230@orange.fr;F;1990-01-23;2021-01-12;Paris;75011;Google Ads;Non;;4
+C10652;louise.lefebvre642@yahoo.fr;H;;2025-04-25;Marseille;13008;Affiliation;Oui;35.0;6
+C11485;chloe.robert371@orange.fr;F;2000-05-23;2025-06-30;Nantes;44000;Google Ads;Oui;28.3;9
+C11692;yanis.bernard3@outlook.fr;F;2019-06-15;2021-02-08;Nice;06000;TikTok;Non;;2
+C11909;camille.leroy122@yahoo.fr;H;;2023-05-01;paris ;75011;Affiliation;Oui;23.6;7
+C11598;camille.michel320@hotmail.fr;F;1986-02-01;2025-08-19;Bordeaux;33000;Instagram;Oui;14.9;3
+C11227;camille.simon189@outlook.fr;;1991-03-24;2025-03-04;Paris;75011;Newsletter;Oui;40.4;7
+C11427;adam.martin727@gmail.com;F;2008-07-14;2021-09-13;Nantes;44000;TikTok;Non;;7
+C11365;adam.thomas129@outlook.fr;F;;2022-03-04;marseille ;13008;Affiliation;yes;18.6;2
+C10993;lucas.nguyen736@orange.fr;F;2003-10-16;2022-12-15;Paris;75011;TikTok;Oui;3.1;4
+C10366;ines.michel644@yahoo.fr;F;2010-09-08;2025-03-24;NANTES;44000;insta;Non;;15
+C10024; JULIE.SIMON598@ORANGE.FR;H;1983-02-02;2022-10-15;Montpellier;34000;Google Ads;Oui;13.9;6
+C11370; MANON.MERCIER379@ORANGE.FR;F;2010-05-11;2022-03-02;Toulouse;31000;TikTok;Oui;0.0;5
+C10677;louise.benali50@free.fr;F;1992-08-02;2022-06-05;Bordeaux;33000;;Oui;33.3;3
+C10999;sarah.garcia736@yahoo.fr;F;1976-09-22;2025-06-11;Montpellier;34000;Bouche-à-oreille;Oui;34.5;12
+C11190;lucas.bernard401@yahoo.fr;H;;2022-09-17;paris ;75011;TikTok;Oui;13.5;1
+C11359;ines.leroy662@gmail.com;F;2019-06-15;2025-02-06;Marseille;13008;Google Ads;yes;25.6;6
+C10311;yanis.mercier354@yahoo.fr;F;2002-09-15;2024-01-28;montpellier ;34000;Google Ads;Non;;4
+C11061;nathan.benali218@orange.fr;F;1996-09-22;2021-09-14;Rennes;35000;Instagram;Non;;10
+C10641;louis.petit280@orange.fr;;2000-01-13;2022-04-10;Strasbourg;67000;Affiliation;Oui;24.3;3
+C11378;theo.moreau583@gmail.com;H;2003-10-01;2021-03-08;Nantes;44000;Instagram;Oui;24.0;4
+C11404;sarah.bernard258@hotmail.fr;F;1989-09-06;2022-04-01;Paris;75011;Newsletter;1;38.0;9
+C10241;ines.thomas48@free.fr;F;1998-12-09;2024-05-06;Paris;75011;Affiliation;Oui;30.2;7
+C10667;camille.durand772@outlook.fr;F;1982-07-02;2022-12-23;Paris;75011;Newsletter;0;;11
+C11343;adam.leroy874@yahoo.fr;F;2006-03-16;2024-10-14;strasbourg ;67000;TikTok;Non;;4
+C11941;manon.bernard305@orange.fr;F;1986-02-13;2023-02-21;rennes ;35000;Google Ads;Oui;44.8;15
+C11287;adam.garcia523@gmail.com;F;1987-11-09;2024-12-01;Bordeaux;33000;Newsletter;Oui;35.6;5
+C10099;lucas.leroy998@hotmail.fr;F;1993-11-21;2025-03-31;Lyon;69003;Instagram;Oui;16.6;7
+C10168; THOMAS.MARTIN292@GMAIL.COM;H;1990-11-14;2024-03-27;Toulouse;31000;Google Ads;Oui;17.5;4
+C10497; CAMILLE.LAURENT655@FREE.FR;F;;2021-03-07;;67000;google ads;Non;;4
+C10276;lea.dubois454@gmail.com;;1983-11-24;2025-09-10;STRASBOURG;67000;Newsletter;1;66.7;13
+C11114;theo.moreau579@orange.fr;F;1982-08-06;2023-03-30;Paris;75011;Bouche-à-oreille;Non;;4
+C10715;louis.martin504@outlook.fr;F;1989-03-09;2024-03-31;MARSEILLE;13008;Affiliation;Oui;22.4;4
+C11540;louise.bernard957@outlook.fr;F;1993-12-16;2025-01-08;Rennes;35000;Affiliation;Oui;40.3;17
+C11717;adam.petit767@free.fr;F;1998-03-01;2024-07-31;Rennes;35000;Bouche-à-oreille;Oui;33.1;9
+C10332;julie.lefebvre392@orange.fr;H;1985-10-22;2023-01-04;Paris;75011;Newsletter;Oui;42.2;10
+C10220;sarah.nguyen982@outlook.fr;F;1986-12-10;2022-04-30;Paris;75011;Bouche-à-oreille;Oui;19.5;7
+C10434;jade.leroy617@yahoo.fr;F;1979-08-28;2024-09-18;Paris;75011;Bouche-à-oreille;Oui;40.8;16
+C11957;ines.garcia240@hotmail.fr;H;2008-11-03;2025-05-07;Paris;75011;TikTok;Oui;13.0;4
+C11747;chloe.dubois460@yahoo.fr;F;;2022-01-20;Toulouse;31000;Affiliation;Oui;42.1;22
+C10487;ines.michel873@outlook.fr;H;2004-01-18;2023-07-14;Nice;06000;TikTok;Non;;4
+C11538;manon.simon661@outlook.fr;F;1999-03-10;2022-03-17;Rennes;35000;Google Ads;Non;;5
+C10532;louis.mercier212@yahoo.fr;H;1993-05-01;2023-10-19;Toulouse;31000;Affiliation;Oui;18.1;4
+C11774;chloe.martin171@hotmail.fr;H;1973-11-26;2022-11-07;lille ;59000;Newsletter;Oui;46.7;7
+C10261;louise.benali672@free.fr;H;1988-09-26;2021-01-02;Lille;59000;Affiliation;Oui;30.2;12
+C10811;yanis.simon887@hotmail.fr;F;2001-12-04;2023-02-26;Grenoble;38000;Instagram;Oui;15.9;4
+C10306;adam.lefebvre615@hotmail.fr;F;2010-10-09;2024-04-28;Bordeaux;33000;Instagram;Oui;21.9;4
+C11724;louis.benali4@gmail.com;F;1991-06-26;2022-09-08;Bordeaux;33000;Google Ads;Oui;31.2;5
+C10197;jade.nguyen70@orange.fr;;1992-06-07;2024-05-07;Nantes;44000;Google Ads;Oui;135.0;11
+C11165;julie.moreau370@yahoo.fr;F;2009-06-06;2024-05-19;Lyon;69003;;Non;;8
+C11619;julie.bernard385@outlook.fr;H;1993-09-21;2024-04-03;lyon ;69003;Bouche-à-oreille;Non;;2
+C11147;ines.bernard314@gmail.com;H;2002-06-15;2023-06-10;Paris;75011;Instagram;Oui;18.4;11
+C10495;nathan.michel335@orange.fr;H;1997-02-02;2024-02-20;Toulouse;31000;Google Ads;Oui;32.7;18
+C10111;amira.dubois649@outlook.fr;F;1986-11-07;2023-09-13;Paris;75011;Affiliation;Oui;14.6;2
+C11109;louis.leroy825@free.fr;F;2010-04-04;2024-03-18;LILLE;59000;TikTok;Non;;16
+C19001;Lea.martin642@free.fr;F;2002-07-04;2025-09-01;NICE;06000;TikTok;0;;6
+C10514;chloe.mercier934@free.fr;F;1990-09-22;2021-12-05;Lille;59000;Google Ads;Oui;23.6;11
+C10692;adam.thomas119@orange.fr;H;1998-01-12;2025-09-13;Bordeaux;33000;Google Ads;Oui;25.1;16
+C11507;amira.martin707@gmail.com;F;1998-05-14;2023-11-15;Paris;75011;Affiliation;Oui;28.9;8
+C10370;ines.faure91@orange.fr;H;2010-03-05;2021-11-22;Bordeaux;33000;TikTok;Non;;4
+C11967;nathan.simon195@orange.fr;F;1994-04-06;2021-10-21;Paris;75011;TikTok;Non;;5
+C10794;ines.faure712@outlook.fr;F;1997-12-05;2022-08-25;Toulouse;31000;TikTok;Non;;1
+C11099;thomas.nguyen574@yahoo.fr;H;1991-07-28;2023-10-05;Montpellier;34000;Google Ads;Non;;14
+C11544;yanis.benali114@gmail.com;F;2003-08-26;2021-04-27;Marseille;13008;TikTok;Oui;27.7;3
+C11851;camille.mercier897@yahoo.fr;F;2000-05-09;2021-07-30;PARIS;75011;TikTok;Non;;2
+C10927;louise.nguyen902@free.fr;F;2003-05-24;2025-07-29;Nice;06000;Instagram;Oui;15.6;7
+C10274;lea.faure113@outlook.fr;F;1990-05-19;2025-09-14;Paris;75011;Google Ads;Oui;21.0;1
+C10397;manon.lefebvre67@orange.fr;F;1996-08-05;2022-02-06;Paris;75011;Newsletter;Oui;51.0;3
+C11179;sofia.robert431@orange.fr;H;1988-03-14;2021-09-19;Lyon;69003;Instagram;Oui;20.5;13
+C19008;Camille.laurent299@gmail.com;F;1987-01-04;2025-09-01;Strasbourg;67000;Newsletter;yes;30.5;4
+C11216;adam.garcia616@gmail.com;F;1996-08-08;2021-09-12;Nice;06000;Google Ads;Oui;30.7;5
+C10798;louise.petit771@hotmail.fr;F;1993-09-26;2023-08-04;STRASBOURG;67000;Google Ads;Oui;32.8;11
+C11299;julie.faure897@gmail.com;H;2004-07-22;2023-12-20;Bordeaux;33000;Instagram;Oui;14.8;5
+C11212;julie.petit429@free.fr;F;1985-09-05;2025-07-20;Nantes;44000;Google Ads;Oui;28.6;5
+C11075;sarah.benali793@outlook.fr;F;1986-05-01;2023-04-07;Lyon;69003;Google Ads;Non;;13
+C11063;sofia.durand304@gmail.com;H;;2025-02-15;Lille;59000;TikTok;Oui;0.144;3
+C10962;emma.durand624@free.fr;F;1995-12-16;2023-11-08;paris ;75011;Affiliation;Non;;6
+C10419;lucas.dubois878@gmail.com;H;2010-01-18;2024-12-09;Lyon;69003;Instagram;Oui;13.5;2
+C11469;amira.petit10@orange.fr;H;2010-04-27;2024-05-19;Bordeaux;33000;TikTok;Oui;19.8;17
+C11233;lucas.leroy985@orange.fr;H;1987-05-23;2023-02-14;Lyon;69003;Affiliation;Oui;31.0;9
+C10376;louis.durand902@outlook.fr;H;1998-02-13;2023-12-24;paris ;75011;TikTok;Non;;5
+C10464;chloe.simon858@orange.fr;;1999-05-08;2024-10-28;Paris;75011;Affiliation;yes;0.292;8
+C10471;lea.nguyen685@outlook.fr;H;2004-08-15;2024-02-10;Lyon;69003;Affiliation;Oui;18.4;6
+C11542;julie.robert19@hotmail.fr;F;2003-03-25;2025-04-27;Lille;59000;Instagram;Oui;14.0;3
+C11100;chloe.moreau549@outlook.fr;F;2001-05-28;2023-07-29;toulouse ;31000;TikTok;Non;;11
+C11273;lea.thomas645@outlook.fr;F;1985-10-18;2022-06-04;NICE;06000;Bouche-à-oreille;Oui;39.4;5
+C10560;louis.garcia454@gmail.com;;1985-01-24;2024-06-27;Strasbourg;67000;Newsletter;1;56.3;11
+C10303;amira.michel816@outlook.fr;H;2002-07-27;2023-01-20;Lyon;69003;Instagram;Non;;2
+C10583;nathan.dubois66@yahoo.fr;F;1999-09-22;2025-04-14;Paris;75011;Instagram;Oui;16.4;3
+C11270;ines.benali72@gmail.com;F;2005-09-08;2025-02-20;Rennes;35000;Tiktok;Non;;6
+C12000;amira.thomas57@orange.fr;F;1974-08-05;2024-04-20;Strasbourg;67000;Google Ads;Non;;6
+C10799;louise.mercier412@hotmail.fr;H;2002-11-25;2025-04-25;Paris;75011;TikTok;Non;;7
+C10012;camille.petit810@free.fr;;2010-04-06;2024-06-22;Paris;75011;TikTok;Oui;27.2;11
+C11725;louise.moreau550@hotmail.fr;H;1988-10-04;2021-02-02;Bordeaux;33000;Bouche-à-oreille;Oui;29.5;6
+C11510;emma.faure826@gmail.com;F;2001-11-14;2021-05-10;toulouse ;31000;TikTok;Oui;18.9;8
+C11487;thomas.nguyen529@yahoo.fr;H;1991-08-08;2021-11-08;Toulouse;31000;Instagram;1;22.5;2
+C10539;amira.moreau952@outlook.fr;F;2002-07-01;2025-10-16;Lyon;69003;TikTok;Non;;1
+C10628;nathan.dubois528@orange.fr;F;1993-02-02;2021-05-03;Paris;75011;;Non;;6
+C10282;lucas.simon465@free.fr;F;1999-10-06;2022-10-31;;13008;TikTok;no;;5
+C11278;yanis.martin313@orange.fr;H;1993-07-03;2021-06-24;Paris;75011;insta;Non;;11
+C10984;camille.leroy345@orange.fr;F;1983-03-25;2021-11-03;LILLE;59000;Instagram;Oui;29.2;11
+C10756;ines.nguyen48@gmail.com;H;2006-03-11;2023-12-04;Strasbourg;67000;TikTok;Oui;2.2;1
+C11480;adam.laurent381@gmail.com;F;1986-09-04;2025-04-18;Paris;75011;Bouche-à-oreille;Non;;3
+C10224;yanis.nguyen860@orange.fr;F;2000-01-01;2024-09-07;;69003;TikTok;Oui;14.2;3
+C11602;lea.faure831@outlook.fr;H;1980-04-18;2024-05-17;Lyon;69003;TikTok;Oui;17.3;0
+C10673;sofia.robert630@yahoo.fr;F;2019-06-15;2025-03-20;Marseille;13008;Affiliation;1;27.5;4
+C11244;nathan.nguyen575@outlook.fr;H;1996-07-19;2021-12-25;Lille;59000;Bouche-à-oreille;Oui;31.4;8
+C10967;sofia.benali692@hotmail.fr;F;1986-09-23;2022-06-03;Paris;75011;Newsletter;Oui;55.8;3
+C11450;ines.moreau63@orange.fr;F;1991-11-21;2022-12-15;Bordeaux;33000;Instagram;Oui;12.7;4
+C11394;hugo.faure57@orange.fr;F;2001-08-12;2023-06-22;Paris;75011;Instagram;Oui;24.5;7
+C11150;adam.moreau461@free.fr;H;1992-01-17;2021-08-06;Lyon;69003;Bouche-à-oreille;Oui;24.9;4
+C11094;chloe.benali769@orange.fr;F;1998-01-27;2023-04-24;Grenoble;38000;TikTok;Non;;8
+C11359;ines.leroy662@gmail.com;F;2019-06-15;2025-02-06;Marseille;13008;Google Ads;yes;25.6;6
+C10995;sofia.lefebvre430@orange.fr;F;1990-09-27;2021-03-12;Rennes;35000;Affiliation;Oui;37.2;11
+C10581;louise.martin422@orange.fr;F;;2025-05-26;Paris;75011;Newsletter;Oui;45.0;8
+C11046;louise.robert659@gmail.com;H;;2024-10-25;Lyon;69003;TikTok;Non;;1
+C10078;sarah.laurent236@free.fr;F;1999-04-01;2022-03-30;Paris;75011;TikTok;no;;3
+C10548;lucas.thomas250@gmail.com;H;2010-09-26;2021-11-22;Rennes;35000;TikTok;Non;;6
+C19009;Sofia.moreau165@outlook.fr;F;2003-04-01;2025-09-01;Nantes;44000;TikTok;Non;;3
+C10749;chloe.robert437@free.fr;F;1996-04-14;2024-12-13;Rennes;35000;Affiliation;Non;;4
+C11994;emma.durand349@orange.fr;H;2008-08-22;2023-06-29;BORDEAUX;33000;TikTok;Non;;7
+C10827;julie.benali87@outlook.fr;F;2005-04-17;2024-03-13;Marseille;13008;TikTok;Non;;2
+C10126;theo.durand835@free.fr;F;1999-11-23;2025-10-14;Toulouse;31000;Instagram;Oui;25.0;4
+C11253;chloe.benali967@free.fr;F;1981-02-13;2024-08-12;Grenoble;38000;Google Ads;Oui;21.2;9
+C10758;sarah.faure97@yahoo.fr;F;1993-06-12;2023-03-07;Paris;75011;insta;Oui;20.4;0
+C11067;sofia.durand421@orange.fr;H;1979-01-25;2022-11-19;Lyon;69003;Bouche-à-oreille;Oui;16.6;5
+C11541;emma.martin477@outlook.fr;;1978-10-09;2023-11-30;Paris;75011;Affiliation;Non;;15
+C11597;lea.bernard345@gmail.com;H;2010-07-25;2021-06-26;Marseille;13008;TikTok;0;;20
+C10577;sarah.robert624@yahoo.fr;H;1996-01-28;2022-04-27;RENNES;35000;Bouche-à-oreille;Oui;26.8;9
+C11576;yanis.petit611@yahoo.fr;H;2000-11-12;2022-01-20;Nantes;44000;Affiliation;Oui;24.1;7
+C10622;sarah.leroy209@outlook.fr;;1980-11-12;2025-02-13;Bordeaux;33000;google ads;Oui;0.261;2
+C10768;jade.moreau766@yahoo.fr;F;1978-05-27;2023-04-12;LILLE;59000;;Oui;33.6;3
+C11399;nathan.petit579@hotmail.fr;H;1980-05-02;2024-08-25;Marseille;13008;Newsletter;Oui;63.1;17
+C11230;camille.mercier966@yahoo.fr;F;2004-02-04;2022-11-18;bordeaux ;33000;TikTok;Non;;5
+C10265;sarah.thomas980@yahoo.fr;;1980-11-16;2023-03-17;Paris;75011;Google Ads;Oui;39.6;19
+C19006;Thomas.dubois432@free.fr;F;1989-06-03;2025-09-01;BORDEAUX;33000;google ads;Oui;25.4;10
+C11031;thomas.mercier207@yahoo.fr;F;1997-04-04;2022-03-17;Paris;75011;Instagram;Oui;21.4;9
+C11938;yanis.faure162@orange.fr;F;1997-05-04;2023-11-13;;75011;google ads;Oui;39.7;9
+C10803;yanis.faure873@outlook.fr;F;2002-10-04;2023-06-06;Paris;75011;TikTok;Non;;8
+C10845;manon.simon625@yahoo.fr;;2006-01-08;2021-05-03;Paris;75011;Instagram;Oui;22.6;5
+C11518;lucas.moreau172@orange.fr;F;1988-03-14;2023-05-26;Lyon;69003;Affiliation;1;16.9;11
+C11733;jade.petit514@hotmail.fr;F;1994-03-25;2025-04-10;Paris;75011;Google Ads;Oui;26.3;5
+C11991;lucas.garcia947@orange.fr;F;2001-02-08;2021-11-21;PARIS;75011;Affiliation;Oui;24.9;7
+C10617;louise.durand970@gmail.com;F;1993-09-11;2022-11-23;Rennes;35000;TikTok;Non;;2
+C11760;manon.garcia202@yahoo.fr;F;1986-07-09;2022-11-26;Bordeaux;33000;Bouche-à-oreille;Oui;38.2;19
+C10260;louise.mercier605@yahoo.fr;F;1980-11-15;2021-09-08;;34000;Newsletter;Oui;41.6;4
+C10283;ines.petit993@hotmail.fr;F;1980-04-27;2025-04-11;Marseille;13008;Newsletter;Oui;34.4;5
+C10635;ines.faure948@hotmail.fr;F;1987-03-20;2021-04-01;Lyon;69003;Newsletter;Oui;38.8;5
+C11615;louis.nguyen578@yahoo.fr;F;1999-02-13;2025-03-10;Lyon;69003;Google Ads;Non;;3
+C11925;adam.durand298@hotmail.fr;F;1996-10-05;2025-06-26;Lille;59000;insta;Oui;20.7;6
+C10475;julie.moreau716@hotmail.fr;F;2010-03-02;2022-12-26;Paris;75011;TikTok;Non;;5
+C10456;sarah.leroy819@outlook.fr;H;1988-02-27;2023-01-13;Nice;06000;Affiliation;Oui;44.7;7
+C10321;nathan.martin826@yahoo.fr;H;1979-10-19;2021-02-26;Grenoble;38000;Google Ads;Oui;34.1;9
+C10435;jade.garcia282@hotmail.fr;F;2007-09-10;2022-09-03;BORDEAUX;33000;TikTok;Non;;8
+C11688;sarah.petit591@hotmail.fr;F;;2022-06-18;MARSEILLE;13008;Google Ads;Non;;8
+C11971;chloe.simon864@gmail.com;F;1998-12-17;2023-10-21;Strasbourg;67000;Affiliation;Non;;3
+C10300;amira.mercier93@free.fr;H;1980-08-28;2022-07-10;Strasbourg;67000;Google Ads;Oui;30.7;18
+C10437;adam.leroy261@free.fr;H;1999-07-07;2025-06-29;Lyon;69003;insta;Oui;26.2;11
+C11700;julie.robert741@gmail.com;H;1983-06-27;2023-03-23;Nice;06000;Instagram;Oui;22.0;6
+C11867;lucas.nguyen825@yahoo.fr;H;1983-03-13;2024-09-15;Nice;06000;Google Ads;1;12.8;4
+C10439;lucas.thomas945@orange.fr;;2000-11-25;2023-05-23;Paris;75011;TikTok;Non;;6
+C10326;louis.martin874@orange.fr;H;1981-07-15;2024-12-07;Paris;75011;Newsletter;Oui;49.9;11
+C10404;emma.thomas953@hotmail.fr;F;2007-03-16;2021-07-29;Paris;75011;google ads;Oui;28.6;12
+C11290;louis.lefebvre624@outlook.fr;F;1998-03-10;2021-05-11;Lille;59000;insta;Oui;15.5;0
+C10565;julie.durand262@free.fr;H;;2022-06-11;Toulouse;31000;Instagram;Non;;3
+C11627;theo.laurent814@free.fr;F;1989-01-01;2025-07-14;Paris;75011;Instagram;Oui;29.9;11
+C10293;theo.lefebvre331@free.fr;H;2000-08-25;2023-01-01;Paris;75011;google ads;Oui;23.1;4
+C10279;louise.moreau899@outlook.fr;H;1977-06-19;2022-05-24;Nantes;44000;Google Ads;Non;;7
+C10656;jade.martin118@outlook.fr;F;1991-06-03;2022-07-24;Grenoble;38000;Instagram;Oui;13.6;4
+C11788;sarah.thomas530@free.fr;H;2010-09-08;2024-01-15;Toulouse;31000;TikTok;Non;;5
+C10733;nathan.martin587@free.fr;H;2004-01-07;2023-07-15;Marseille;13008;TikTok;Oui;0.33;13
+C11736;julie.dubois7@gmail.com;F;1995-10-10;2022-03-03;MARSEILLE;13008;Affiliation;Oui;29.6;8
+C10554;emma.benali185@gmail.com;H;1985-04-27;2022-01-12;PARIS;75011;Newsletter;Oui;36.8;1
+C10095;nathan.lefebvre301@yahoo.fr;H;1998-05-02;2022-03-17;Rennes;35000;Affiliation;Non;;7
+C11931;thomas.benali898@hotmail.fr;F;1988-03-10;2022-03-21;Lille;59000;Bouche-à-oreille;Oui;21.1;9
+C11709;jade.dubois964@hotmail.fr;H;1977-03-18;2021-09-29;Paris;75011;Newsletter;1;32.8;5
+C11256;theo.moreau537@hotmail.fr;H;1985-04-03;2025-05-24;Bordeaux;33000;Bouche-à-oreille;Non;;4
+C10246;adam.garcia870@outlook.fr;F;1990-02-23;2024-04-10;Bordeaux;33000;Instagram;Oui;12.4;3
+C10946;hugo.nguyen512@hotmail.fr;H;1994-08-26;2022-12-17;Montpellier;34000;Google Ads;Non;;10
+C11192;ines.lefebvre415@hotmail.fr;H;1995-09-13;2025-06-20;Lyon;69003;Bouche-à-oreille;Non;;1
+C11527;adam.petit408@orange.fr;F;1991-03-21;2021-05-25;paris ;75011;Bouche-à-oreille;Oui;28.9;5
+C11357; THEO.BENALI820@ORANGE.FR;F;2004-08-27;2024-08-24;Paris;75011;Instagram;yes;24.6;10
+C11843;yanis.thomas182@gmail.com;F;1985-03-20;2022-03-26;paris ;75011;Newsletter;Oui;56.7;8
+C11759;adam.michel448@orange.fr;H;2006-05-16;2025-04-14;Nantes;44000;TikTok;Oui;13.8;11
+C10776;amira.durand668@free.fr;H;2008-12-12;2022-10-23;Paris;75011;TikTok;Non;;5
+C10427;theo.durand850@gmail.com;H;1986-06-21;2025-01-13;Lyon;69003;Newsletter;Oui;44.4;2
+C11566;yanis.simon978@hotmail.fr;F;2003-04-11;2023-11-02;Lyon;69003;TikTok;Non;;11
+C11187;louise.thomas530@hotmail.fr;F;1988-05-26;2024-11-21;lyon ;69003;Newsletter;1;36.5;4
+C10150;louis.leroy82@outlook.fr;H;1997-01-11;2024-06-10;Nantes;44000;Google Ads;Oui;18.3;6
+C10227;theo.moreau698@orange.fr;F;2002-10-24;2022-08-12;Strasbourg;67000;TikTok;Non;;17
+C10866;sarah.benali881@free.fr;H;2010-12-26;2024-02-05;PARIS;75011;TikTok;Oui;9.1;6
+C10968;emma.moreau477@outlook.fr;F;2002-05-27;2021-02-12;Montpellier;34000;TikTok;Oui;18.7;4
+C11710;yanis.benali240@hotmail.fr;F;1982-04-19;2023-09-23;Paris;75011;Google Ads;Non;;3
+C11119;julie.leroy891@yahoo.fr;F;1996-01-02;2022-07-16;Rennes;35000;Google Ads;no;;14
+C11246;hugo.nguyen49@free.fr;H;1986-10-12;2023-11-01;Lyon;69003;Bouche-à-oreille;Oui;22.9;3
+C11622;manon.durand6@hotmail.fr;F;2007-06-20;2022-03-11;Nice;06000;TikTok;Non;;2
+C10901;lucas.bernard855@free.fr;F;2007-09-15;2023-02-22;strasbourg ;67000;TikTok;Oui;30.8;11
+C10700;manon.simon640@gmail.com;H;2000-06-01;2025-10-15;Marseille;13008;Instagram;Oui;15.8;2
+C11498;nathan.robert621@orange.fr;H;1991-10-02;2024-08-25;Lyon;69003;Newsletter;1;47.1;8
+C11730;hugo.mercier393@outlook.fr;H;1984-03-02;2021-01-23;Lyon;69003;Newsletter;Non;;8
+C10602;adam.robert323@hotmail.fr;F;;2024-11-20;Marseille;13008;Instagram;Non;;3
+C11292; NATHAN.BERNARD884@HOTMAIL.FR;H;1983-02-15;2023-04-07;Paris;75011;Google Ads;1;23.9;3
+C11059;sofia.nguyen509@free.fr;F;2003-05-26;2022-04-06;Paris;75011;Instagram;Non;;1
+C10218;louis.dubois959@hotmail.fr;F;2002-07-02;2023-01-03;Montpellier;34000;Instagram;Oui;20.3;14
+C11097;theo.faure878@outlook.fr;F;1980-10-03;2021-03-16;Toulouse;31000;Newsletter;Non;;5
+C10818;emma.mercier217@outlook.fr;H;2010-09-12;2023-08-21;Strasbourg;67000;TikTok;Oui;14.0;11
+C10221;ines.robert14@hotmail.fr;;2010-12-24;2024-04-08;PARIS;75011;Instagram;Non;;6
+C10214;camille.benali8@hotmail.fr;F;1989-03-08;2024-02-03;Marseille;13008;Instagram;Oui;30.5;19
+C11900;ines.faure951@free.fr;F;1987-10-16;2021-01-05;Paris;75011;Newsletter;Oui;42.4;4
+C10908;theo.martin607@orange.fr;F;1978-03-09;2024-07-07;Rennes;35000;Newsletter;Oui;35.3;6
+C10395;lea.moreau82@hotmail.fr;F;1993-04-05;2021-02-13;Paris;75011;TikTok;1;15.3;9
+C11647;sarah.petit642@gmail.com;H;1986-06-07;2022-03-30;Toulouse;31000;Bouche-à-oreille;Oui;31.3;4
+C10368;lea.leroy981@gmail.com;H;1978-02-11;2023-03-24;Paris;75011;Google Ads;Oui;22.2;4
+C10925;theo.leroy867@orange.fr;F;1987-07-12;2022-11-01;Rennes;35000;Newsletter;Oui;26.5;5
+C10013;adam.garcia533@gmail.com;F;2010-11-26;2021-12-25;nice ;06000;Google Ads;1;32.8;5
+C11888;thomas.mercier925@orange.fr;H;2009-06-12;2024-05-18;NICE;06000;TikTok;Non;;7
+C11368;nathan.lefebvre394@free.fr;H;2001-12-07;2023-10-09;Paris;75011;TikTok;Non;;8
+C11223;amira.thomas325@orange.fr;F;1990-12-06;2022-10-14;Toulouse;31000;Google Ads;1;16.1;1
+C11750;ines.lefebvre189@free.fr;H;2010-04-07;2021-08-25;Nice;06000;Tiktok;Non;;21
+C11721;camille.laurent770@outlook.fr;F;1978-11-12;2021-11-23;Rennes;35000;google ads;yes;14.1;4
+C10235;yanis.martin222@free.fr;F;2004-10-27;2023-12-28;Lyon;69003;TikTok;Oui;0.306;13
+C10696;thomas.leroy582@hotmail.fr;F;1996-08-14;2025-09-19;Marseille;13008;Instagram;Oui;23.5;11
+C11445;chloe.petit382@free.fr;F;1984-10-08;2023-05-06;Paris;75011;Bouche-à-oreille;Oui;26.6;3
+C11085;lea.dubois811@free.fr;H;;2024-10-25;paris ;75011;Affiliation;0;;26
+C11918;julie.durand79@yahoo.fr;F;1994-05-08;2024-07-24;Nantes;44000;Google Ads;Non;;4
+C11633;julie.simon610@gmail.com;F;2002-08-15;2023-05-11;Paris;75011;insta;Non;;12
+C11819;ines.mercier675@hotmail.fr;F;1971-09-05;2025-02-22;Toulouse;31000;Newsletter;Oui;39.0;4
+C11322;louis.michel225@hotmail.fr;H;1995-01-21;2023-07-04;Paris;75011;Affiliation;Oui;0.424;14
+C10064;thomas.petit369@outlook.fr;F;1999-05-22;2021-11-05;Montpellier;34000;Google Ads;Non;;4
+C10735;yanis.petit936@yahoo.fr;F;1991-04-22;2022-06-15;Strasbourg;67000;Google Ads;Non;;10
+C11024;nathan.martin288@orange.fr;F;2009-04-13;2021-05-04;Lyon;69003;Instagram;0;;9
+C10965;theo.robert323@outlook.fr;F;1980-11-11;2025-02-12;Paris;75011;Google Ads;Oui;16.3;2
+C10608;adam.leroy605@free.fr;F;1990-04-19;2022-06-02;Nantes;44000;google ads;Oui;0.182;1
+C10014;louise.dubois637@free.fr;F;2003-07-12;2022-07-03;Bordeaux;33000;TikTok;Non;;11
+C10840;thomas.lefebvre339@free.fr;F;1982-05-01;2021-01-04;Paris;75011;Google Ads;Oui;15.0;10
+C10436;sofia.martin562@orange.fr;H;2006-01-14;2024-07-20;Paris;75011;Google Ads;Oui;18.2;4
+C10018;lucas.faure878@outlook.fr;;2000-09-09;2023-07-11;Rennes;35000;Tiktok;Oui;6.6;7
+C10765; HUGO.MOREAU457@YAHOO.FR;H;2007-11-17;2021-05-10;rennes ;35000;TikTok;Non;;7
+C11514;amira.nguyen116@outlook.fr;F;1997-02-18;2025-04-26;Lyon;69003;Google Ads;Oui;22.0;8
+C11783;jade.dubois363@orange.fr;F;1979-10-13;2025-09-28;Strasbourg;67000;Newsletter;Oui;0.398;6
+C11804;yanis.robert424@hotmail.fr;F;2005-02-12;2023-06-26;Nice;06000;Google Ads;Oui;27.3;5
+C10349;julie.michel935@free.fr;H;1993-10-07;2024-01-31;Grenoble;38000;Newsletter;Oui;50.0;14
+C10208; SOFIA.NGUYEN651@GMAIL.COM;F;1980-08-14;2021-05-24;Paris;75011;Newsletter;Oui;35.8;3
+C11115;adam.laurent527@hotmail.fr;F;1999-09-06;2022-02-24;Paris;75011;Google Ads;0;;12
+C11332; INES.PETIT37@HOTMAIL.FR;F;1984-06-16;2024-01-10;Lyon;69003;Google Ads;Oui;23.6;2
+C10342;sofia.bernard81@hotmail.fr;F;1980-04-11;2022-11-17;Paris;75011;Newsletter;Oui;37.2;5
+C11405;emma.michel397@yahoo.fr;F;1995-04-07;2025-04-29;Paris;75011;Google Ads;Non;;13
+C10345;adam.garcia360@hotmail.fr;H;1990-04-12;2022-07-20;Grenoble;38000;Google Ads;Oui;30.4;2
+C11496;sarah.petit993@orange.fr;H;1977-04-10;2023-04-08;Nice;06000;Newsletter;Oui;50.0;3
+C11840;louis.martin444@free.fr;F;2005-02-05;2023-11-09;Paris;75011;Google Ads;Oui;21.5;5
+C11879;yanis.mercier36@orange.fr;H;1997-05-05;2022-04-22;Lyon;69003;Google Ads;yes;21.3;3
+C10552;jade.moreau616@gmail.com;F;1978-03-27;2025-02-22;GRENOBLE;38000;Bouche-à-oreille;Non;;8
+C10599;emma.mercier410@outlook.fr;H;1996-10-28;2024-12-31;Marseille;13008;Bouche-à-oreille;Non;;3
+C11718;louise.martin297@orange.fr;F;1997-01-05;2022-01-29;Nantes;44000;Affiliation;Oui;16.8;9
+C10033;lucas.laurent330@free.fr;H;1994-06-03;2025-05-10;Lille;59000;Affiliation;Oui;31.0;12
+C10373;manon.simon544@orange.fr;F;2010-02-16;2021-07-13;Toulouse;31000;TikTok;Oui;22.5;6
+C10658;camille.nguyen664@outlook.fr;F;1984-08-06;2025-02-09;Lyon;69003;Newsletter;Oui;41.4;4
+C11695;hugo.petit981@yahoo.fr;F;2000-07-14;2025-05-11;Paris;75011;Instagram;Oui;28.4;3
+C10173;ines.thomas984@outlook.fr;F;1976-10-24;2025-02-24;Lyon;69003;Newsletter;Oui;47.9;16
+C11087;amira.thomas168@gmail.com;F;1999-03-17;2025-08-03;Paris;75011;Google Ads;Non;;17
+C11891;lucas.thomas30@orange.fr;;1988-11-28;2022-09-10;Nantes;44000;Google Ads;0;;6
+C10409;camille.garcia919@gmail.com;H;2003-04-06;2021-02-08;Lyon;69003;Affiliation;Non;;5
+C11051;ines.garcia449@outlook.fr;F;1984-05-23;2024-07-31;Toulouse;31000;Bouche-à-oreille;Oui;0.428;16
+C11947;emma.thomas527@free.fr;H;1994-08-12;2023-09-05;Paris;75011;Affiliation;Non;;9
+C10201;amira.durand875@gmail.com;H;1998-12-27;2025-03-01;bordeaux ;33000;Instagram;Oui;23.7;5
+C11317;sofia.mercier399@outlook.fr;H;1991-08-05;2021-04-03;Paris;75011;Google Ads;Oui;17.1;5
+C10861;adam.simon157@yahoo.fr;F;1975-04-12;2021-07-13;Marseille;13008;Newsletter;Oui;58.7;11
+C11608;louise.dubois451@orange.fr;F;;2022-04-27;MONTPELLIER;34000;Instagram;Oui;7.8;11
+C11908;manon.lefebvre725@free.fr;;1990-11-18;2022-04-08;Rennes;35000;Instagram;0;;2
+C11535;nathan.martin245@hotmail.fr;F;2000-07-28;2025-10-27;Grenoble;38000;TikTok;Non;;4
+C11166;thomas.leroy26@hotmail.fr;F;1977-01-10;2021-10-21;grenoble ;38000;Newsletter;Oui;0.467;3
+C11882;louis.dubois282@outlook.fr;F;2004-08-15;2025-04-28;Rennes;35000;Affiliation;Non;;8
+C11923;thomas.martin168@free.fr;H;;2021-04-26;Nantes;44000;;Oui;16.4;4
+C11362;yanis.garcia947@outlook.fr;H;1979-01-15;2021-09-23;paris ;75011;Newsletter;Oui;49.1;6
+C10560;louis.garcia454@gmail.com;;1985-01-24;2024-06-27;Strasbourg;67000;Newsletter;1;56.3;11
+C10490;sarah.laurent271@outlook.fr;F;1997-08-02;2023-10-28;Nice;06000;Affiliation;0;;4
+C11920;chloe.robert179@orange.fr;H;1993-05-10;2021-01-05;Toulouse;31000;Bouche-à-oreille;0;;9
+C10213; LOUISE.GARCIA907@YAHOO.FR;H;2003-02-06;2022-11-02;Paris;75011;Google Ads;Non;;7
+C10134;louise.moreau881@free.fr;F;1987-01-09;2025-01-09;Rennes;35000;Instagram;Non;;4
+C10061;chloe.nguyen329@yahoo.fr;F;;2025-01-28;Nantes;44000;Instagram;Oui;23.9;9
+C10691;adam.simon846@orange.fr;H;1983-09-13;2023-11-07;PARIS;75011;Google Ads;Non;;6
+C10027;yanis.benali93@yahoo.fr;F;1995-11-06;2021-03-03;Marseille;13008;Instagram;Oui;18.9;8
+C10101;lea.martin834@yahoo.fr;H;1977-08-04;2023-06-16;;33000;Bouche-à-oreille;Oui;30.2;6
+C11556;nathan.dubois922@hotmail.fr;F;2003-02-25;2022-06-22;Bordeaux;33000;insta;1;30.5;14
+C11613;ines.bernard120@free.fr;F;1983-09-25;2021-07-06;Lille;59000;Affiliation;Oui;8.4;3
+C10975;ines.martin535@hotmail.fr;H;1991-06-08;2025-05-27;Lille;59000;TikTok;Oui;12.2;4
+C19014;Hugo.lefebvre588@free.fr;H;1970-04-03;2025-09-01;Paris;75011;Newsletter;yes;73.0;10
+C10777;sofia.nguyen200@free.fr;F;1980-08-01;2021-04-22;Lille;59000;Affiliation;1;28.8;1
+C10789;yanis.dubois112@gmail.com;H;1990-02-28;2024-03-24;MARSEILLE;13008;Google Ads;Non;;6
+C10521;lucas.durand639@outlook.fr;F;1992-06-06;2022-06-10;;67000;Bouche-à-oreille;Oui;28.8;16
+C10364;adam.leroy738@orange.fr;F;1992-08-07;2023-02-23;Marseille;13008;Google Ads;Oui;52.6;28
+C10310;hugo.garcia23@hotmail.fr;F;2010-12-28;2023-09-05;Lyon;69003;TikTok;Non;;3
+C10796;sarah.mercier756@orange.fr;F;1987-11-22;2025-03-18;Nantes;44000;Google Ads;0;;6
+C10829;lucas.moreau259@hotmail.fr;H;1987-10-04;2025-08-21;paris ;75011;Google Ads;Oui;17.2;11
+C11629;sarah.benali393@yahoo.fr;H;1985-05-23;2021-05-01;Marseille;13008;Affiliation;Non;;4
+C11277;emma.durand806@yahoo.fr;H;1996-03-04;2022-10-10;Marseille;13008;Affiliation;Oui;37.4;10
+C10545;ines.mercier554@hotmail.fr;F;2003-02-07;2023-02-19;Bordeaux;33000;Instagram;Non;;4
+C10940;julie.simon77@orange.fr;F;1995-04-02;2023-07-15;Marseille;13008;Google Ads;Non;;29
+C11506;chloe.martin898@gmail.com;F;1900-01-01;2022-09-09;Montpellier;34000;Google Ads;Oui;28.0;2
+C10442;louise.bernard464@outlook.fr;F;2007-06-19;2025-01-07;Paris;75011;Instagram;yes;33.9;10
+C10648;camille.simon287@gmail.com;H;2002-08-20;2023-02-06;;44000;TikTok;Non;;10
+C11004;emma.petit341@gmail.com;F;2002-03-07;2025-09-12;Paris;75011;Instagram;Non;;7
+C10477;sofia.simon2@free.fr;H;2009-12-04;2023-11-18;Paris;75011;Instagram;Oui;21.2;7
+C11047;thomas.benali235@yahoo.fr;F;2005-05-22;2022-06-13;Nantes;44000;Bouche-à-oreille;Oui;32.8;4
+C10063;louis.thomas8@gmail.com;H;1994-08-13;2023-08-16;Paris;75011;Bouche-à-oreille;Oui;26.6;4
+C11173;ines.thomas222@free.fr;H;2002-05-22;2024-12-30;Rennes;35000;Affiliation;yes;20.8;6
+C10484;ines.moreau981@free.fr;F;2010-02-15;2023-05-02;Paris;75011;Affiliation;Oui;21.0;4
+C11752;chloe.laurent634@orange.fr;H;1999-04-05;2021-11-05;Lyon;69003;Instagram;Oui;15.7;9
+C11027;lucas.durand394@outlook.fr;H;1987-07-16;2021-10-27;Marseille;13008;Bouche-à-oreille;Oui;19.0;2
+C11811;louis.laurent734@yahoo.fr;F;2008-10-19;2025-06-19;MARSEILLE;13008;insta;Oui;26.2;7
+C11282;theo.petit937@hotmail.fr;H;;2024-02-19;toulouse ;31000;insta;Oui;24.8;1
+C10053;emma.faure418@gmail.com;F;2010-08-23;2023-09-30;Lyon;69003;TikTok;Non;;2
+C10243;lucas.dubois775@gmail.com;H;1992-11-27;2022-06-06;Toulouse;31000;Affiliation;Oui;0.318;7
+C11198;theo.thomas378@free.fr;F;1985-06-10;2024-12-23;Marseille;13008;Newsletter;Non;;8
+C10036;julie.benali531@hotmail.fr;F;2000-10-24;2022-12-19;Paris;75011;Instagram;Non;;7
+C11203;ines.bernard333@gmail.com;H;1980-12-19;2022-01-24;Montpellier;34000;Newsletter;1;38.3;0
+C11704;hugo.lefebvre588@free.fr;H;1970-04-03;2022-04-07;Paris;75011;Newsletter;yes;73.0;10
+C10739;julie.bernard533@orange.fr;H;1981-03-18;2024-06-06;Nantes;44000;Google Ads;Oui;27.4;8
+C10121;lucas.benali511@hotmail.fr;H;1983-09-19;2023-10-09;Toulouse;31000;Google Ads;Non;;1
+C11961;ines.simon660@yahoo.fr;F;2006-02-15;2021-06-30;lille ;59000;TikTok;Non;;2
+C11300;sofia.simon893@outlook.fr;H;2005-07-18;2021-01-01;Bordeaux;33000;TikTok;Non;;3
+C11020;chloe.garcia660@hotmail.fr;H;1990-10-08;2022-03-31;Lyon;69003;Google Ads;Oui;20.1;5
+C10045;amira.benali459@free.fr;H;1992-05-22;2021-08-08;Paris;75011;Bouche-à-oreille;Oui;32.7;12
+C11325;sarah.moreau445@gmail.com;F;;2022-08-22;Paris;75011;TikTok;Oui;20.5;12
+C10837;sofia.leroy504@yahoo.fr;F;2002-02-09;2025-06-20;MARSEILLE;13008;Instagram;Oui;33.5;15
+C10077;hugo.laurent791@orange.fr;F;2003-04-01;2024-11-17;Paris;75011;TikTok;Non;;1
+C11745;hugo.petit316@hotmail.fr;F;1996-08-15;2022-05-08;Nantes;44000;Instagram;Oui;22.8;14
+C10369;amira.michel394@outlook.fr;F;1994-09-17;2023-07-24;Toulouse;31000;Affiliation;Non;;4
+C10907;emma.durand23@orange.fr;H;1996-11-04;2021-06-15;Lyon;69003;TikTok;0;;18
+C11237;yanis.laurent37@outlook.fr;H;1996-01-08;2024-07-11;Lille;59000;Instagram;yes;0.24;7
+C10268;sofia.bernard261@hotmail.fr;H;1983-11-25;2025-04-10;Paris;75011;Google Ads;Oui;13.1;6
+C11336;theo.robert373@yahoo.fr;H;1968-10-21;2021-11-27;Nice;06000;Newsletter;Oui;43.2;6
+C10729;thomas.thomas459@orange.fr;H;1997-09-03;2022-09-01;Strasbourg;67000;Google Ads;Oui;34.4;11
+C10445;camille.nguyen755@hotmail.fr;F;2004-07-11;2025-04-29;Rennes;35000;Instagram;yes;37.0;9
+C10504;jade.nguyen67@outlook.fr;F;;2022-11-07;Paris;75011;Google Ads;Non;;5
+C11520;jade.moreau66@free.fr;H;1985-09-09;2023-05-26;Rennes;35000;Bouche-à-oreille;Oui;31.3;6
+C11058;manon.moreau102@outlook.fr;F;1992-03-23;2023-04-15;nantes ;44000;google ads;Non;;12
+C11034;louise.petit756@yahoo.fr;H;1979-05-27;2022-04-13;PARIS;75011;Newsletter;Non;;2
+C11713;thomas.simon45@yahoo.fr;F;2001-07-18;2021-12-17;Marseille;13008;TikTok;Non;;6
+C11185;louise.durand342@hotmail.fr;F;1999-02-07;2025-02-18;Nantes;44000;Affiliation;Non;;7
+C10286;theo.laurent639@orange.fr;H;2004-07-26;2022-09-02;Nantes;44000;Google Ads;Oui;42.6;12
+C10296;hugo.lefebvre894@free.fr;H;1990-05-04;2025-01-18;Nice;06000;Google Ads;Oui;22.1;7
+C11641;lea.laurent325@hotmail.fr;F;;2025-01-10;Lyon;69003;TikTok;0;;9
+C11849;lea.nguyen480@outlook.fr;F;1987-05-03;2024-11-26;Lyon;69003;Newsletter;Oui;45.2;11
+C10626;louise.petit285@outlook.fr;F;2006-10-14;2022-11-23;strasbourg ;67000;Instagram;Non;;5
+C10278;louis.mercier268@yahoo.fr;H;2005-12-01;2021-10-04;Paris;75011;TikTok;0;;6
+C11948; SOFIA.GARCIA21@HOTMAIL.FR;F;1988-01-23;2022-01-08;Nantes;44000;Google Ads;Oui;7.7;3
+C11628;emma.nguyen295@free.fr;F;1996-07-02;2021-11-02;Bordeaux;33000;;Oui;29.6;3
+C10485; YANIS.BERNARD309@HOTMAIL.FR;F;1982-09-19;2021-07-20;Paris;75011;Bouche-à-oreille;Oui;31.2;1
+C11521;manon.bernard395@free.fr;H;;2022-04-15;Nantes;44000;Google Ads;Oui;102.4;14
+C10183;lucas.petit542@yahoo.fr;F;1998-04-09;2025-01-30;Marseille;13008;Tiktok;Oui;9.4;9
+C10971;theo.laurent606@orange.fr;H;1991-10-05;2022-12-22;Strasbourg;67000;Affiliation;Non;;2
+C11852;louis.michel207@free.fr;F;1997-05-06;2023-12-16;toulouse ;31000;insta;Oui;17.7;5
+C11999;nathan.leroy240@free.fr;H;1977-04-09;2022-08-06;paris ;75011;Newsletter;yes;0.418;3
+C10685;lea.moreau773@hotmail.fr;H;2010-06-04;2024-05-25;TOULOUSE;31000;Instagram;Non;;2
+C11769;thomas.martin139@free.fr;F;1994-10-27;2021-09-26;Strasbourg;67000;insta;Oui;31.4;22
+C10767;ines.michel292@hotmail.fr;F;1986-07-08;2024-07-02;Nice;06000;Newsletter;Oui;56.7;8
+C10037;louis.martin213@outlook.fr;H;1991-10-24;2022-07-23;Paris;75011;Bouche-à-oreille;Oui;17.3;6
+C11181;yanis.michel406@orange.fr;H;;2021-09-29;Marseille;13008;Bouche-à-oreille;Oui;23.3;4
+C10003;nathan.leroy419@free.fr;F;2019-06-15;2022-12-28;Lille;59000;Bouche-à-oreille;Non;;11
+C10755;emma.leroy772@free.fr;F;1976-11-20;2021-12-10;PARIS;75011;Google Ads;Oui;23.0;3
+C10509;lea.laurent195@gmail.com;F;2000-01-05;2023-01-09;PARIS;75011;Google Ads;Oui;23.3;6
+C10498;ines.leroy554@free.fr;F;1994-12-09;2025-02-15;Paris;75011;Google Ads;Non;;7
+C10309;camille.benali807@outlook.fr;F;2004-08-01;2023-06-21;Lille;59000;Affiliation;Non;;13
+C11314;louise.robert882@orange.fr;F;1995-04-27;2021-07-29;Paris;75011;Instagram;Oui;25.5;7
+C11585;sofia.petit130@gmail.com;F;1994-02-06;2023-09-05;Marseille;13008;Instagram;Oui;19.5;9
+C11439;camille.dubois527@orange.fr;H;2005-11-05;2021-11-23;Nice;06000;TikTok;Oui;10.8;1
+C11446;hugo.mercier268@orange.fr;F;2000-02-09;2023-03-11;Lyon;69003;insta;Non;;3
+C10142;nathan.martin700@outlook.fr;H;1995-09-15;2021-02-27;Paris;75011;Google Ads;Oui;24.2;2
+C11248;theo.dubois301@orange.fr;F;1983-08-28;2024-10-03;Lyon;69003;Bouche-à-oreille;no;;10
+C10865;sarah.thomas162@hotmail.fr;F;;2021-12-16;Nantes;44000;Bouche-à-oreille;Oui;29.8;8
+C10184;sofia.martin810@outlook.fr;H;1987-05-23;2022-04-14;Toulouse;31000;Newsletter;Oui;40.6;5
+C11868;yanis.leroy63@free.fr;F;2002-07-02;2021-09-21;Nantes;44000;TikTok;Non;;7
+C10230;sarah.laurent298@orange.fr;F;;2024-07-06;PARIS;75011;Newsletter;Oui;42.7;3
+C11011;lea.durand805@hotmail.fr;F;1998-08-27;2021-03-20;Lyon;69003;Affiliation;Oui;28.0;4
+C10913;louis.lefebvre85@outlook.fr;F;;2022-02-05;Paris;75011;Affiliation;Oui;33.9;17
+C11697;theo.petit8@orange.fr;F;1997-03-05;2023-02-28;Paris;75011;TikTok;Oui;3.2;3
+C10849;sofia.faure28@gmail.com;F;1995-04-11;2025-09-21;bordeaux ;33000;Google Ads;1;33.0;6
+C10512;louis.petit548@hotmail.fr;F;2002-01-24;2024-01-11;Marseille;13008;Google Ads;Oui;23.5;3
+C11937;thomas.benali21@outlook.fr;F;2008-03-14;2021-05-24;Toulouse;31000;TikTok;Non;;5
+C10732;hugo.bernard158@yahoo.fr;F;;2023-04-28;Marseille;13008;Google Ads;Oui;31.7;1
+C11636;nathan.garcia273@free.fr;F;1988-05-18;2023-05-23;Paris;75011;Newsletter;yes;33.6;5
+C10997;yanis.bernard2@gmail.com;H;1988-11-16;2021-10-23;Paris;75011;Affiliation;Oui;32.2;4
+C11917;sarah.durand228@yahoo.fr;F;2001-04-05;2021-11-30;Strasbourg;67000;Affiliation;Non;;1
+C11772;theo.lefebvre122@gmail.com;F;1994-11-07;2024-06-25;Lyon;69003;Affiliation;Non;;4
+C10888;sofia.nguyen410@outlook.fr;F;1986-09-28;2023-06-07;Marseille;13008;Newsletter;Oui;60.0;15
+C10118;theo.laurent150@hotmail.fr;H;1997-04-14;2024-06-09;marseille ;13008;Google Ads;Oui;23.0;6
+C11878;lea.dubois81@hotmail.fr;;1999-03-26;2021-03-07;Lille;59000;Instagram;Oui;25.6;8
+C11026; THEO.MERCIER256@HOTMAIL.FR;F;1978-09-18;2025-08-29;Marseille;13008;Google Ads;Oui;31.6;5
+C10114;ines.thomas471@yahoo.fr;F;1984-10-20;2023-02-24;Lyon;69003;insta;Oui;12.9;3
+C10546;nathan.dubois437@free.fr;F;1992-05-19;2022-05-28;Marseille;13008;Google Ads;Non;;8
+C11711;julie.martin588@hotmail.fr;H;1997-01-10;2023-10-13;PARIS;75011;Affiliation;Non;;7
+C11790;adam.lefebvre263@outlook.fr;F;1988-04-22;2023-06-01;Paris;75011;Newsletter;Oui;49.1;4
+C10166;lucas.thomas532@yahoo.fr;F;1981-03-13;2022-01-27;LYON;69003;Bouche-à-oreille;Non;;17
+C11977;camille.thomas643@orange.fr;F;1971-12-27;2022-01-03;Lyon;69003;Newsletter;Oui;0.485;21
+C10185;julie.garcia268@orange.fr;F;1998-06-18;2023-04-16;Bordeaux;33000;TikTok;Non;;4
+C11702;theo.simon117@hotmail.fr;H;2005-03-28;2023-08-30;Rennes;35000;Instagram;Oui;25.9;10
+C11397;chloe.martin50@gmail.com;F;;2024-03-06;Bordeaux;33000;Tiktok;Non;;14
+C10275;nathan.bernard54@outlook.fr;H;;2021-08-02;Lyon;69003;Bouche-à-oreille;Non;;17
+C11002;emma.lefebvre66@outlook.fr;H;2006-03-18;2022-09-14;Nantes;44000;Instagram;Oui;25.4;7
+C10705;nathan.leroy175@outlook.fr;F;1991-06-24;2022-08-30;Paris;75011;Instagram;Non;;3
+C11025;julie.petit457@gmail.com;F;1983-02-15;2024-05-28;Lyon;69003;Newsletter;Oui;0.446;14
+C11591;theo.martin759@outlook.fr;F;1981-08-02;2021-11-01;nantes ;44000;Newsletter;1;0.447;8
+C11912;manon.lefebvre154@free.fr;H;1977-05-26;2022-02-10;Paris;75011;Google Ads;Non;;9
+C11565;yanis.thomas413@gmail.com;F;1981-10-02;2025-03-27;LILLE;59000;Google Ads;Non;;10
+C11525;chloe.lefebvre167@outlook.fr;H;1997-11-22;2022-04-01;Lyon;69003;google ads;Oui;33.6;4
+C11743;jade.faure150@gmail.com;H;1976-02-04;2023-02-13;TOULOUSE;31000;Google Ads;Non;;6
+C10384;nathan.benali1@gmail.com;F;1995-07-25;2022-04-28;lyon ;69003;Google Ads;Non;;8
+C11430;camille.petit687@yahoo.fr;F;1997-10-01;2022-05-31;Toulouse;31000;Affiliation;Non;;7
+C10562;lucas.leroy522@outlook.fr;F;1980-11-16;2024-10-24;Paris;75011;Newsletter;Oui;39.1;5
+C10863;louis.thomas797@outlook.fr;F;1984-07-19;2023-01-01;LYON;69003;Bouche-à-oreille;no;;9
+C11045;camille.durand848@free.fr;F;1980-06-28;2022-08-04;LILLE;59000;Newsletter;Oui;44.8;4
+C11830;sarah.dubois844@gmail.com;H;2008-10-08;2021-09-18;Lyon;69003;Affiliation;Oui;30.8;13
+C10177;yanis.nguyen427@gmail.com;F;1988-07-09;2021-05-15;Bordeaux;33000;Google Ads;Oui;21.3;4
+C11360;jade.benali107@gmail.com;F;1987-08-12;2023-05-09;Grenoble;38000;Instagram;Oui;24.0;8
+C10380;amira.garcia837@free.fr;H;1987-08-13;2021-11-10;Rennes;35000;Instagram;Oui;14.7;2
+C11570;manon.nguyen74@free.fr;H;1989-05-15;2021-08-13;MARSEILLE;13008;Google Ads;Oui;22.4;15
+C11196;sofia.benali244@outlook.fr;H;1985-03-22;2022-02-04;Bordeaux;33000;Google Ads;Oui;22.4;1
+C11017;lucas.laurent756@free.fr;F;1985-12-15;2022-09-06;RENNES;35000;Newsletter;Oui;41.1;7
+C10520;yanis.dubois38@orange.fr;F;1987-01-17;2024-01-25;Lyon;69003;Google Ads;Oui;42.9;14
+C10831;hugo.benali181@hotmail.fr;F;;2024-02-21;Paris;75011;Bouche-à-oreille;Oui;23.9;12
+C10508;camille.laurent35@outlook.fr;F;1993-04-01;2024-02-12;Paris;75011;Instagram;1;10.9;6
+C11177;camille.robert842@outlook.fr;H;2010-06-28;2023-03-15;Paris;75011;TikTok;0;;7
+C11643;louis.robert744@free.fr;;1985-09-16;2024-06-15;Paris;75011;google ads;Non;;7
+C10414;thomas.dubois983@yahoo.fr;H;1999-11-26;2024-07-18;Paris;75011;Google Ads;Non;;8
+C11634;chloe.moreau580@orange.fr;F;1991-03-27;2024-01-05;Marseille;13008;Google Ads;Non;;5
+C10623;thomas.robert239@orange.fr;H;1985-03-05;2025-05-06;Marseille;13008;Google Ads;Oui;10.4;2
+C10873;julie.dubois129@hotmail.fr;H;2002-07-05;2022-12-28;NICE;06000;;Oui;25.1;1
+C11606;louis.simon560@free.fr;F;1990-05-18;2022-07-08;Toulouse;31000;Affiliation;Oui;29.1;10
+C10859;hugo.durand265@outlook.fr;F;2000-05-09;2023-01-01;Paris;75011;TikTok;Non;;5
+C11972;nathan.laurent883@gmail.com;H;1996-06-11;2022-02-17;Nantes;44000;Affiliation;Oui;15.5;3
+C10642;sofia.petit230@orange.fr;H;;2025-10-21;Lyon;69003;TikTok;Non;;9
+C11341;louise.robert252@yahoo.fr;F;1987-03-01;2021-07-11;Paris;75011;Affiliation;Oui;24.8;1
+C11984;louise.durand724@hotmail.fr;F;1990-09-24;2025-07-23;Rennes;35000;Bouche-à-oreille;Oui;25.2;3
+C10259;thomas.dubois662@gmail.com;H;2009-02-20;2024-04-03;Paris;75011;TikTok;Non;;7
+C10835;emma.mercier269@hotmail.fr;H;1997-12-27;2023-08-29;Toulouse;31000;Instagram;Oui;20.8;7
+C10663;amira.moreau179@gmail.com;F;1998-06-01;2021-05-03;Nice;06000;Instagram;yes;24.2;6
+C11499;ines.garcia175@hotmail.fr;H;2010-08-24;2023-09-29;Lyon;69003;;Oui;4.2;5
+C10338;ines.garcia905@yahoo.fr;F;2002-04-20;2024-07-14;Paris;75011;Instagram;Oui;0.272;6
+C11563;thomas.bernard577@free.fr;;1991-11-13;2022-10-05;PARIS;75011;Google Ads;Oui;34.5;11
+C11529;lea.faure172@gmail.com;F;1991-10-07;2023-05-06;Paris;75011;Google Ads;Oui;31.8;3
+C10399;chloe.robert843@outlook.fr;F;1995-10-23;2024-12-28;Marseille;13008;Affiliation;Non;;4
+C11448;sarah.faure48@outlook.fr;H;1999-07-19;2023-09-20;Grenoble;38000;Bouche-à-oreille;Oui;0.214;2
+C10606;hugo.robert341@orange.fr;F;1981-07-01;2021-03-25;Bordeaux;33000;Bouche-à-oreille;Oui;31.2;9
+C11965;manon.martin636@gmail.com;F;1994-07-25;2021-01-06;Nantes;44000;Google Ads;Non;;18
+C11685;louise.simon993@gmail.com;F;;2023-11-20;Bordeaux;33000;Instagram;Oui;19.2;5
+C10481;louise.michel998@hotmail.fr;F;1998-08-27;2022-04-26;Nice;06000;Bouche-à-oreille;Non;;1
+C11447;louis.benali723@gmail.com;H;2010-01-07;2021-02-01;NANTES;44000;TikTok;Non;;1
+C11144;sarah.moreau189@gmail.com;F;1983-04-10;2021-01-04;nice ;06000;Google Ads;Oui;39.5;12
+C10918;julie.mercier869@hotmail.fr;F;1997-02-13;2024-08-09;Paris;75011;Instagram;Non;;4
+C11675;thomas.mercier95@gmail.com;F;2001-01-12;2024-03-24;paris ;75011;TikTok;0;;19
+C11706;chloe.michel458@hotmail.fr;F;2001-03-03;2022-03-05;MONTPELLIER;34000;Instagram;Non;;3
+C11018;amira.lefebvre24@outlook.fr;H;2003-01-11;2022-10-20;Toulouse;31000;insta;Non;;15
+C10876;theo.moreau316@free.fr;H;1985-10-20;2022-10-19;Paris;75011;Bouche-à-oreille;Oui;20.6;7
+C11739;amira.moreau561@free.fr;F;1999-01-02;2021-04-08;Strasbourg;67000;Instagram;Non;;15
+C10660;nathan.benali565@free.fr;F;1993-10-17;2023-07-15;Paris;75011;Bouche-à-oreille;1;22.0;5
+C11022;nathan.thomas429@free.fr;F;1976-02-01;2023-04-20;Nice;06000;Newsletter;Oui;51.2;11
+C10790;emma.leroy747@free.fr;H;2004-02-25;2023-05-24;Lyon;69003;Instagram;Oui;21.2;12
+C10257;manon.bernard147@outlook.fr;F;;2025-09-10;Rennes;35000;Instagram;0;;15
+C10969;amira.petit316@free.fr;F;1998-08-10;2023-12-17;Grenoble;38000;TikTok;Non;;4
+C10953;emma.simon994@free.fr;F;2000-10-12;2023-11-14;Rennes;35000;TikTok;Non;;4
+C11668;thomas.leroy70@orange.fr;F;1986-07-25;2025-08-02;Grenoble;38000;Instagram;Oui;10.8;4
+C11274;amira.garcia349@outlook.fr;F;1998-10-17;2023-10-17;Nice;06000;Affiliation;Oui;24.7;11
+C11689;adam.robert428@hotmail.fr;F;1991-06-13;2024-12-15;Lille;59000;Instagram;Oui;19.9;9
+C11899;thomas.dubois795@hotmail.fr;H;;2023-02-25;Marseille;13008;Affiliation;Oui;29.7;9

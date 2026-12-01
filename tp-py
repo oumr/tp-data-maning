@@ -1,0 +1,22 @@
+import pandas as pd
+import numpy as np
+ 
+clients = pd.read_csv("clients_enseigne_A.csv", sep=";",
+                      dtype={"code_postal": str})
+commandes = pd.read_csv("commandes_enseigne_A.csv", sep=";")
+print(clients.shape, commandes.shape)
+print(clients.head())
+print(clients.info())
+commandes.info()
+print(clients.isna().sum()) 
+print(commandes.isna().sum())
+commandes.describe() 
+print("on compte les ville ##########################")  
+print(clients["ville"].value_counts())        
+
+print("on compte les canaux ##########################")  
+print(clients["canal_acquisition"].value_counts(dropna=False))
+
+print("valeur manquantes cliens")
+print(clients.isnull().sum())
+print((clients.isnull().sum() / len(clients) * 100).round(2))
